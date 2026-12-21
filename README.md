@@ -80,7 +80,7 @@ A full-stack application that helps people discover public GitHub opportunities 
 
 ## 🌍 Open-Source Journey
 
-I enjoy exploring established codebases, understanding issues, contributing fixes, and learning from developer communities. Open source gives me opportunities to improve my skills while collaborating on real projects.
+I enjoy exploring established codebases, understanding issues, contributing fixes, and learning from developer communities. My merged contributions span Python, Java, accessibility, data analysis, and software testing.
 
 ---
 
