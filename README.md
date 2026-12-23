@@ -2,148 +2,80 @@
 
 # Hi, I'm Bhumika Gupta 👋
 
-### B.Tech CSE Student | Python Developer | AI/ML & Data Science Enthusiast
+**Applied Machine Learning · Data Science · Python Engineering**
 
-**Learning, building, and exploring the world of open source** 🌍
+Second-year B.Tech CSE student at IIIT Vadodara – International Campus Diu
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Open Source](https://img.shields.io/badge/Open%20Source-8A2BE2?style=for-the-badge&logo=github&logoColor=white)
-![AI & ML](https://img.shields.io/badge/AI%20%26%20ML-EC4899?style=for-the-badge)
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-0284C7?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhumika_Gupta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhumika-gupta-6668a4380/)
+[![Email](https://img.shields.io/badge/Email-Contact_me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bgupta122306@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-DebugDiva07-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/DebugDiva07/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-gold__sheep__63-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/gold_sheep_63)
 
 </div>
 
----
+I build research-driven software that connects machine learning, statistical evaluation, and practical applications. I'm particularly interested in reproducible ML experiments, reliable data pipelines, and open-source engineering.
 
-## 👩‍💻 About Me
+## Featured projects
 
-I'm a second-year Computer Science and Engineering student at **IIIT Vadodara – International Campus Diu**, interested in building practical software and exploring artificial intelligence and data science.
+### [QueueLess](https://github.com/bhumika-231206/QueueLess) — Applied ML research & queue intelligence
 
-I enjoy solving problems, understanding how software works, and turning ideas into useful applications.
+A research prototype investigating whether queueing models and machine learning can estimate customer waiting times.
 
-- 🐍 Programming in **Python**, with experience in **C++ and Java**.
-- 🤖 Exploring **AI, Machine Learning, and Data Science**.
-- 🌍 Learning from and contributing to **open-source projects**.
-- 🔍 Interested in **debugging, testing, algorithms, and clean code**.
-- 💼 Working as an **Analyst Intern at Advantrix Consulting LLP**.
-- 🧭 Building **OpenSource Compass** to help people navigate open-source opportunities.
+- Generated **97,238 synthetic observations** from **700 independent simulation runs** across 35 configurations.
+- Compared statistical baselines, XGBoost, random forest, and hybrid approaches with protected in-distribution and out-of-distribution evaluation.
+- On scoreable held-configuration synthetic test arrivals, XGBoost achieved **0.5605 min MAE** versus **1.0457 min** for the historical queue-state baseline on the 15-minute restricted waiting-time target.
+- Integrated uncertainty-aware inference with FastAPI, React, SQLite, and Docker. The project documents failed approaches, model limitations, and a local release candidate with 373 backend tests passed.
 
----
+**Research scope:** all predictive results are simulation-only; real-world predictive accuracy has not been demonstrated.
 
-## 🛠️ Technical Skills
+[Source & screenshots](https://github.com/bhumika-231206/QueueLess) · [Research report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [Architecture](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE.md)
 
-### 💻 Programming Languages
+### [OpenSource Compass](https://github.com/bhumika-231206/opensource-compass-v2) — Developer productivity platform
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+A full-stack product that helps developers discover GitHub issues, understand explainable opportunity rankings, and organize their contribution workflow.
 
-### 📊 Data Science & AI/ML
+- Metadata-based issue ranking, personalized recommendations, and deterministic contribution guidance.
+- GitHub OAuth with PKCE, private workspaces, bookmarks, notes, and contribution tracking.
+- FastAPI, React, PostgreSQL, SQLAlchemy, Alembic, and Docker-based hosting.
 
-![NumPy](https://img.shields.io/badge/NumPy-4DABCF?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F59E0B?style=for-the-badge)
-![Data Science](https://img.shields.io/badge/Data%20Science-DB2777?style=for-the-badge)
+[Source & product gallery](https://github.com/bhumika-231206/opensource-compass-v2) · [Hosted app](https://opensource-compass-v2.onrender.com/) · [Ranking design](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/discovery-api.md)
 
-### 🔧 Tools & Technologies
+## Open-source engineering
 
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+I contribute fixes, regression tests, and analytical tooling to upstream projects.
 
-### 📚 Core Concepts
+| Selected merged PR | Contribution |
+| --- | --- |
+| [OpenUHI #112](https://github.com/Joaquincuevas/openuhi/pull/112) | Offline comparative urban heat data analysis notebook |
+| [OpenUHI #113](https://github.com/Joaquincuevas/openuhi/pull/113) | Offline city information CLI |
+| [agentest #1108](https://github.com/srpadmanabhuni/agentest/pull/1108) | Deterministic AI agent evaluation traces |
+| [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) | Spring regression testing for payment data projection |
+| [Variant A/B Testing #37](https://github.com/Arghyadevs/Variant-AB-Testing/pull/37) | Accessible experiment registry result count |
 
-`Data Structures & Algorithms` · `Object-Oriented Programming` · `Problem Solving` · `Software Testing & Debugging` · `Machine Learning Fundamentals`
+**[Explore my verified contribution portfolio →](CONTRIBUTIONS.md)** · [All authored PRs](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests)
 
----
+## Technical toolkit
 
-## 🚀 Featured Project
+| Area | Technologies & methods |
+| --- | --- |
+| Languages | Python · C++ · Java · SQL |
+| Applied ML | scikit-learn · XGBoost · SimPy · model evaluation · uncertainty estimation |
+| Data science | pandas · NumPy · SciPy · Matplotlib · Jupyter · statistical analysis |
+| Application development | FastAPI · React · TypeScript · PostgreSQL · SQLite · SQLAlchemy |
+| Engineering | Git · Docker · GitHub Actions · pytest · Ruff · Playwright · Postman |
 
-### 🧭 OpenSource Compass
+## Experience & education
 
-A full-stack application that helps people discover public GitHub opportunities and organize their contribution journey.
+**Analyst Intern — Advantrix Consulting LLP** | Dec 2026 – present  
+Working on AI and product initiatives, procurement analytics, automation, and product-related problem-solving through TaskWalk.
 
-✨ **What it offers:**
-
-- 🔎 Search and filter issues and repositories.
-- 💡 Explore explainable rankings and personalized recommendations.
-- 📌 Keep track of bookmarks, notes, and contribution progress.
-- 🗺️ Find structured guidance and contribution checklists.
-
-**Built with:** Python · FastAPI · React · PostgreSQL · GitHub API
-
-[![View Repository](https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhumika-231206/opensource-compass-v2)
-[![Try the App](https://img.shields.io/badge/Try-Live%20App-0284C7?style=for-the-badge&logo=render&logoColor=white)](https://opensource-compass-v2.onrender.com/)
-
----
-
-## 🌍 Open-Source Journey
-
-I enjoy exploring established codebases, understanding issues, contributing fixes, and learning from developer communities. My merged contributions span Python, Java, accessibility, data analysis, and software testing.
-
----
-
-## 💼 Experience
-
-### Analyst Intern — Advantrix Consulting LLP
-
-**December 2026 – January 2027**
-
-- Working on AI and product development initiatives.
-- Exploring procurement analytics and automation through the TaskWalk platform.
-- Supporting product-related problem-solving and issue resolution.
-
----
-
-## 🎓 Education & Certification
-
-**B.Tech in Computer Science and Engineering**  
-IIIT Vadodara – International Campus Diu
-
-**Object-Oriented Programming — Coursera Professional Certificate**  
-[Verify Certificate](https://coursera.org/verify/professional-cert/AH20ZMEJH8UF)
-
----
-
-## 🌱 Currently Learning & Exploring
-
-- 🤖 Machine Learning and Data Science
-- 💬 Natural Language Processing
-- 🐍 Advanced Python development
-- 🧩 Data Structures and Algorithms
-- ⚙️ Scalable software development
-- 🤝 Open-source collaboration
-
----
-
-## 💻 Coding Profiles
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-DebugDiva07-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/DebugDiva07/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-gold__sheep__63-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/gold_sheep_63)
-
----
-
-## 🎯 My Goals
-
-- Build impactful independent software projects.
-- Make meaningful contributions to open-source projects.
-- Strengthen my AI/ML and Data Science skills.
-- Grow as a problem solver and software developer.
-- Explore opportunities in Software Development and AI/ML Engineering.
-
----
-
-## 🤝 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-bhumika--231206-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhumika-231206)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhumika%20Gupta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhumika-gupta-6668a4380/)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bgupta122306@gmail.com)
+**B.Tech, Computer Science and Engineering** | IIIT Vadodara – International Campus Diu  
+[Object-Oriented Programming — Coursera Professional Certificate](https://coursera.org/verify/professional-cert/AH20ZMEJH8UF)
 
 ---
 
 <div align="center">
 
-⭐ *Always learning. Always building. Always improving.* ⭐
+Interested in applied ML, data science, and software engineering internship opportunities.
 
 </div>
