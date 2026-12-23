@@ -28,6 +28,8 @@ A research prototype investigating whether queueing models and machine learning 
 
 **Research scope:** all predictive results are simulation-only; real-world predictive accuracy has not been demonstrated.
 
+[![QueueLess CI](https://github.com/bhumika-231206/QueueLess/actions/workflows/ci.yml/badge.svg)](https://github.com/bhumika-231206/QueueLess/actions/workflows/ci.yml)
+
 [Source & screenshots](https://github.com/bhumika-231206/QueueLess) · [Research report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [Architecture](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE.md)
 
 ### [OpenSource Compass](https://github.com/bhumika-231206/opensource-compass-v2) — Developer productivity platform
@@ -38,11 +40,13 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 - GitHub OAuth with PKCE, private workspaces, bookmarks, notes, and contribution tracking.
 - FastAPI, React, PostgreSQL, SQLAlchemy, Alembic, and Docker-based hosting.
 
+[![Compass CI](https://github.com/bhumika-231206/opensource-compass-v2/actions/workflows/ci.yml/badge.svg)](https://github.com/bhumika-231206/opensource-compass-v2/actions/workflows/ci.yml)
+
 [Source & product gallery](https://github.com/bhumika-231206/opensource-compass-v2) · [Hosted app](https://opensource-compass-v2.onrender.com/) · [Ranking design](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/discovery-api.md)
 
 ## Open-source engineering
 
-I contribute fixes, regression tests, and analytical tooling to upstream projects.
+I contribute fixes, regression tests, and analytical tooling to upstream projects. As of 24 December 2026, my contribution portfolio records **12 verified merged external pull requests across nine upstream repositories**.
 
 | Selected merged PR | Contribution |
 | --- | --- |
