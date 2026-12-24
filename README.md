@@ -1,5 +1,7 @@
 <div align="center">
 
+![Bhumika Gupta — Applied Machine Learning and Data Science](docs/assets/banner.svg)
+
 # Hi, I'm Bhumika Gupta 👋
 
 **Applied Machine Learning · Data Science · Python Engineering**
@@ -56,9 +58,12 @@ I contribute fixes, regression tests, and analytical tooling to upstream project
 | [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) | Spring regression testing for payment data projection |
 | [Variant A/B Testing #37](https://github.com/Arghyadevs/Variant-AB-Testing/pull/37) | Accessible experiment registry result count |
 
-**[Explore my verified contribution portfolio →](CONTRIBUTIONS.md)** · [All authored PRs](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests)
+**[Explore my verified contribution portfolio →](CONTRIBUTIONS.md)** · [Automated PR tracker](OPEN_SOURCE_TRACKER.md) · [All authored PRs](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests)
 
 ## Technical toolkit
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
 
 | Area | Technologies & methods |
 | --- | --- |
@@ -67,6 +72,22 @@ I contribute fixes, regression tests, and analytical tooling to upstream project
 | Data science | pandas · NumPy · SciPy · Matplotlib · Jupyter · statistical analysis |
 | Application development | FastAPI · React · TypeScript · PostgreSQL · SQLite · SQLAlchemy |
 | Engineering | Git · Docker · GitHub Actions · pytest · Ruff · Playwright · Postman |
+
+## GitHub activity
+
+![GitHub statistics](docs/assets/stats.svg)
+
+![Contribution streak](docs/assets/streak.svg)
+
+![Daily activity graph](docs/assets/activity.svg)
+
+![Animated contribution snake](docs/assets/snake.svg)
+
+These cards use GitHub contribution data and verified public pull requests. See the dated [snapshot and source data](docs/assets/profile-data.json). A [weekly refresh workflow](.github/workflows/refresh-profile.yml) is configured to update the cards and tracker without external statistics-card services.
+
+## Portfolio & project previews
+
+[Portfolio website source](docs/index.html) · [QueueLess social preview](docs/assets/queueless-preview.png) · [OpenSource Compass social preview](docs/assets/compass-preview.png)
 
 ## Experience & education
 
@@ -83,3 +104,4 @@ Working on AI and product initiatives, procurement analytics, automation, and pr
 Interested in applied ML, data science, and software engineering internship opportunities.
 
 </div>
+

@@ -1,0 +1,135 @@
+{
+  "as_of": "2026-12-23",
+  "days": {
+    "2026-11-02": 4,
+    "2026-11-03": 1,
+    "2026-11-05": 7,
+    "2026-11-06": 1,
+    "2026-11-11": 1,
+    "2026-12-03": 1,
+    "2026-12-11": 3,
+    "2026-12-12": 8,
+    "2026-12-13": 3,
+    "2026-12-14": 10,
+    "2026-12-15": 8,
+    "2026-12-17": 1,
+    "2026-12-18": 7,
+    "2026-12-19": 16,
+    "2026-12-20": 11,
+    "2026-12-21": 10,
+    "2026-12-22": 2,
+    "2026-12-23": 1
+  },
+  "public_repos": 26,
+  "merged": [
+    {
+      "url": "https://github.com/Arghyadevs/Variant-AB-Testing/pull/37",
+      "title": "Add accessible experiment registry result count",
+      "draft": false,
+      "merged_at": "2026-12-21T17:04:12Z"
+    },
+    {
+      "url": "https://github.com/ozkanerbatuhan/whisperkey/pull/115",
+      "title": "fix(reading): strip closing ATX heading markers",
+      "draft": false,
+      "merged_at": "2026-12-21T02:49:13Z"
+    },
+    {
+      "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/253",
+      "title": "fix(scanner): exclude generated full report from scanning",
+      "draft": false,
+      "merged_at": "2026-12-22T04:56:55Z"
+    },
+    {
+      "url": "https://github.com/srpadmanabhuni/agentest/pull/1108",
+      "title": "test: add NT-009 API schema mapping trace pair",
+      "draft": false,
+      "merged_at": "2026-12-23T11:01:44Z"
+    },
+    {
+      "url": "https://github.com/Joaquincuevas/openuhi/pull/113",
+      "title": "Add offline city information CLI command",
+      "draft": false,
+      "merged_at": "2026-12-20T19:07:42Z"
+    },
+    {
+      "url": "https://github.com/metraflaxtech-png/branchweft/pull/19",
+      "title": "test: preserve HTML report when browser launch fails",
+      "draft": false,
+      "merged_at": "2026-12-20T09:32:28Z"
+    },
+    {
+      "url": "https://github.com/Joaquincuevas/openuhi/pull/112",
+      "title": "Add offline notebook comparing OpenUHI cities",
+      "draft": false,
+      "merged_at": "2026-12-20T14:36:26Z"
+    },
+    {
+      "url": "https://github.com/Huerte/algo-solutions/pull/697",
+      "title": "Add Java solution and tests for Find Pivot Index",
+      "draft": false,
+      "merged_at": "2026-12-19T23:36:35Z"
+    },
+    {
+      "url": "https://github.com/Vicente-MD/jev-resilience/pull/46",
+      "title": "fix: detect payment false positives in demo checks",
+      "draft": false,
+      "merged_at": "2026-12-19T18:59:02Z"
+    },
+    {
+      "url": "https://github.com/Vicente-MD/jev-resilience/pull/43",
+      "title": "test: verify payment projection before detector screening",
+      "draft": false,
+      "merged_at": "2026-12-19T14:26:12Z"
+    },
+    {
+      "url": "https://github.com/Joaquincuevas/openuhi/pull/105",
+      "title": "Use human-readable labels for hotspot tooltips",
+      "draft": false,
+      "merged_at": "2026-12-19T15:41:40Z"
+    },
+    {
+      "url": "https://github.com/Foxy9795/packready/pull/65",
+      "title": "Detect external SVG paint files in fill and stroke attributes",
+      "draft": false,
+      "merged_at": "2026-12-18T18:55:19Z"
+    }
+  ],
+  "open": [
+    {
+      "url": "https://github.com/pytorch/pytorch/pull/210349",
+      "title": "Fix FileStore Unicode paths on Windows",
+      "draft": true
+    },
+    {
+      "url": "https://github.com/sympy/sympy/pull/31863",
+      "title": "Fix DomainMatrix equality for non-matrix operands",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/boto/boto3/pull/4893",
+      "title": "Preserve pending DynamoDB batch writes on failure (#4891)",
+      "draft": true
+    },
+    {
+      "url": "https://github.com/3b1b/manim/pull/2558",
+      "title": "Fix : audio export format mismatch",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/docling-project/docling-core/pull/979",
+      "title": "fix(serializer): serialize table footnotes with inline content",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/huggingface/datasets/pull/8962",
+      "title": "Fix : 3D format detection when texture files outnumber models",
+      "draft": false
+    },
+    {
+      "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019",
+      "title": "fix: Fixed incorrect split sizes for float proportions",
+      "draft": false
+    }
+  ]
+}

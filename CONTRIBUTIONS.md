@@ -2,6 +2,8 @@
 
 A curated record of my changes to external projects, with direct upstream pull request links. This snapshot was verified on 24 December 2026. Statuses may change; each linked PR is the source of truth.
 
+[Automated public PR tracker](OPEN_SOURCE_TRACKER.md) · This curated snapshot is preserved independently of the automated tracker.
+
 ## Merged contributions
 
 12 external PRs across 9 repositories, excluding merges into my own projects.
@@ -43,3 +45,4 @@ A curated record of my changes to external projects, with direct upstream pull r
 I use issue reproduction, targeted regression tests, project checks, and maintainer review to guide contributions. Many changes were implemented or tested with Codex assistance, as disclosed in the individual PRs. Test figures above are from the linked PR verification reports, not new reruns.
 
 [All public pull requests authored by me](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests) · [Back to profile](README.md)
+
