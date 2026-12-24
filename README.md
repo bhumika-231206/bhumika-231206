@@ -34,6 +34,16 @@ A research prototype investigating whether queueing models and machine learning 
 
 [Source & screenshots](https://github.com/bhumika-231206/QueueLess) · [Research report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [Architecture](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE.md)
 
+### PhishGuard — Experimental phishing analysis toolkit
+
+A privacy-conscious research prototype exploring analysis of URLs, email text, and QR codes without visiting submitted destinations.
+
+- Combines lexical URL features, machine learning, and explainable heuristic warnings; includes a local FastAPI dashboard and an on-demand browser extension.
+- Examines model limitations and generalization across datasets. Scores are not calibrated probabilities, and a low score does not guarantee a link is safe.
+- **Stack:** Python · FastAPI · scikit-learn · SQLite · browser extension.
+
+[Explore the public demo](https://phishguard-bhumika-demo.expertcanal16.chatgpt.site) — a replay of fixed examples; no live scanning or private inputs.
+
 ### [OpenSource Compass](https://github.com/bhumika-231206/opensource-compass-v2) — Developer productivity platform
 
 A full-stack product that helps developers discover GitHub issues, understand explainable opportunity rankings, and organize their contribution workflow.
@@ -48,7 +58,7 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 ## Open-source engineering
 
-I contribute fixes, regression tests, and analytical tooling to upstream projects. As of 24 December 2026, my contribution portfolio records **12 verified merged external pull requests across nine upstream repositories**.
+I contribute fixes, regression tests, and analytical tooling to upstream projects. As of 25 December 2026, GitHub lists **22 merged public pull requests across 19 external repositories**.
 
 | Selected merged PR | Contribution |
 | --- | --- |
