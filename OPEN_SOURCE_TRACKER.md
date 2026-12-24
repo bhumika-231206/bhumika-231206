@@ -18,8 +18,8 @@ As of 2026-12-25, GitHub lists **22 merged public external PRs across 19 upstrea
 | ML / statistics | 3 |
 | Data analysis | 3 |
 | Scientific computing | 1 |
-| Experiment tooling | 1 |
 | AI evaluation | 1 |
+| Experiment tooling | 1 |
 
 ## Merged
 
