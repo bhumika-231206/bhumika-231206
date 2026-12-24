@@ -1,6 +1,6 @@
 # Portfolio setup and maintenance
 
-The profile embeds repository-backed graphics under docs/assets/. The weekly refresh uses the repository GitHub token; it does not require a personal access token or an external dashboard service. If fetching data fails, the workflow does not commit any generated changes.
+The profile embeds repository-backed graphics under docs/assets/. The daily refresh uses the repository GitHub token; it does not require a personal access token or an external dashboard service. If fetching data fails, the workflow does not commit any generated changes.
 
 ## Publish the portfolio
 
@@ -12,4 +12,5 @@ Download the 1280 × 640 PNGs from docs/assets/: queueless-preview.png and compa
 
 ## Refresh and reproduce
 
-Run the workflow manually in Actions, or run python scripts/refresh_profile.py --snapshot to regenerate the graphics offline from the stored snapshot. The tracker excludes PRs into repositories owned by this login. The curated contribution record remains independent. Stats may differ from GitHub's displayed calendar according to API visibility and date boundaries.
+Run the workflow manually in Actions, or run python scripts/refresh_profile.py --snapshot to regenerate the graphics offline from the stored snapshot. The tracker excludes PRs into repositories owned by this login. The public snapshot separates merged, open non-draft, draft and unmerged closed PRs; the calendar date and PR snapshot date are shown separately. The generated dashboard is docs/contributions.html; the template is scripts/dashboard_template.html. The curated contribution record remains independent. Stats may differ from GitHub's displayed calendar according to API visibility and date boundaries.
+

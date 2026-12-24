@@ -1,5 +1,6 @@
 """Refresh public contribution evidence; no dependencies beyond the standard library."""
 import argparse
+from tracker_helpers import render_tracker, validated
 import datetime as dt
 import html
 import json
@@ -32,7 +33,8 @@ def api(path, payload=None):
 def prs(status):
     items = []
     for page in range(1, 11):
-        q = urllib.parse.urlencode({"q": f"is:pr is:public author:{LOGIN} is:{status}",
+        qualifier = "is:closed is:unmerged" if status == "closed" else f"is:{status}"
+        q = urllib.parse.urlencode({"q": f"is:pr is:public author:{LOGIN} {qualifier}",
                                     "per_page": 100, "page": page, "sort": "updated"})
         result = api("/search/issues?" + q)
         if result.get("incomplete_results") or result["total_count"] > 1000:
@@ -43,7 +45,8 @@ def prs(status):
                 continue
             items.append({"url": url, "title": item["title"],
                           "draft": item.get("draft", False),
-                          "merged_at": item["pull_request"].get("merged_at")})
+                          "merged_at": item["pull_request"].get("merged_at"),
+                          "created_at": item.get("created_at"), "updated_at": item.get("updated_at")})
         if len(result["items"]) < 100:
             break
     return items
@@ -60,8 +63,9 @@ def refresh():
     if not days:
         raise RuntimeError("Empty contribution calendar")
     profile = api("/users/" + LOGIN)
-    return {"as_of": max(days), "days": days, "public_repos": profile["public_repos"],
-            "merged": prs("merged"), "open": prs("open")}
+    return {"as_of": max(days), "pr_as_of": dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date().isoformat(),
+            "days": days, "public_repos": profile["public_repos"],
+            "merged": prs("merged"), "open": prs("open"), "closed": prs("closed")}
 
 
 def svg(w, h, body, label):
@@ -91,12 +95,12 @@ def render(data):
     merged=data["merged"]
     repos=len({p["url"].split("/pull/")[0] for p in merged})
     current,best=streak(days,end)
-    date = "Snapshot: " + data["as_of"] + " • GitHub"
+    date = "Calendar: " + data["as_of"] + " • GitHub"
     body=text(25,31,"GitHub in numbers",20,"#f0f7ff",700)
-    for i,(value,label) in enumerate([(total,"Contributions"),(len(merged),"Merged external PRs"),(repos,"Upstream repos"),(data["public_repos"],"Public repositories")]):
+    for i,(value,label) in enumerate([(total,"Contributions"),(len(merged),"Merged external PRs"),(repos,"Upstream repos"),(len(data["open"]),"Open external PRs")]):
         x=25+190*i
         body+=text(x,81,value,33,"#78e8d1",700)+text(x,105,label,13)
-    body+=text(25,136,date,11)
+    body+=text(25,136,date+"  |  PR snapshot: "+data["pr_as_of"],11)
     (OUT/"stats.svg").write_text(svg(800,153,body,"GitHub statistics"),encoding="utf-8")
     body=text(25,31,"Contribution streak",20,"#f0f7ff",700)
     for x,val,label in [(25,current,"Streak ending on snapshot date"),(435,best,"Longest streak in calendar")]:
@@ -136,20 +140,7 @@ def render(data):
     body+=f'<circle r="5" fill="#ffd896"><animateMotion dur="24s" repeatCount="indefinite" path="{d}"/></circle>'
     body+=text(25,164,"Actual contribution calendar • "+data["as_of"],11)
     (OUT/"snake.svg").write_text(svg(800,181,body,"Animated snake traverses the contribution calendar"),encoding="utf-8")
-    lines=["# Automated open-source tracker","",f"GitHub snapshot: **{data['as_of']}**. Public external PRs only; excludes my own repositories.","",
-           f"- **{len(merged)}** merged external PRs across **{repos}** upstream repositories",
-           f"- **{len(data['open'])}** open external PRs (drafts included)", "",
-           "## Merged","", "| Pull request | Change |", "| --- | --- |"]
-    def entry(p):
-        url=p["url"]
-        name=url.split("github.com/")[1].replace("/pull/"," #")
-        title=p["title"].replace("|",r"\|").replace("\n"," ").replace("<","&lt;").replace(">","&gt;")
-        return f"| [{name}]({url}) | {title} |"
-    lines.extend(entry(p) for p in sorted(merged,key=lambda p:p.get("merged_at") or "",reverse=True))
-    lines.extend(["","## Open (not merged)","","| Pull request | Change | Status |","| --- | --- | --- |"])
-    lines.extend(entry(p)+(" Draft |" if p.get("draft") else " Open |") for p in data["open"])
-    lines.extend(["","[Curated contribution case studies](CONTRIBUTIONS.md) · [GitHub profile](README.md)",""])
-    (ROOT/"OPEN_SOURCE_TRACKER.md").write_text("\n".join(lines),encoding="utf-8")
+    render_tracker(data)
 
 
 if __name__ == "__main__":
@@ -157,6 +148,8 @@ if __name__ == "__main__":
     parser.add_argument("--snapshot",action="store_true",help="Render existing verified snapshot offline")
     args=parser.parse_args()
     data=json.loads(DATA.read_text(encoding="utf-8")) if args.snapshot else refresh()
+    validated(data)
     render(data)
     if not args.snapshot:
         DATA.write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+

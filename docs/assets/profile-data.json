@@ -373,121 +373,346 @@
   },
   "merged": [
     {
+      "url": "https://github.com/study8677/architecture-copilot/pull/70",
+      "title": "fix(inventory): recognize Terraform JSON configuration",
       "draft": false,
-      "merged_at": "2026-12-23T11:01:44Z",
-      "title": "test: add NT-009 API schema mapping trace pair",
-      "url": "https://github.com/srpadmanabhuni/agentest/pull/1108"
+      "merged_at": "2026-12-24T18:48:12Z",
+      "created_at": "2026-12-24T18:27:45Z",
+      "updated_at": "2026-12-24T18:48:12Z"
     },
     {
+      "url": "https://github.com/modelpath-dev/Distill/pull/52",
+      "title": "fix: keep JSX text quotes from hiding subsequent tests",
       "draft": false,
-      "merged_at": "2026-12-22T04:56:55Z",
-      "title": "fix(scanner): exclude generated full report from scanning",
-      "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/253"
+      "merged_at": "2026-12-24T18:28:41Z",
+      "created_at": "2026-12-24T18:13:43Z",
+      "updated_at": "2026-12-24T18:28:41Z"
     },
     {
+      "url": "https://github.com/study8677/ai-status-hub/pull/52",
+      "title": "fix(report): escape pipes in Markdown service names",
+      "draft": false,
+      "merged_at": "2026-12-24T18:48:16Z",
+      "created_at": "2026-12-24T17:52:14Z",
+      "updated_at": "2026-12-24T18:48:16Z"
+    },
+    {
+      "url": "https://github.com/javadzareei/overfit-audit/pull/156",
+      "title": "fix: name the first nonnumeric CSV value in validation errors",
+      "draft": false,
+      "merged_at": "2026-12-24T17:38:31Z",
+      "created_at": "2026-12-24T17:31:44Z",
+      "updated_at": "2026-12-24T18:17:13Z"
+    },
+    {
+      "url": "https://github.com/sricharanreddycheruku/ml-failure-lab/pull/152",
+      "title": "feat(check-split): suppress report examples on request",
+      "draft": false,
+      "merged_at": "2026-12-24T14:57:45Z",
+      "created_at": "2026-12-24T14:48:27Z",
+      "updated_at": "2026-12-24T14:57:47Z"
+    },
+    {
+      "url": "https://github.com/waaaaaaaowww/macro-brief-agent/pull/5",
+      "title": "feat: score event forecasts and report probability calibration",
+      "draft": false,
+      "merged_at": "2026-12-24T10:57:03Z",
+      "created_at": "2026-12-24T09:58:17Z",
+      "updated_at": "2026-12-24T10:57:03Z"
+    },
+    {
+      "url": "https://github.com/clean09/playlist-mixer-spotify/pull/20",
+      "title": "test: cover playlist ordering constraints",
+      "draft": false,
+      "merged_at": "2026-12-24T10:06:03Z",
+      "created_at": "2026-12-24T09:04:00Z",
+      "updated_at": "2026-12-24T10:06:05Z"
+    },
+    {
+      "url": "https://github.com/yimi528/RASPA-Skill/pull/13",
+      "title": "feat: calculate CO2/Xe mixture selectivity",
+      "draft": false,
+      "merged_at": "2026-12-24T09:19:57Z",
+      "created_at": "2026-12-24T08:52:56Z",
+      "updated_at": "2026-12-24T09:19:57Z"
+    },
+    {
+      "url": "https://github.com/NAMAN-VERMA-02/wirecheck/pull/49",
+      "title": "fix(sarif): percent-encode artifact paths",
+      "draft": false,
+      "merged_at": "2026-12-24T08:32:26Z",
+      "created_at": "2026-12-24T08:11:41Z",
+      "updated_at": "2026-12-24T11:25:11Z"
+    },
+    {
+      "url": "https://github.com/FUNDSEARCHPRO/local-writing-studio/pull/46",
+      "title": "test(localai): cover installed model discovery filters",
+      "draft": false,
+      "merged_at": "2026-12-24T16:31:41Z",
+      "created_at": "2026-12-24T06:50:39Z",
+      "updated_at": "2026-12-24T16:31:41Z"
+    },
+    {
+      "url": "https://github.com/Arghyadevs/Variant-AB-Testing/pull/37",
+      "title": "Add accessible experiment registry result count",
       "draft": false,
       "merged_at": "2026-12-21T17:04:12Z",
-      "title": "Add accessible experiment registry result count",
-      "url": "https://github.com/Arghyadevs/Variant-AB-Testing/pull/37"
+      "created_at": "2026-12-21T10:49:38Z",
+      "updated_at": "2026-12-21T17:04:29Z"
     },
     {
+      "url": "https://github.com/ozkanerbatuhan/whisperkey/pull/115",
+      "title": "fix(reading): strip closing ATX heading markers",
       "draft": false,
       "merged_at": "2026-12-21T02:49:13Z",
-      "title": "fix(reading): strip closing ATX heading markers",
-      "url": "https://github.com/ozkanerbatuhan/whisperkey/pull/115"
+      "created_at": "2026-12-20T20:27:39Z",
+      "updated_at": "2026-12-21T02:49:13Z"
     },
     {
+      "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/253",
+      "title": "fix(scanner): exclude generated full report from scanning",
+      "draft": false,
+      "merged_at": "2026-12-22T04:56:55Z",
+      "created_at": "2026-12-20T19:33:11Z",
+      "updated_at": "2026-12-22T04:57:09Z"
+    },
+    {
+      "url": "https://github.com/srpadmanabhuni/agentest/pull/1108",
+      "title": "test: add NT-009 API schema mapping trace pair",
+      "draft": false,
+      "merged_at": "2026-12-23T11:01:44Z",
+      "created_at": "2026-12-20T18:40:56Z",
+      "updated_at": "2026-12-23T11:01:52Z"
+    },
+    {
+      "url": "https://github.com/Joaquincuevas/openuhi/pull/113",
+      "title": "Add offline city information CLI command",
       "draft": false,
       "merged_at": "2026-12-20T19:07:42Z",
-      "title": "Add offline city information CLI command",
-      "url": "https://github.com/Joaquincuevas/openuhi/pull/113"
+      "created_at": "2026-12-20T17:35:49Z",
+      "updated_at": "2026-12-20T22:29:35Z"
     },
     {
-      "draft": false,
-      "merged_at": "2026-12-20T14:36:26Z",
-      "title": "Add offline notebook comparing OpenUHI cities",
-      "url": "https://github.com/Joaquincuevas/openuhi/pull/112"
-    },
-    {
+      "url": "https://github.com/metraflaxtech-png/branchweft/pull/19",
+      "title": "test: preserve HTML report when browser launch fails",
       "draft": false,
       "merged_at": "2026-12-20T09:32:28Z",
-      "title": "test: preserve HTML report when browser launch fails",
-      "url": "https://github.com/metraflaxtech-png/branchweft/pull/19"
+      "created_at": "2026-12-20T06:24:17Z",
+      "updated_at": "2026-12-20T09:32:28Z"
     },
     {
+      "url": "https://github.com/Joaquincuevas/openuhi/pull/112",
+      "title": "Add offline notebook comparing OpenUHI cities",
       "draft": false,
-      "merged_at": "2026-12-19T15:41:40Z",
-      "title": "Use human-readable labels for hotspot tooltips",
-      "url": "https://github.com/Joaquincuevas/openuhi/pull/105"
+      "merged_at": "2026-12-20T14:36:26Z",
+      "created_at": "2026-12-20T05:58:06Z",
+      "updated_at": "2026-12-20T18:32:00Z"
     },
     {
+      "url": "https://github.com/Huerte/algo-solutions/pull/697",
+      "title": "Add Java solution and tests for Find Pivot Index",
       "draft": false,
       "merged_at": "2026-12-19T23:36:35Z",
-      "title": "Add Java solution and tests for Find Pivot Index",
-      "url": "https://github.com/Huerte/algo-solutions/pull/697"
+      "created_at": "2026-12-19T16:58:49Z",
+      "updated_at": "2026-12-19T23:44:06Z"
     },
     {
+      "url": "https://github.com/Vicente-MD/jev-resilience/pull/46",
+      "title": "fix: detect payment false positives in demo checks",
       "draft": false,
       "merged_at": "2026-12-19T18:59:02Z",
-      "title": "fix: detect payment false positives in demo checks",
-      "url": "https://github.com/Vicente-MD/jev-resilience/pull/46"
+      "created_at": "2026-12-19T15:59:36Z",
+      "updated_at": "2026-12-19T18:59:16Z"
     },
     {
+      "url": "https://github.com/Vicente-MD/jev-resilience/pull/43",
+      "title": "test: verify payment projection before detector screening",
       "draft": false,
       "merged_at": "2026-12-19T14:26:12Z",
-      "title": "test: verify payment projection before detector screening",
-      "url": "https://github.com/Vicente-MD/jev-resilience/pull/43"
+      "created_at": "2026-12-19T12:37:42Z",
+      "updated_at": "2026-12-19T15:29:31Z"
     },
     {
+      "url": "https://github.com/Joaquincuevas/openuhi/pull/105",
+      "title": "Use human-readable labels for hotspot tooltips",
+      "draft": false,
+      "merged_at": "2026-12-19T15:41:40Z",
+      "created_at": "2026-12-19T11:32:30Z",
+      "updated_at": "2026-12-20T02:38:12Z"
+    },
+    {
+      "url": "https://github.com/Foxy9795/packready/pull/65",
+      "title": "Detect external SVG paint files in fill and stroke attributes",
       "draft": false,
       "merged_at": "2026-12-18T18:55:19Z",
-      "title": "Detect external SVG paint files in fill and stroke attributes",
-      "url": "https://github.com/Foxy9795/packready/pull/65"
+      "created_at": "2026-12-18T18:18:35Z",
+      "updated_at": "2026-12-18T18:55:19Z"
     }
   ],
   "open": [
     {
+      "url": "https://github.com/OMPATHAKOP/creator-skills/pull/16",
+      "title": "Add SRT and WebVTT caption converter skill",
       "draft": false,
       "merged_at": null,
-      "title": "fix(serializer): serialize table footnotes with inline content",
-      "url": "https://github.com/docling-project/docling-core/pull/979"
+      "created_at": "2026-12-24T20:23:09Z",
+      "updated_at": "2026-12-24T20:23:09Z"
     },
     {
+      "url": "https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3",
+      "title": "Add opt-in same-origin checks for static exports",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T20:11:35Z",
+      "updated_at": "2026-12-24T20:16:27Z"
+    },
+    {
+      "url": "https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5",
+      "title": "Add data quality report CLI with JSON output",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T20:06:41Z",
+      "updated_at": "2026-12-24T20:06:41Z"
+    },
+    {
+      "url": "https://github.com/aliomar139/dblp-explorer/pull/7",
+      "title": "Fix topic keyword matching at word starts",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T19:48:40Z",
+      "updated_at": "2026-12-24T19:48:40Z"
+    },
+    {
+      "url": "https://github.com/graphistry/pygraphistry/pull/2980",
+      "title": "fix(gfql): preserve RETURN columns when required MATCH is empty",
       "draft": true,
       "merged_at": null,
+      "created_at": "2026-12-24T19:17:38Z",
+      "updated_at": "2026-12-24T19:17:38Z"
+    },
+    {
+      "url": "https://github.com/rafael12g/noxforge/pull/6",
+      "title": "feat: show sample ranges in benchmark summaries",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T14:56:33Z",
+      "updated_at": "2026-12-24T15:40:13Z"
+    },
+    {
+      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7",
+      "title": "Add offline rolling coverage monitoring example",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T09:36:04Z",
+      "updated_at": "2026-12-24T16:20:02Z"
+    },
+    {
+      "url": "https://github.com/shoubhitroy-create/coverwhy/pull/18",
+      "title": "feat: include unchanged coverage rows on request",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T08:26:58Z",
+      "updated_at": "2026-12-24T08:47:23Z"
+    },
+    {
+      "url": "https://github.com/PicadoLabs/terminal-agent/pull/26",
+      "title": "fix(tests): configure asyncio fixture scope and Ruff",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T07:23:34Z",
+      "updated_at": "2026-12-24T08:06:53Z"
+    },
+    {
+      "url": "https://github.com/neul-labs/fastagentic/pull/91",
+      "title": "Export documented prompt and cluster types",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-24T05:33:02Z",
+      "updated_at": "2026-12-24T17:39:09Z"
+    },
+    {
+      "url": "https://github.com/pytorch/pytorch/pull/210349",
       "title": "Fix FileStore Unicode paths on Windows",
-      "url": "https://github.com/pytorch/pytorch/pull/210349"
-    },
-    {
-      "draft": false,
-      "merged_at": null,
-      "title": "Fix DomainMatrix equality for non-matrix operands",
-      "url": "https://github.com/sympy/sympy/pull/31863"
-    },
-    {
       "draft": true,
       "merged_at": null,
+      "created_at": "2026-12-19T08:56:56Z",
+      "updated_at": "2026-12-21T08:49:30Z"
+    },
+    {
+      "url": "https://github.com/sympy/sympy/pull/31863",
+      "title": "Fix DomainMatrix equality for non-matrix operands",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-19T06:24:09Z",
+      "updated_at": "2026-12-20T11:59:34Z"
+    },
+    {
+      "url": "https://github.com/boto/boto3/pull/4893",
       "title": "Preserve pending DynamoDB batch writes on failure (#4891)",
-      "url": "https://github.com/boto/boto3/pull/4893"
+      "draft": true,
+      "merged_at": null,
+      "created_at": "2026-12-18T21:04:39Z",
+      "updated_at": "2026-12-18T21:04:39Z"
     },
     {
-      "draft": false,
-      "merged_at": null,
-      "title": "Fix : 3D format detection when texture files outnumber models",
-      "url": "https://github.com/huggingface/datasets/pull/8962"
-    },
-    {
-      "draft": false,
-      "merged_at": null,
-      "title": "fix: Fixed incorrect split sizes for float proportions",
-      "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019"
-    },
-    {
-      "draft": false,
-      "merged_at": null,
+      "url": "https://github.com/3b1b/manim/pull/2558",
       "title": "Fix : audio export format mismatch",
-      "url": "https://github.com/3b1b/manim/pull/2558"
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-11-05T14:36:39Z",
+      "updated_at": "2026-11-05T14:36:39Z"
+    },
+    {
+      "url": "https://github.com/docling-project/docling-core/pull/979",
+      "title": "fix(serializer): serialize table footnotes with inline content",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-11-05T10:53:57Z",
+      "updated_at": "2026-12-21T15:15:30Z"
+    },
+    {
+      "url": "https://github.com/huggingface/datasets/pull/8962",
+      "title": "Fix : 3D format detection when texture files outnumber models",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-11-05T06:39:31Z",
+      "updated_at": "2026-12-05T07:43:05Z"
+    },
+    {
+      "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019",
+      "title": "fix: Fixed incorrect split sizes for float proportions",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-11-02T20:02:48Z",
+      "updated_at": "2026-11-20T20:05:26Z"
     }
   ],
-  "public_repos": 26
+  "public_repos": 26,
+  "pr_as_of": "2026-12-25",
+  "closed": [
+    {
+      "url": "https://github.com/turki013/seniords/pull/12",
+      "title": "fix: handle undefined WAPE and infinite bootstrap inputs",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-12-21T11:06:35Z",
+      "updated_at": "2026-12-21T11:38:13Z"
+    },
+    {
+      "url": "https://github.com/pytorch/tensordict/pull/3519",
+      "title": "[Compile] Fix compiled updates from reordered lazy stacks",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-11-06T04:54:50Z",
+      "updated_at": "2026-11-06T13:10:12Z"
+    },
+    {
+      "url": "https://github.com/strands-labs/strands-decider/pull/118",
+      "title": "perf: optimize confidence calculation for two-option questions",
+      "draft": false,
+      "merged_at": null,
+      "created_at": "2026-11-02T18:07:48Z",
+      "updated_at": "2026-11-24T01:37:28Z"
+    }
+  ]
 }

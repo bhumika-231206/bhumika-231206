@@ -26,13 +26,13 @@ A research prototype investigating whether queueing models and machine learning 
 - Generated **97,238 synthetic observations** from **700 independent simulation runs** across 35 configurations.
 - Compared statistical baselines, XGBoost, random forest, and hybrid approaches with protected in-distribution and out-of-distribution evaluation.
 - On scoreable held-configuration synthetic test arrivals, XGBoost achieved **0.5605 min MAE** versus **1.0457 min** for the historical queue-state baseline on the 15-minute restricted waiting-time target.
-- Integrated uncertainty-aware inference with FastAPI, React, SQLite, and Docker. The project documents failed approaches, model limitations, and a local release candidate with 373 backend tests passed.
+- Integrated uncertainty-aware inference with FastAPI, React, SQLite, and Docker. The project documents failed approaches, model limitations, and 373 backend tests passed in the local release candidate. The reviewed static portfolio has been published as v1.0.0.
 
 **Research scope:** all predictive results are simulation-only; real-world predictive accuracy has not been demonstrated.
 
 [![QueueLess CI](https://github.com/bhumika-231206/QueueLess/actions/workflows/ci.yml/badge.svg)](https://github.com/bhumika-231206/QueueLess/actions/workflows/ci.yml)
 
-[Source & screenshots](https://github.com/bhumika-231206/QueueLess) · [Research report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [Architecture](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE.md)
+[Live interactive showcase](https://bhumika-231206.github.io/QueueLess/) · [v1.0.0 release](https://github.com/bhumika-231206/QueueLess/releases/tag/v1.0.0) · [Source & screenshots](https://github.com/bhumika-231206/QueueLess) · [Research report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [Architecture](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE.md)
 
 ### PhishGuard — Experimental phishing analysis toolkit
 
@@ -58,11 +58,19 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 ## Open-source engineering
 
-I contribute fixes, regression tests, and analytical tooling to upstream projects. As of 25 December 2026, GitHub lists **22 merged public pull requests across 19 external repositories**.
+I contribute fixes, regression tests, and analytical tooling to upstream projects. 
+
+<!-- PR-SUMMARY:START -->
+As of 2026-12-25, GitHub lists **22 merged public external PRs across 19 upstream repositories**, **14 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
+<!-- PR-SUMMARY:END -->
 
 | Selected merged PR | Contribution |
 | --- | --- |
 | [OpenUHI #112](https://github.com/Joaquincuevas/openuhi/pull/112) | Offline comparative urban heat data analysis notebook |
+| [Macro Brief Agent #5](https://github.com/waaaaaaaowww/macro-brief-agent/pull/5) | Forecast scoring with Brier scores, calibration bins and DuckDB |
+| [ML Failure Lab #152](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/152) | Privacy-conscious split-overlap reporting and leakage diagnostics |
+| [Overfit Audit #156](https://github.com/javadzareei/overfit-audit/pull/156) | Statistical CLI data validation and regression testing |
+| [RASPA Skill #13](https://github.com/yimi528/RASPA-Skill/pull/13) | Validated scientific mixture-selectivity calculation |
 | [OpenUHI #113](https://github.com/Joaquincuevas/openuhi/pull/113) | Offline city information CLI |
 | [agentest #1108](https://github.com/srpadmanabhuni/agentest/pull/1108) | Deterministic AI agent evaluation traces |
 | [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) | Spring regression testing for payment data projection |
@@ -93,11 +101,11 @@ I contribute fixes, regression tests, and analytical tooling to upstream project
 
 ![Animated contribution snake](docs/assets/snake.svg)
 
-These cards use GitHub contribution data and verified public pull requests. See the dated [snapshot and source data](docs/assets/profile-data.json). A [weekly refresh workflow](.github/workflows/refresh-profile.yml) is configured to update the cards and tracker without external statistics-card services.
+These cards use GitHub contribution data and verified public pull requests. See the dated [snapshot and source data](docs/assets/profile-data.json). A [daily refresh workflow](.github/workflows/refresh-profile.yml) is configured to update the cards and tracker without external statistics-card services.
 
 ## Portfolio & project previews
 
-[Portfolio website source](docs/index.html) · [QueueLess social preview](docs/assets/queueless-preview.png) · [OpenSource Compass social preview](docs/assets/compass-preview.png)
+[Portfolio website source](docs/index.html) · [Contribution dashboard source](docs/contributions.html) · [Project evidence guide](PROJECTS.md) · [QueueLess social preview](docs/assets/queueless-preview.png) · [OpenSource Compass social preview](docs/assets/compass-preview.png) · [PhishGuard project preview](docs/assets/phishguard-preview.svg)
 
 ## Experience & education
 
@@ -114,4 +122,5 @@ Working on AI and product initiatives, procurement analytics, automation, and pr
 Interested in applied ML, data science, and software engineering internship opportunities.
 
 </div>
+
 

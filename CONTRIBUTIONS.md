@@ -1,12 +1,29 @@
 # Open-source contributions
 
-A curated record of my changes to external projects, with direct upstream pull request links. This snapshot was verified on 24 December 2026. Statuses may change; each linked PR is the source of truth.
+A curated record of my changes to external projects, with direct upstream pull request links. The selected case studies include public PR evidence verified on 25 December 2026. Statuses may change; each upstream PR is the source of truth.
 
-[Automated public PR tracker](OPEN_SOURCE_TRACKER.md) · This curated snapshot is preserved independently of the automated tracker.
+[Current automated public PR tracker](OPEN_SOURCE_TRACKER.md) · [Filterable dashboard source](docs/contributions.html) · This curated case-study record preserves earlier evidence independently of the daily tracker.
 
-## Merged contributions
+## Selected ML and data science case studies
 
-12 external PRs across 9 repositories, excluding merges into my own projects.
+| Verified merged PR | Problem and implemented change | Verification reported in PR |
+| --- | --- | --- |
+| [Macro Brief Agent #5](https://github.com/waaaaaaaowww/macro-brief-agent/pull/5) | Recorded binary forecasts and outcomes in DuckDB; added Brier scores and five calibration bins with clear empty-bin handling. | 17 local unittest tests; synthetic two-event Brier score of 0.0100. |
+| [ML Failure Lab #152](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/152) | Added opt-in suppression of example rows from split-overlap reporting while retaining counts and fractions; not a complete privacy guarantee. | Six regression cases; 554 local tests passed; Ruff passed. |
+| [Overfit Audit #156](https://github.com/javadzareei/overfit-audit/pull/156) | Corrected statistical CSV validation diagnostics to report the first nonnumeric value, including decimal-comma inputs. | 707 local tests passed; Ruff and mypy passed. |
+| [RASPA Skill #13](https://github.com/yimi528/RASPA-Skill/pull/13) | Implemented validated scientific CO2/Xe mixture selectivity without artificial epsilon; rejected invalid inputs and preserved review flags. | 31 tests passed, 1 optional engine test skipped; synthetic selectivity 6.0. |
+
+### Current work in review — not merged at verification
+
+- [Delivery Time Quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7): chronological conformal coverage monitoring, windowed Wilson intervals and insufficient-data labeling. 49 local tests reported.
+- [PulseGrid #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5): SQLite data quality report with consistent snapshot, duplicate/quarantine counters and unavailable values for failed runs. 20 local tests reported.
+- [PyGraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) (draft): preserved ordered RETURN column schema for empty MATCH results, with pandas and Polars regression coverage.
+
+Test counts are the PR authors' recorded verification, not independently rerun in this profile update. The records are educational engineering evidence; they do not imply a maintainer role or independent professional employment.
+
+## Earlier merged contribution snapshot (24 December 2026)
+
+The following historical record preserves the 12 merged external PRs verified at that time; see the daily tracker for current counts and the full list.
 
 | Upstream PR | Contribution | Merged (UTC) |
 | --- | --- | --- |
@@ -30,7 +47,7 @@ A curated record of my changes to external projects, with direct upstream pull r
 - **Regression testing — [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43):** added Spring proxy integration coverage to verify payment data projection before semantic screening. The PR reports 66 passing tests in the full Maven verification.
 - **Experiment tooling — [Variant A/B Testing #37](https://github.com/Arghyadevs/Variant-AB-Testing/pull/37):** implemented an accessible result count synchronized with filters and workspace changes; Python and SDK checks passed, with browser checks at multiple viewport widths.
 
-## Open work (not merged)
+## Earlier open work (status at 24 December 2026)
 
 | Upstream PR | Contribution | Status at review |
 | --- | --- | --- |
@@ -45,4 +62,5 @@ A curated record of my changes to external projects, with direct upstream pull r
 I use issue reproduction, targeted regression tests, project checks, and maintainer review to guide contributions. Many changes were implemented or tested with Codex assistance, as disclosed in the individual PRs. Test figures above are from the linked PR verification reports, not new reruns.
 
 [All public pull requests authored by me](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests) · [Back to profile](README.md)
+
 
