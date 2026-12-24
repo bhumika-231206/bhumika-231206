@@ -1,6 +1,6 @@
 # Automated open-source tracker
 
-GitHub snapshot: **2026-12-23**. Public external PRs only; excludes my own repositories.
+GitHub snapshot: **2026-12-24**. Public external PRs only; excludes my own repositories.
 
 - **12** merged external PRs across **9** upstream repositories
 - **7** open external PRs (drafts included)
@@ -26,12 +26,12 @@ GitHub snapshot: **2026-12-23**. Public external PRs only; excludes my own repos
 
 | Pull request | Change | Status |
 | --- | --- | --- |
+| [docling-project/docling-core #979](https://github.com/docling-project/docling-core/pull/979) | fix(serializer): serialize table footnotes with inline content | Open |
 | [pytorch/pytorch #210349](https://github.com/pytorch/pytorch/pull/210349) | Fix FileStore Unicode paths on Windows | Draft |
 | [sympy/sympy #31863](https://github.com/sympy/sympy/pull/31863) | Fix DomainMatrix equality for non-matrix operands | Open |
 | [boto/boto3 #4893](https://github.com/boto/boto3/pull/4893) | Preserve pending DynamoDB batch writes on failure (#4891) | Draft |
-| [3b1b/manim #2558](https://github.com/3b1b/manim/pull/2558) | Fix : audio export format mismatch | Open |
-| [docling-project/docling-core #979](https://github.com/docling-project/docling-core/pull/979) | fix(serializer): serialize table footnotes with inline content | Open |
 | [huggingface/datasets #8962](https://github.com/huggingface/datasets/pull/8962) | Fix : 3D format detection when texture files outnumber models | Open |
 | [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | Open |
+| [3b1b/manim #2558](https://github.com/3b1b/manim/pull/2558) | Fix : audio export format mismatch | Open |
 
 [Curated contribution case studies](CONTRIBUTIONS.md) · [GitHub profile](README.md)
