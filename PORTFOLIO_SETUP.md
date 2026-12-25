@@ -4,7 +4,7 @@ The profile embeds repository-backed graphics under docs/assets/. The daily refr
 
 ## Publish the portfolio
 
-Published on 2026-12-25 from `main` / `docs` using GitHub Pages. Live portfolio: https://bhumika-231206.github.io/bhumika-231206/. The site and contribution dashboard were verified in a browser, and the public GitHub profile website links to the portfolio.
+Publication is paused at the owner's request. GitHub Pages is unpublished and the source branch is set to `None`. Source files remain available in this repository; do not re-enable publishing or restore profile links without the owner's approval.
 
 ## Apply project social previews
 
