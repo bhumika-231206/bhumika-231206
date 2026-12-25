@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "closed": [
     {
       "created_at": "2026-12-21T11:06:35Z",
@@ -395,9 +395,58 @@
     "2026-12-21": 11,
     "2026-12-22": 8,
     "2026-12-23": 2,
-    "2026-12-24": 66
+    "2026-12-24": 72,
+    "2026-12-25": 9
   },
   "merged": [
+    {
+      "created_at": "2026-12-24T07:23:34Z",
+      "draft": false,
+      "merged_at": "2026-12-25T10:39:25Z",
+      "title": "fix(tests): configure asyncio fixture scope and Ruff",
+      "updated_at": "2026-12-25T10:39:25Z",
+      "url": "https://github.com/PicadoLabs/terminal-agent/pull/26"
+    },
+    {
+      "created_at": "2026-12-24T20:06:41Z",
+      "draft": false,
+      "merged_at": "2026-12-25T06:55:56Z",
+      "title": "Add data quality report CLI with JSON output",
+      "updated_at": "2026-12-25T06:55:56Z",
+      "url": "https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5"
+    },
+    {
+      "created_at": "2026-12-25T04:44:08Z",
+      "draft": false,
+      "merged_at": "2026-12-25T04:58:28Z",
+      "title": "Add graceful graph labeling benchmark",
+      "updated_at": "2026-12-25T04:58:28Z",
+      "url": "https://github.com/LibreEvolve/libreevolve/pull/842"
+    },
+    {
+      "created_at": "2026-12-24T06:50:39Z",
+      "draft": false,
+      "merged_at": "2026-12-24T16:31:41Z",
+      "title": "test(localai): cover installed model discovery filters",
+      "updated_at": "2026-12-24T23:52:25Z",
+      "url": "https://github.com/FUNDSEARCHPRO/local-writing-studio/pull/46"
+    },
+    {
+      "created_at": "2026-12-24T05:33:02Z",
+      "draft": false,
+      "merged_at": "2026-12-24T23:03:27Z",
+      "title": "Export documented prompt and cluster types",
+      "updated_at": "2026-12-24T23:03:27Z",
+      "url": "https://github.com/neul-labs/fastagentic/pull/91"
+    },
+    {
+      "created_at": "2026-12-24T20:50:02Z",
+      "draft": false,
+      "merged_at": "2026-12-24T23:01:39Z",
+      "title": "Add structured doctor diagnostics and safe automation quickstart",
+      "updated_at": "2026-12-24T23:01:39Z",
+      "url": "https://github.com/VirInvictus/bindery-cli/pull/279"
+    },
     {
       "created_at": "2026-12-24T17:52:14Z",
       "draft": false,
@@ -429,14 +478,6 @@
       "title": "fix: name the first nonnumeric CSV value in validation errors",
       "updated_at": "2026-12-24T18:17:13Z",
       "url": "https://github.com/javadzareei/overfit-audit/pull/156"
-    },
-    {
-      "created_at": "2026-12-24T06:50:39Z",
-      "draft": false,
-      "merged_at": "2026-12-24T16:31:41Z",
-      "title": "test(localai): cover installed model discovery filters",
-      "updated_at": "2026-12-24T16:31:41Z",
-      "url": "https://github.com/FUNDSEARCHPRO/local-writing-studio/pull/46"
     },
     {
       "created_at": "2026-12-24T14:48:27Z",
@@ -577,6 +618,38 @@
   ],
   "open": [
     {
+      "created_at": "2026-12-24T09:36:04Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Add offline rolling coverage monitoring example",
+      "updated_at": "2026-12-25T09:02:33Z",
+      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7"
+    },
+    {
+      "created_at": "2026-12-25T05:27:14Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Support explicit mappings for alternate CSV headers",
+      "updated_at": "2026-12-25T05:27:56Z",
+      "url": "https://github.com/faresnov/shopfloor-insights/pull/5"
+    },
+    {
+      "created_at": "2026-12-25T04:33:09Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Resume benchmark comparisons from completed records",
+      "updated_at": "2026-12-25T04:33:09Z",
+      "url": "https://github.com/oakb1ack/caladan/pull/315"
+    },
+    {
+      "created_at": "2026-12-24T20:36:26Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Add exact exploration propensities and off-policy evaluation",
+      "updated_at": "2026-12-24T20:36:26Z",
+      "url": "https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13"
+    },
+    {
       "created_at": "2026-12-24T20:23:09Z",
       "draft": false,
       "merged_at": null,
@@ -591,14 +664,6 @@
       "title": "Add opt-in same-origin checks for static exports",
       "updated_at": "2026-12-24T20:16:27Z",
       "url": "https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3"
-    },
-    {
-      "created_at": "2026-12-24T20:06:41Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add data quality report CLI with JSON output",
-      "updated_at": "2026-12-24T20:06:41Z",
-      "url": "https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5"
     },
     {
       "created_at": "2026-12-24T19:48:40Z",
@@ -617,22 +682,6 @@
       "url": "https://github.com/graphistry/pygraphistry/pull/2980"
     },
     {
-      "created_at": "2026-12-24T05:33:02Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Export documented prompt and cluster types",
-      "updated_at": "2026-12-24T17:39:09Z",
-      "url": "https://github.com/neul-labs/fastagentic/pull/91"
-    },
-    {
-      "created_at": "2026-12-24T09:36:04Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add offline rolling coverage monitoring example",
-      "updated_at": "2026-12-24T16:20:02Z",
-      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7"
-    },
-    {
       "created_at": "2026-12-24T14:56:33Z",
       "draft": false,
       "merged_at": null,
@@ -647,14 +696,6 @@
       "title": "feat: include unchanged coverage rows on request",
       "updated_at": "2026-12-24T08:47:23Z",
       "url": "https://github.com/shoubhitroy-create/coverwhy/pull/18"
-    },
-    {
-      "created_at": "2026-12-24T07:23:34Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix(tests): configure asyncio fixture scope and Ruff",
-      "updated_at": "2026-12-24T08:06:53Z",
-      "url": "https://github.com/PicadoLabs/terminal-agent/pull/26"
     },
     {
       "created_at": "2026-11-05T10:53:57Z",
@@ -714,5 +755,5 @@
     }
   ],
   "pr_as_of": "2026-12-25",
-  "public_repos": 47
+  "public_repos": 52
 }

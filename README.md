@@ -61,7 +61,7 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 I contribute fixes, regression tests, and analytical tooling to upstream projects. 
 
 <!-- PR-SUMMARY:START -->
-As of 2026-12-25, GitHub lists **22 merged public external PRs across 19 upstream repositories**, **14 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
+As of 2026-12-25, GitHub lists **27 merged public external PRs across 24 upstream repositories**, **14 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
 | Selected merged PR | Contribution |

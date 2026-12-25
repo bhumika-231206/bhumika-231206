@@ -2,21 +2,22 @@
 
 PR snapshot: **2026-12-25** (public external repositories only).
 
-As of 2026-12-25, GitHub lists **22 merged public external PRs across 19 upstream repositories**, **14 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
+As of 2026-12-25, GitHub lists **27 merged public external PRs across 24 upstream repositories**, **14 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 22 |
+| 2026-12 | 27 |
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 13 |
+| Other engineering | 17 |
 | ML / statistics | 3 |
 | Data analysis | 3 |
+| Data engineering | 1 |
 | Scientific computing | 1 |
 | AI evaluation | 1 |
 | Experiment tooling | 1 |
@@ -25,6 +26,11 @@ As of 2026-12-25, GitHub lists **22 merged public external PRs across 19 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [PicadoLabs/terminal-agent #26](https://github.com/PicadoLabs/terminal-agent/pull/26) | fix(tests): configure asyncio fixture scope and Ruff | Other engineering | Merged | 2026-12-25 |
+| [sultanofficial717/pulsegrid-data-fabric-v2 #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) | Add data quality report CLI with JSON output | Data engineering | Merged | 2026-12-25 |
+| [LibreEvolve/libreevolve #842](https://github.com/LibreEvolve/libreevolve/pull/842) | Add graceful graph labeling benchmark | Other engineering | Merged | 2026-12-25 |
+| [neul-labs/fastagentic #91](https://github.com/neul-labs/fastagentic/pull/91) | Export documented prompt and cluster types | Other engineering | Merged | 2026-12-24 |
+| [VirInvictus/bindery-cli #279](https://github.com/VirInvictus/bindery-cli/pull/279) | Add structured doctor diagnostics and safe automation quickstart | Other engineering | Merged | 2026-12-24 |
 | [study8677/ai-status-hub #52](https://github.com/study8677/ai-status-hub/pull/52) | fix(report): escape pipes in Markdown service names | Other engineering | Merged | 2026-12-24 |
 | [study8677/architecture-copilot #70](https://github.com/study8677/architecture-copilot/pull/70) | fix(inventory): recognize Terraform JSON configuration | Other engineering | Merged | 2026-12-24 |
 | [modelpath-dev/Distill #52](https://github.com/modelpath-dev/Distill/pull/52) | fix: keep JSX text quotes from hiding subsequent tests | Other engineering | Merged | 2026-12-24 |
@@ -52,15 +58,15 @@ As of 2026-12-25, GitHub lists **22 merged public external PRs across 19 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) | Add offline rolling coverage monitoring example | ML / statistics | Open | 2026-12-25 |
+| [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) | Support explicit mappings for alternate CSV headers | Other engineering | Open | 2026-12-25 |
+| [oakb1ack/caladan #315](https://github.com/oakb1ack/caladan/pull/315) | Resume benchmark comparisons from completed records | Other engineering | Open | 2026-12-25 |
+| [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | Other engineering | Open | 2026-12-24 |
 | [OMPATHAKOP/creator-skills #16](https://github.com/OMPATHAKOP/creator-skills/pull/16) | Add SRT and WebVTT caption converter skill | Other engineering | Open | 2026-12-24 |
 | [teamavenisdigital-bot/avenis-linkcheck #3](https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3) | Add opt-in same-origin checks for static exports | Other engineering | Open | 2026-12-24 |
-| [sultanofficial717/pulsegrid-data-fabric-v2 #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) | Add data quality report CLI with JSON output | Data engineering | Open | 2026-12-24 |
 | [aliomar139/dblp-explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) | Fix topic keyword matching at word starts | Data engineering | Open | 2026-12-24 |
-| [neul-labs/fastagentic #91](https://github.com/neul-labs/fastagentic/pull/91) | Export documented prompt and cluster types | Other engineering | Open | 2026-12-24 |
-| [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) | Add offline rolling coverage monitoring example | ML / statistics | Open | 2026-12-24 |
 | [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Other engineering | Open | 2026-12-24 |
 | [shoubhitroy-create/coverwhy #18](https://github.com/shoubhitroy-create/coverwhy/pull/18) | feat: include unchanged coverage rows on request | Other engineering | Open | 2026-12-24 |
-| [PicadoLabs/terminal-agent #26](https://github.com/PicadoLabs/terminal-agent/pull/26) | fix(tests): configure asyncio fixture scope and Ruff | Other engineering | Open | 2026-12-24 |
 | [docling-project/docling-core #979](https://github.com/docling-project/docling-core/pull/979) | fix(serializer): serialize table footnotes with inline content | Data engineering | Open | 2026-12-21 |
 | [sympy/sympy #31863](https://github.com/sympy/sympy/pull/31863) | Fix DomainMatrix equality for non-matrix operands | Scientific computing | Open | 2026-12-20 |
 | [huggingface/datasets #8962](https://github.com/huggingface/datasets/pull/8962) | Fix : 3D format detection when texture files outnumber models | Data engineering | Open | 2026-12-05 |
