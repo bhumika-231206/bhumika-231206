@@ -4,7 +4,7 @@ The profile embeds repository-backed graphics under docs/assets/. The daily refr
 
 ## Publish the portfolio
 
-In this repository, open Settings → Pages, select Deploy from a branch, choose main and /docs, and save. After GitHub reports successful deployment, add the published URL to your profile website field and README. The expected project site URL is https://bhumika-231206.github.io/bhumika-231206/ (verify after deployment).
+Published on 2026-12-25 from `main` / `docs` using GitHub Pages. Live portfolio: https://bhumika-231206.github.io/bhumika-231206/. The site and contribution dashboard were verified in a browser, and the public GitHub profile website links to the portfolio.
 
 ## Apply project social previews
 
