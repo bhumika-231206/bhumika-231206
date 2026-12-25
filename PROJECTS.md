@@ -31,6 +31,9 @@ A recruiter-oriented index of public, reviewed project evidence. The source repo
 | Reproducible ML evaluation | [QueueLess research report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) |
 | Calibration and scoring | [Macro Brief Agent #5](https://github.com/waaaaaaaowww/macro-brief-agent/pull/5) — merged |
 | ML data leakage diagnostics | [ML Failure Lab #152](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/152) — merged |
+| Data quality and CDC reporting | [PulseGrid #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) — merged |
+| Graph benchmarking and verification | [LibreEvolve #842](https://github.com/LibreEvolve/libreevolve/pull/842) — merged |
+| Research metadata matching | [DBLP Explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) — merged |
 | Statistical data validation | [Overfit Audit #156](https://github.com/javadzareei/overfit-audit/pull/156) — merged |
 | Geospatial analysis | [OpenUHI #112](https://github.com/Joaquincuevas/openuhi/pull/112) — merged |
 | Scientific computing | [RASPA Skill #13](https://github.com/yimi528/RASPA-Skill/pull/13) — merged |
@@ -38,3 +41,4 @@ A recruiter-oriented index of public, reviewed project evidence. The source repo
 | Regression testing | [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) — merged |
 
 [Curated contribution cases](CONTRIBUTIONS.md) · [Current automated tracker](OPEN_SOURCE_TRACKER.md) · [Portfolio source](docs/index.html)
+

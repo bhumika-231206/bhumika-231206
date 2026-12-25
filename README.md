@@ -17,6 +17,12 @@ Second-year B.Tech CSE student at IIIT Vadodara – International Campus Diu
 
 I build research-driven software that connects machine learning, statistical evaluation, and practical applications. I'm particularly interested in reproducible ML experiments, reliable data pipelines, and open-source engineering.
 
+<!-- PR-SUMMARY:START -->
+As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstream repositories**, **17 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
+<!-- PR-SUMMARY:END -->
+
+**[Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**
+
 ## Featured projects
 
 ### [QueueLess](https://github.com/bhumika-231206/QueueLess) — Applied ML research & queue intelligence
@@ -58,11 +64,7 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 ## Open-source engineering
 
-I contribute fixes, regression tests, and analytical tooling to upstream projects. 
-
-<!-- PR-SUMMARY:START -->
-As of 2026-12-25, GitHub lists **27 merged public external PRs across 24 upstream repositories**, **14 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
-<!-- PR-SUMMARY:END -->
+I contribute fixes, regression tests, and analytical tooling to upstream projects.
 
 | Selected merged PR | Contribution |
 | --- | --- |
@@ -71,6 +73,9 @@ As of 2026-12-25, GitHub lists **27 merged public external PRs across 24 upstrea
 | [ML Failure Lab #152](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/152) | Privacy-conscious split-overlap reporting and leakage diagnostics |
 | [Overfit Audit #156](https://github.com/javadzareei/overfit-audit/pull/156) | Statistical CLI data validation and regression testing |
 | [RASPA Skill #13](https://github.com/yimi528/RASPA-Skill/pull/13) | Validated scientific mixture-selectivity calculation |
+| [PulseGrid #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) | Data-quality reporting CLI with consistent SQLite snapshots and CDC quarantine counters |
+| [LibreEvolve #842](https://github.com/LibreEvolve/libreevolve/pull/842) | Graph-labeling benchmark, exact verifier, and separate held-out evaluator |
+| [DBLP Explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) | Unicode-aware research-topic matching and regression coverage |
 | [OpenUHI #113](https://github.com/Joaquincuevas/openuhi/pull/113) | Offline city information CLI |
 | [agentest #1108](https://github.com/srpadmanabhuni/agentest/pull/1108) | Deterministic AI agent evaluation traces |
 | [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) | Spring regression testing for payment data projection |
@@ -92,6 +97,8 @@ As of 2026-12-25, GitHub lists **27 merged public external PRs across 24 upstrea
 | Engineering | Git · Docker · GitHub Actions · pytest · Ruff · Playwright · Postman |
 
 ## GitHub activity
+
+[![Profile data refresh](https://github.com/bhumika-231206/bhumika-231206/actions/workflows/refresh-profile.yml/badge.svg)](https://github.com/bhumika-231206/bhumika-231206/actions/workflows/refresh-profile.yml)
 
 ![GitHub statistics](docs/assets/stats.svg)
 
@@ -122,5 +129,3 @@ Working on AI and product initiatives, procurement analytics, automation, and pr
 Interested in applied ML, data science, and software engineering internship opportunities.
 
 </div>
-
-

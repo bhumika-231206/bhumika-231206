@@ -15,7 +15,16 @@ DOMAINS = {
     "agentest": "AI evaluation", "variant-ab-testing": "Experiment tooling",
     "docling-core": "Data engineering", "dblp-explorer": "Data engineering",
     "seniords": "ML / statistics", "tensordict": "ML / statistics",
-    "strands-decider": "AI evaluation"
+    "strands-decider": "AI evaluation",
+    "libreevolve": "AI evaluation", "ads-ranking-pipeline": "ML / statistics",
+    "caladan": "Scientific computing", "shopfloor-insights": "Data analysis",
+    "noxforge": "Experiment tooling", "local-writing-studio": "AI evaluation",
+    "ai-status-hub": "Developer tooling", "architecture-copilot": "Developer tooling",
+    "bindery-cli": "Developer tooling", "distill": "Developer tooling",
+    "wirecheck": "Developer tooling", "coverwhy": "Developer tooling",
+    "avenis-linkcheck": "Developer tooling", "packready": "Developer tooling",
+    "branchweft": "Developer tooling", "terminal-agent": "Developer tooling",
+    "creator-skills": "Developer tooling", "rebulk": "Developer tooling"
 }
 URL = re.compile(r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)/pull/([0-9]+)")
 
@@ -67,8 +76,14 @@ def render_tracker(data):
     lines = ["# Automated open-source tracker", "", f"PR snapshot: **{date}** (public external repositories only).", "", summary,
              "", "## Monthly merged pull requests", "", "| Month (UTC) | Merged PRs |", "| --- | ---: |"]
     lines += [f"| {m} | {n} |" for m,n in sorted(months.items(),reverse=True)]
+    lines += ["", "## Latest merged contributions", ""]
+    recent = sorted(merged, key=lambda p: (p["merged_at"], p["url"]), reverse=True)[:5]
+    for pr in recent:
+        owner, repo, num = parts(pr)
+        title = html.escape(pr["title"].replace("\n", " "))
+        lines.append(f"- [{owner}/{repo} #{num}]({pr['url']}) — {title} ({pr['merged_at'][:10]} UTC)")
     lines += ["", "## Technical domains (editorial classification)", "", "| Domain | Merged PRs |", "| --- | ---: |"]
-    lines += [f"| {d} | {n} |" for d,n in Counter(domain(p) for p in merged).most_common()]
+    lines += [f"| {d} | {n} |" for d,n in sorted(Counter(domain(p) for p in merged).items(), key=lambda pair: (-pair[1], pair[0]))]
     entries = []
     for heading, group, label in [("Merged", merged, "Merged"), ("Open (non-draft)", [p for p in open_prs if not p["draft"]], "Open"), ("Draft", [p for p in open_prs if p["draft"]], "Draft"), ("Closed without merge", closed, "Closed unmerged")]:
         lines += ["", "## "+heading, "", "| Pull request | Change | Domain | Status | Merge / last update (UTC) |", "| --- | --- | --- | --- | --- |"]
@@ -93,3 +108,4 @@ def render_dashboard(entries, months, counts, date):
     for k,v in replacements.items():
         template=template.replace(k,v)
     (ROOT/"docs"/"contributions.html").write_text(template,encoding="utf-8")
+

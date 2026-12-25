@@ -12,11 +12,14 @@ A curated record of my changes to external projects, with direct upstream pull r
 | [ML Failure Lab #152](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/152) | Added opt-in suppression of example rows from split-overlap reporting while retaining counts and fractions; not a complete privacy guarantee. | Six regression cases; 554 local tests passed; Ruff passed. |
 | [Overfit Audit #156](https://github.com/javadzareei/overfit-audit/pull/156) | Corrected statistical CSV validation diagnostics to report the first nonnumeric value, including decimal-comma inputs. | 707 local tests passed; Ruff and mypy passed. |
 | [RASPA Skill #13](https://github.com/yimi528/RASPA-Skill/pull/13) | Implemented validated scientific CO2/Xe mixture selectivity without artificial epsilon; rejected invalid inputs and preserved review flags. | 31 tests passed, 1 optional engine test skipped; synthetic selectivity 6.0. |
+| [PulseGrid #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) | Added consistent SQLite data-quality reporting with precise duplicate and quarantine counters, including stale CDC handling. | 20 local tests; five new regression cases; 5,000-tick and 1,000-tick demo runs. |
+| [LibreEvolve #842](https://github.com/LibreEvolve/libreevolve/pull/842) | Added a graceful graph-labeling benchmark with integer-only verification, constructive seed and a separately callable held-out evaluator. The holdout is not hidden from the repository. | 377 focused tests including 14 new tests; package build and public-case wheel verification. |
+| [DBLP Explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) | Replaced unrestricted keyword substring matching with Unicode-aware word-start matching, preserving legitimate hyphenated or suffixed terms. | 80 backend tests; 9,474-record sample build. Full-database performance not measured. |
 
 ### Current work in review — not merged at verification
 
+- [Ads Ranking Pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13): off-policy evaluation with exact propensity logging, IPS/SNIPS/doubly robust estimates and explicit effective sample size. Eight-seed synthetic benchmark; low ESS and no weighted-model AUC improvement were reported. Full upstream CI remains unverified.
 - [Delivery Time Quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7): chronological conformal coverage monitoring, windowed Wilson intervals and insufficient-data labeling. 49 local tests reported.
-- [PulseGrid #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5): SQLite data quality report with consistent snapshot, duplicate/quarantine counters and unavailable values for failed runs. 20 local tests reported.
 - [PyGraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) (draft): preserved ordered RETURN column schema for empty MATCH results, with pandas and Polars regression coverage.
 
 Test counts are the PR authors' recorded verification, not independently rerun in this profile update. The records are educational engineering evidence; they do not imply a maintainer role or independent professional employment.
@@ -62,5 +65,6 @@ The following historical record preserves the 12 merged external PRs verified at
 I use issue reproduction, targeted regression tests, project checks, and maintainer review to guide contributions. Many changes were implemented or tested with Codex assistance, as disclosed in the individual PRs. Test figures above are from the linked PR verification reports, not new reruns.
 
 [All public pull requests authored by me](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests) · [Back to profile](README.md)
+
 
 
