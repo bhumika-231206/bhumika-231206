@@ -21,7 +21,7 @@ I build research-driven software that connects machine learning, statistical eva
 As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstream repositories**, **17 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
-**[Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**
+**[Personal portfolio](https://bhumika-231206.github.io/bhumika-231206/) · [Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution dashboard](https://bhumika-231206.github.io/bhumika-231206/contributions.html) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**
 
 ## Featured projects
 
