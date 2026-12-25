@@ -13,4 +13,3 @@ const search=document.getElementById('query'),status=document.getElementById('st
 function filter(){const q=search.value.trim().toLowerCase();let n=0;for(const row of rows){const show=(!q||row.textContent.toLowerCase().includes(q))&&(!status.value||row.dataset.status===status.value)&&(!domain.value||row.dataset.domain===domain.value);row.hidden=!show;if(show)n++}result.textContent=n+' matching contribution'+(n===1?'':'s')}
 search.addEventListener('input',filter);status.addEventListener('change',filter);domain.addEventListener('change',filter);
 </script></body></html>
-
