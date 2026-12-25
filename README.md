@@ -21,7 +21,7 @@ I build research-driven software that connects machine learning, statistical eva
 As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstream repositories**, **17 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
-**[Personal portfolio](https://bhumika-231206.github.io/bhumika-231206/) · [Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution dashboard](https://bhumika-231206.github.io/bhumika-231206/contributions.html) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**
+**[Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**
 
 ## Featured projects
 
@@ -81,7 +81,7 @@ I contribute fixes, regression tests, and analytical tooling to upstream project
 | [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) | Spring regression testing for payment data projection |
 | [Variant A/B Testing #37](https://github.com/Arghyadevs/Variant-AB-Testing/pull/37) | Accessible experiment registry result count |
 
-**[Explore my verified contribution portfolio →](CONTRIBUTIONS.md)** · [Automated PR tracker](OPEN_SOURCE_TRACKER.md) · [All authored PRs](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests)
+**[Explore my verified contribution case studies →](CONTRIBUTIONS.md)** · [Automated PR tracker](OPEN_SOURCE_TRACKER.md) · [All authored PRs](https://github.com/search?q=author%3Abhumika-231206+is%3Apr&type=pullrequests)
 
 ## Technical toolkit
 
@@ -110,9 +110,9 @@ I contribute fixes, regression tests, and analytical tooling to upstream project
 
 These cards use GitHub contribution data and verified public pull requests. See the dated [snapshot and source data](docs/assets/profile-data.json). A [daily refresh workflow](.github/workflows/refresh-profile.yml) is configured to update the cards and tracker without external statistics-card services.
 
-## Portfolio & project previews
+## Project previews
 
-[Portfolio website source](docs/index.html) · [Contribution dashboard source](docs/contributions.html) · [Project evidence guide](PROJECTS.md) · [QueueLess social preview](docs/assets/queueless-preview.png) · [OpenSource Compass social preview](docs/assets/compass-preview.png) · [PhishGuard project preview](docs/assets/phishguard-preview.svg)
+[Project evidence guide](PROJECTS.md) · [QueueLess social preview](docs/assets/queueless-preview.png) · [OpenSource Compass social preview](docs/assets/compass-preview.png) · [PhishGuard project preview](docs/assets/phishguard-preview.svg)
 
 ## Experience & education
 
