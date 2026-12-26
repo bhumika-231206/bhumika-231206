@@ -8,6 +8,6 @@ Reviewed 2026-12-26. Scope: public owner-created flagship projects (QueueLess an
 | Dependency controls | Hash-locked Python environments, npm lock and CI audit | Python lock, npm lock |
 | Documentation | [Architecture diagrams](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE_DIAGRAMS.md), model/dataset cards, changelog | [Architecture](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/architecture.md), API docs, [security policy](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/SECURITY.md) |
 | Demo evidence | Labeled synthetic scenarios and screenshots; no real-world validation | Labeled fixture screenshots and hosted application |
-| Coverage | No verified published coverage metric | No verified published coverage metric |
+| Coverage | Measured in backend CI job summary; see latest successful run | Measured in backend CI job summary; see latest successful run |
 
-Priority follow-ups: add useful contribution and issue templates; keep security reporting private; use conservative dependency update proposals; do not replace tested hash locks or publish unverified coverage. A separate code-scanning workflow should only be enabled after checking compatibility and execution limits. Existing tests and release evidence remain the authoritative record.
+Contribution templates, review-only dependency proposals, documentation evidence checks and public CodeQL workflows are configured. The [automated health report](REPOSITORY_HEALTH.md) records the latest observed execution status; do not infer clean security findings or coverage from configuration alone. Existing tests and release evidence remain authoritative.

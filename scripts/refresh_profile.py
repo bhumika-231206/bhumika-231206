@@ -2,6 +2,7 @@
 import argparse
 from tracker_helpers import render_tracker, validated
 from impact_helpers import refresh_technology, render_impact, render_research
+from repo_health import collect, render_health, render_milestones
 import datetime as dt
 import html
 import json
@@ -144,6 +145,7 @@ def render(data):
     render_tracker(data)
     render_impact(data)
     render_research()
+    render_milestones(data)
 
 
 if __name__ == "__main__":
@@ -159,5 +161,6 @@ if __name__ == "__main__":
             print(f"Technology refresh unavailable; retaining dated snapshot ({type(exc).__name__})")
     render(data)
     if not args.snapshot:
+        render_health(collect(api), data["pr_as_of"])
         DATA.write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")
 

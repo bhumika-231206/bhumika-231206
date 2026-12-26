@@ -132,6 +132,10 @@ These cards use GitHub contribution data and verified public pull requests. See 
 
 ## Coding & contribution achievements
 
+![Verified contribution milestones](docs/assets/milestones.svg)
+
+[Automated public repository health](REPOSITORY_HEALTH.md) · [QueueLess walkthrough](https://github.com/bhumika-231206/QueueLess/blob/main/docs/demo-walkthrough.gif) · [Compass walkthrough](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/demo-walkthrough.gif)
+
 [GitHub achievements](https://github.com/bhumika-231206?tab=achievements) · [LeetCode profile and current statistics](https://leetcode.com/u/DebugDiva07/) · [CodeChef](https://www.codechef.com/users/gold_sheep_63)
 
 ## Experience & education
