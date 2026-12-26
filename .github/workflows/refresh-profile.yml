@@ -10,6 +10,8 @@ on:
       - 'scripts/impact_helpers.py'
       - 'scripts/repo_health.py'
       - 'tests/test_repo_health.py'
+      - 'tests/test_research_leakage.py'
+      - 'research/**'
       - 'tests/test_impact.py'
       - 'tests/test_profile_refresh.py'
       - 'scripts/dashboard_template.html'
