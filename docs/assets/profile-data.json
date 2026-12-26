@@ -397,9 +397,17 @@
     "2026-12-23": 2,
     "2026-12-24": 72,
     "2026-12-25": 36,
-    "2026-12-26": 17
+    "2026-12-26": 19
   },
   "merged": [
+    {
+      "created_at": "2026-12-26T05:30:50Z",
+      "draft": false,
+      "merged_at": "2026-12-26T14:40:00Z",
+      "title": "fix(xlsx): bound ZIP decompression and disk loading",
+      "updated_at": "2026-12-26T14:40:00Z",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/pull/99"
+    },
     {
       "created_at": "2026-12-25T18:10:11Z",
       "draft": false,
@@ -659,11 +667,43 @@
   ],
   "open": [
     {
+      "created_at": "2026-12-26T06:31:01Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(audit): add revision fact-preservation check",
+      "updated_at": "2026-12-26T14:42:12Z",
+      "url": "https://github.com/seira-14/unslop/pull/12"
+    },
+    {
+      "created_at": "2026-12-24T19:17:38Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "fix(gfql): preserve RETURN columns when required MATCH is empty",
+      "updated_at": "2026-12-26T14:41:40Z",
+      "url": "https://github.com/graphistry/pygraphistry/pull/2980"
+    },
+    {
+      "created_at": "2026-11-02T20:02:48Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix: Fixed incorrect split sizes for float proportions",
+      "updated_at": "2026-12-26T14:41:01Z",
+      "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019"
+    },
+    {
+      "created_at": "2026-12-24T20:36:26Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Add exact exploration propensities and off-policy evaluation",
+      "updated_at": "2026-12-26T14:40:19Z",
+      "url": "https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13"
+    },
+    {
       "created_at": "2026-12-25T17:10:38Z",
       "draft": false,
       "merged_at": null,
       "title": "Save and resume interrupted chaos, fidelity and FQE benchmark work",
-      "updated_at": "2026-12-26T09:04:01Z",
+      "updated_at": "2026-12-26T14:39:43Z",
       "url": "https://github.com/CLICKPCLICK/modo-sim/pull/105"
     },
     {
@@ -671,8 +711,32 @@
       "draft": false,
       "merged_at": null,
       "title": "Add historical filters to the public matches API",
-      "updated_at": "2026-12-26T08:42:03Z",
+      "updated_at": "2026-12-26T14:00:07Z",
       "url": "https://github.com/odota/core/pull/3028"
+    },
+    {
+      "created_at": "2026-12-25T05:27:14Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Support explicit mappings for alternate CSV headers",
+      "updated_at": "2026-12-26T13:59:37Z",
+      "url": "https://github.com/faresnov/shopfloor-insights/pull/5"
+    },
+    {
+      "created_at": "2026-12-24T09:36:04Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Add offline rolling coverage monitoring example",
+      "updated_at": "2026-12-26T13:59:14Z",
+      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7"
+    },
+    {
+      "created_at": "2026-12-26T06:43:34Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "email: import mbox messages and threads",
+      "updated_at": "2026-12-26T13:58:51Z",
+      "url": "https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24"
     },
     {
       "created_at": "2026-12-26T08:26:36Z",
@@ -707,22 +771,6 @@
       "url": "https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22"
     },
     {
-      "created_at": "2026-12-26T06:43:34Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "email: import mbox messages and threads",
-      "updated_at": "2026-12-26T06:43:34Z",
-      "url": "https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24"
-    },
-    {
-      "created_at": "2026-12-26T06:31:01Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "feat(audit): add revision fact-preservation check",
-      "updated_at": "2026-12-26T06:31:01Z",
-      "url": "https://github.com/seira-14/unslop/pull/12"
-    },
-    {
       "created_at": "2026-12-26T06:23:44Z",
       "draft": false,
       "merged_at": null,
@@ -731,28 +779,12 @@
       "url": "https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27"
     },
     {
-      "created_at": "2026-12-26T05:30:50Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix(xlsx): bound ZIP decompression and disk loading",
-      "updated_at": "2026-12-26T05:30:50Z",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/pull/99"
-    },
-    {
       "created_at": "2026-12-25T17:55:39Z",
       "draft": true,
       "merged_at": null,
       "title": "feat(diff): add optional statistical significance tests",
       "updated_at": "2026-12-25T17:55:39Z",
       "url": "https://github.com/Tmwonder1/evalkit-dev/pull/12"
-    },
-    {
-      "created_at": "2026-12-25T05:27:14Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Support explicit mappings for alternate CSV headers",
-      "updated_at": "2026-12-25T16:20:58Z",
-      "url": "https://github.com/faresnov/shopfloor-insights/pull/5"
     },
     {
       "created_at": "2026-12-25T16:20:38Z",
@@ -771,22 +803,6 @@
       "url": "https://github.com/iamdadzilla/courier/pull/97"
     },
     {
-      "created_at": "2026-12-24T09:36:04Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add offline rolling coverage monitoring example",
-      "updated_at": "2026-12-25T09:02:33Z",
-      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7"
-    },
-    {
-      "created_at": "2026-12-24T20:36:26Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add exact exploration propensities and off-policy evaluation",
-      "updated_at": "2026-12-24T20:36:26Z",
-      "url": "https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13"
-    },
-    {
       "created_at": "2026-12-24T20:23:09Z",
       "draft": false,
       "merged_at": null,
@@ -801,14 +817,6 @@
       "title": "Add opt-in same-origin checks for static exports",
       "updated_at": "2026-12-24T20:16:27Z",
       "url": "https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3"
-    },
-    {
-      "created_at": "2026-12-24T19:17:38Z",
-      "draft": true,
-      "merged_at": null,
-      "title": "fix(gfql): preserve RETURN columns when required MATCH is empty",
-      "updated_at": "2026-12-24T19:17:38Z",
-      "url": "https://github.com/graphistry/pygraphistry/pull/2980"
     },
     {
       "created_at": "2026-12-24T14:56:33Z",
@@ -865,14 +873,6 @@
       "title": "Fix : 3D format detection when texture files outnumber models",
       "updated_at": "2026-12-05T07:43:05Z",
       "url": "https://github.com/huggingface/datasets/pull/8962"
-    },
-    {
-      "created_at": "2026-11-02T20:02:48Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix: Fixed incorrect split sizes for float proportions",
-      "updated_at": "2026-11-20T20:05:26Z",
-      "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019"
     },
     {
       "created_at": "2026-11-05T14:36:39Z",

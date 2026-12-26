@@ -2,21 +2,21 @@
   "as_of": "2026-12-26",
   "repos": {
     "QueueLess": {
-      "ref": "1e8d0c1dfb1282b39fe925f87911848154b9468a",
       "counts": {
-        "TypeScript": 25,
         "CSS": 1,
         "Python": 87,
-        "SQL": 1
-      }
+        "SQL": 1,
+        "TypeScript": 25
+      },
+      "ref": "1e8d0c1dfb1282b39fe925f87911848154b9468a"
     },
     "opensource-compass-v2": {
-      "ref": "f39215ef7e647bef69c0252d06984593810c5d72",
       "counts": {
-        "Python": 13,
+        "CSS": 1,
         "JavaScript": 10,
-        "CSS": 1
-      }
+        "Python": 13
+      },
+      "ref": "f39215ef7e647bef69c0252d06984593810c5d72"
     }
   }
 }
