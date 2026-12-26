@@ -2,21 +2,21 @@
 
 PR snapshot: **2026-12-26** (public external repositories only).
 
-As of 2026-12-26, GitHub lists **33 merged public external PRs across 30 upstream repositories**, **23 open non-draft PRs**, **4 drafts**, and **3 closed without merge**.
+As of 2026-12-26, GitHub lists **34 merged public external PRs across 31 upstream repositories**, **22 open non-draft PRs**, **4 drafts**, and **3 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 33 |
+| 2026-12 | 34 |
 
 ## Latest merged contributions
 
+- [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) — Support explicit mappings for alternate CSV headers (2026-12-26 UTC)
 - [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) — fix(xlsx): bound ZIP decompression and disk loading (2026-12-26 UTC)
 - [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) — perf(validation): vectorize financial amount, timing and inventory controls (2026-12-26 UTC)
 - [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) — fix: preserve dataclass defaults and list projections (2026-12-25 UTC)
 - [mkspillai/futures-session-toolkit #4](https://github.com/mkspillai/futures-session-toolkit/pull/4) — Add read-only UTC bar interval diagnostics (2026-12-25 UTC)
-- [oakb1ack/caladan #315](https://github.com/oakb1ack/caladan/pull/315) — Resume benchmark comparisons from completed records (2026-12-25 UTC)
 
 ## Technical domains (editorial classification)
 
@@ -24,7 +24,7 @@ As of 2026-12-26, GitHub lists **33 merged public external PRs across 30 upstrea
 | --- | ---: |
 | Developer tooling | 9 |
 | Other engineering | 8 |
-| Data analysis | 4 |
+| Data analysis | 5 |
 | AI evaluation | 3 |
 | Data engineering | 3 |
 | ML / statistics | 3 |
@@ -35,6 +35,7 @@ As of 2026-12-26, GitHub lists **33 merged public external PRs across 30 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) | Support explicit mappings for alternate CSV headers | Data analysis | Merged | 2026-12-26 |
 | [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) | fix(xlsx): bound ZIP decompression and disk loading | Other engineering | Merged | 2026-12-26 |
 | [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) | perf(validation): vectorize financial amount, timing and inventory controls | Data engineering | Merged | 2026-12-26 |
 | [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) | fix: preserve dataclass defaults and list projections | Developer tooling | Merged | 2026-12-25 |
@@ -73,12 +74,12 @@ As of 2026-12-26, GitHub lists **33 merged public external PRs across 30 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Open | 2026-12-26 |
+| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Open | 2026-12-26 |
 | [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Open | 2026-12-26 |
 | [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | ML / statistics | Open | 2026-12-26 |
 | [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | ML / statistics | Open | 2026-12-26 |
-| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Open | 2026-12-26 |
 | [odota/core #3028](https://github.com/odota/core/pull/3028) | Add historical filters to the public matches API | Other engineering | Open | 2026-12-26 |
-| [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) | Support explicit mappings for alternate CSV headers | Data analysis | Open | 2026-12-26 |
 | [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) | Add offline rolling coverage monitoring example | ML / statistics | Open | 2026-12-26 |
 | [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Open | 2026-12-26 |
 | [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Open | 2026-12-26 |
@@ -90,7 +91,6 @@ As of 2026-12-26, GitHub lists **33 merged public external PRs across 30 upstrea
 | [iamdadzilla/courier #97](https://github.com/iamdadzilla/courier/pull/97) | Support labels on contact email creation and updates | Other engineering | Open | 2026-12-25 |
 | [OMPATHAKOP/creator-skills #16](https://github.com/OMPATHAKOP/creator-skills/pull/16) | Add SRT and WebVTT caption converter skill | Developer tooling | Open | 2026-12-24 |
 | [teamavenisdigital-bot/avenis-linkcheck #3](https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3) | Add opt-in same-origin checks for static exports | Developer tooling | Open | 2026-12-24 |
-| [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Open | 2026-12-24 |
 | [shoubhitroy-create/coverwhy #18](https://github.com/shoubhitroy-create/coverwhy/pull/18) | feat: include unchanged coverage rows on request | Developer tooling | Open | 2026-12-24 |
 | [docling-project/docling-core #979](https://github.com/docling-project/docling-core/pull/979) | fix(serializer): serialize table footnotes with inline content | Data engineering | Open | 2026-12-21 |
 | [sympy/sympy #31863](https://github.com/sympy/sympy/pull/31863) | Fix DomainMatrix equality for non-matrix operands | Scientific computing | Open | 2026-12-20 |

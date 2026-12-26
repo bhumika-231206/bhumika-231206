@@ -397,9 +397,17 @@
     "2026-12-23": 2,
     "2026-12-24": 72,
     "2026-12-25": 36,
-    "2026-12-26": 19
+    "2026-12-26": 26
   },
   "merged": [
+    {
+      "created_at": "2026-12-25T05:27:14Z",
+      "draft": false,
+      "merged_at": "2026-12-26T15:40:55Z",
+      "title": "Support explicit mappings for alternate CSV headers",
+      "updated_at": "2026-12-26T15:40:56Z",
+      "url": "https://github.com/faresnov/shopfloor-insights/pull/5"
+    },
     {
       "created_at": "2026-12-26T05:30:50Z",
       "draft": false,
@@ -667,6 +675,22 @@
   ],
   "open": [
     {
+      "created_at": "2026-12-24T14:56:33Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat: show sample ranges in benchmark summaries",
+      "updated_at": "2026-12-26T15:56:24Z",
+      "url": "https://github.com/rafael12g/noxforge/pull/6"
+    },
+    {
+      "created_at": "2026-12-25T17:10:38Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Save and resume interrupted chaos, fidelity and FQE benchmark work",
+      "updated_at": "2026-12-26T15:17:05Z",
+      "url": "https://github.com/CLICKPCLICK/modo-sim/pull/105"
+    },
+    {
       "created_at": "2026-12-26T06:31:01Z",
       "draft": false,
       "merged_at": null,
@@ -699,28 +723,12 @@
       "url": "https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13"
     },
     {
-      "created_at": "2026-12-25T17:10:38Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Save and resume interrupted chaos, fidelity and FQE benchmark work",
-      "updated_at": "2026-12-26T14:39:43Z",
-      "url": "https://github.com/CLICKPCLICK/modo-sim/pull/105"
-    },
-    {
       "created_at": "2026-12-25T16:36:00Z",
       "draft": false,
       "merged_at": null,
       "title": "Add historical filters to the public matches API",
       "updated_at": "2026-12-26T14:00:07Z",
       "url": "https://github.com/odota/core/pull/3028"
-    },
-    {
-      "created_at": "2026-12-25T05:27:14Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Support explicit mappings for alternate CSV headers",
-      "updated_at": "2026-12-26T13:59:37Z",
-      "url": "https://github.com/faresnov/shopfloor-insights/pull/5"
     },
     {
       "created_at": "2026-12-24T09:36:04Z",
@@ -819,14 +827,6 @@
       "url": "https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3"
     },
     {
-      "created_at": "2026-12-24T14:56:33Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "feat: show sample ranges in benchmark summaries",
-      "updated_at": "2026-12-24T15:40:13Z",
-      "url": "https://github.com/rafael12g/noxforge/pull/6"
-    },
-    {
       "created_at": "2026-12-24T08:26:58Z",
       "draft": false,
       "merged_at": null,
@@ -884,5 +884,5 @@
     }
   ],
   "pr_as_of": "2026-12-26",
-  "public_repos": 70
+  "public_repos": 71
 }

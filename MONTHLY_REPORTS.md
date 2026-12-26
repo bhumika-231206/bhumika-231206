@@ -6,10 +6,11 @@ Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2026-12 | 33 | 30 |
+| 2026-12 | 34 | 31 |
 
 ## 2026-12 — merged contributions
 
+- 2026-12-26 · [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) — Support explicit mappings for alternate CSV headers · Data analysis
 - 2026-12-26 · [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) — fix(xlsx): bound ZIP decompression and disk loading · Other engineering
 - 2026-12-26 · [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) — perf(validation): vectorize financial amount, timing and inventory controls · Data engineering
 - 2026-12-25 · [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) — fix: preserve dataclass defaults and list projections · Developer tooling
