@@ -18,7 +18,7 @@ Second-year B.Tech CSE student at IIIT Vadodara – International Campus Diu
 I build research-driven software that connects machine learning, statistical evaluation, and practical applications. I'm particularly interested in reproducible ML experiments, reliable data pipelines, and open-source engineering.
 
 <!-- PR-SUMMARY:START -->
-As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstream repositories**, **17 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
+As of 2026-12-26, GitHub lists **32 merged public external PRs across 29 upstream repositories**, **24 open non-draft PRs**, **4 drafts**, and **3 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
 **[Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**

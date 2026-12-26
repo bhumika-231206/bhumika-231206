@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "closed": [
     {
       "created_at": "2026-12-21T11:06:35Z",
@@ -396,9 +396,42 @@
     "2026-12-22": 8,
     "2026-12-23": 2,
     "2026-12-24": 72,
-    "2026-12-25": 21
+    "2026-12-25": 36,
+    "2026-12-26": 17
   },
   "merged": [
+    {
+      "created_at": "2026-12-25T18:10:11Z",
+      "draft": false,
+      "merged_at": "2026-12-26T04:44:03Z",
+      "title": "perf(validation): vectorize financial amount, timing and inventory controls",
+      "updated_at": "2026-12-26T04:44:03Z",
+      "url": "https://github.com/Helios337/FinFlow/pull/21"
+    },
+    {
+      "created_at": "2026-12-25T16:55:35Z",
+      "draft": false,
+      "merged_at": "2026-12-25T21:32:56Z",
+      "title": "fix: preserve dataclass defaults and list projections",
+      "updated_at": "2026-12-25T21:32:57Z",
+      "url": "https://github.com/Toilal/rebulk/pull/186"
+    },
+    {
+      "created_at": "2026-12-25T18:25:35Z",
+      "draft": false,
+      "merged_at": "2026-12-25T19:51:51Z",
+      "title": "Add read-only UTC bar interval diagnostics",
+      "updated_at": "2026-12-25T19:51:51Z",
+      "url": "https://github.com/mkspillai/futures-session-toolkit/pull/4"
+    },
+    {
+      "created_at": "2026-12-25T04:33:09Z",
+      "draft": false,
+      "merged_at": "2026-12-25T18:17:53Z",
+      "title": "Resume benchmark comparisons from completed records",
+      "updated_at": "2026-12-25T18:17:53Z",
+      "url": "https://github.com/oakb1ack/caladan/pull/315"
+    },
     {
       "created_at": "2026-12-24T19:48:40Z",
       "draft": false,
@@ -626,28 +659,92 @@
   ],
   "open": [
     {
-      "created_at": "2026-12-25T16:55:35Z",
+      "created_at": "2026-12-25T17:10:38Z",
       "draft": false,
       "merged_at": null,
-      "title": "fix: preserve dataclass defaults and list projections",
-      "updated_at": "2026-12-25T16:55:35Z",
-      "url": "https://github.com/Toilal/rebulk/pull/186"
+      "title": "Save and resume interrupted chaos, fidelity and FQE benchmark work",
+      "updated_at": "2026-12-26T09:04:01Z",
+      "url": "https://github.com/CLICKPCLICK/modo-sim/pull/105"
     },
     {
       "created_at": "2026-12-25T16:36:00Z",
       "draft": false,
       "merged_at": null,
       "title": "Add historical filters to the public matches API",
-      "updated_at": "2026-12-25T16:36:00Z",
+      "updated_at": "2026-12-26T08:42:03Z",
       "url": "https://github.com/odota/core/pull/3028"
     },
     {
-      "created_at": "2026-12-25T04:33:09Z",
+      "created_at": "2026-12-26T08:26:36Z",
       "draft": false,
       "merged_at": null,
-      "title": "Resume benchmark comparisons from completed records",
-      "updated_at": "2026-12-25T16:35:08Z",
-      "url": "https://github.com/oakb1ack/caladan/pull/315"
+      "title": "fix: remove bipartite label leakage and add frontier graph synthesis",
+      "updated_at": "2026-12-26T08:28:00Z",
+      "url": "https://github.com/cspgen/cspgen/pull/61"
+    },
+    {
+      "created_at": "2026-12-26T07:58:01Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(axes): add split-scale vertical profile plotting",
+      "updated_at": "2026-12-26T07:58:01Z",
+      "url": "https://github.com/skyborn-org/skyborn-plot/pull/63"
+    },
+    {
+      "created_at": "2026-12-26T07:28:18Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(data): add drift-aware schemas and standalone check command",
+      "updated_at": "2026-12-26T07:29:16Z",
+      "url": "https://github.com/mazino2d/caketool/pull/87"
+    },
+    {
+      "created_at": "2026-12-26T06:51:19Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Read explicitly dated monetary figures from Markdown source tables",
+      "updated_at": "2026-12-26T06:51:19Z",
+      "url": "https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22"
+    },
+    {
+      "created_at": "2026-12-26T06:43:34Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "email: import mbox messages and threads",
+      "updated_at": "2026-12-26T06:43:34Z",
+      "url": "https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24"
+    },
+    {
+      "created_at": "2026-12-26T06:31:01Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(audit): add revision fact-preservation check",
+      "updated_at": "2026-12-26T06:31:01Z",
+      "url": "https://github.com/seira-14/unslop/pull/12"
+    },
+    {
+      "created_at": "2026-12-26T06:23:44Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(sources): normalize CMS Open Payments CSV streams",
+      "updated_at": "2026-12-26T06:23:44Z",
+      "url": "https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27"
+    },
+    {
+      "created_at": "2026-12-26T05:30:50Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix(xlsx): bound ZIP decompression and disk loading",
+      "updated_at": "2026-12-26T05:30:50Z",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/pull/99"
+    },
+    {
+      "created_at": "2026-12-25T17:55:39Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "feat(diff): add optional statistical significance tests",
+      "updated_at": "2026-12-25T17:55:39Z",
+      "url": "https://github.com/Tmwonder1/evalkit-dev/pull/12"
     },
     {
       "created_at": "2026-12-25T05:27:14Z",
@@ -786,6 +883,6 @@
       "url": "https://github.com/3b1b/manim/pull/2558"
     }
   ],
-  "pr_as_of": "2026-12-25",
-  "public_repos": 58
+  "pr_as_of": "2026-12-26",
+  "public_repos": 70
 }

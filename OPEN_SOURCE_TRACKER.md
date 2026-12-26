@@ -1,40 +1,44 @@
 # Automated open-source tracker
 
-PR snapshot: **2026-12-25** (public external repositories only).
+PR snapshot: **2026-12-26** (public external repositories only).
 
-As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstream repositories**, **17 open non-draft PRs**, **3 drafts**, and **3 closed without merge**.
+As of 2026-12-26, GitHub lists **32 merged public external PRs across 29 upstream repositories**, **24 open non-draft PRs**, **4 drafts**, and **3 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 28 |
+| 2026-12 | 32 |
 
 ## Latest merged contributions
 
+- [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) — perf(validation): vectorize financial amount, timing and inventory controls (2026-12-26 UTC)
+- [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) — fix: preserve dataclass defaults and list projections (2026-12-25 UTC)
+- [mkspillai/futures-session-toolkit #4](https://github.com/mkspillai/futures-session-toolkit/pull/4) — Add read-only UTC bar interval diagnostics (2026-12-25 UTC)
+- [oakb1ack/caladan #315](https://github.com/oakb1ack/caladan/pull/315) — Resume benchmark comparisons from completed records (2026-12-25 UTC)
 - [aliomar139/dblp-explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) — Fix topic keyword matching at word starts (2026-12-25 UTC)
-- [PicadoLabs/terminal-agent #26](https://github.com/PicadoLabs/terminal-agent/pull/26) — fix(tests): configure asyncio fixture scope and Ruff (2026-12-25 UTC)
-- [sultanofficial717/pulsegrid-data-fabric-v2 #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) — Add data quality report CLI with JSON output (2026-12-25 UTC)
-- [LibreEvolve/libreevolve #842](https://github.com/LibreEvolve/libreevolve/pull/842) — Add graceful graph labeling benchmark (2026-12-25 UTC)
-- [neul-labs/fastagentic #91](https://github.com/neul-labs/fastagentic/pull/91) — Export documented prompt and cluster types (2026-12-24 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Developer tooling | 8 |
-| Other engineering | 7 |
+| Developer tooling | 9 |
+| Other engineering | 9 |
 | AI evaluation | 3 |
 | Data analysis | 3 |
 | ML / statistics | 3 |
 | Data engineering | 2 |
+| Scientific computing | 2 |
 | Experiment tooling | 1 |
-| Scientific computing | 1 |
 
 ## Merged
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) | perf(validation): vectorize financial amount, timing and inventory controls | Other engineering | Merged | 2026-12-26 |
+| [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) | fix: preserve dataclass defaults and list projections | Developer tooling | Merged | 2026-12-25 |
+| [mkspillai/futures-session-toolkit #4](https://github.com/mkspillai/futures-session-toolkit/pull/4) | Add read-only UTC bar interval diagnostics | Other engineering | Merged | 2026-12-25 |
+| [oakb1ack/caladan #315](https://github.com/oakb1ack/caladan/pull/315) | Resume benchmark comparisons from completed records | Scientific computing | Merged | 2026-12-25 |
 | [aliomar139/dblp-explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) | Fix topic keyword matching at word starts | Data engineering | Merged | 2026-12-25 |
 | [PicadoLabs/terminal-agent #26](https://github.com/PicadoLabs/terminal-agent/pull/26) | fix(tests): configure asyncio fixture scope and Ruff | Developer tooling | Merged | 2026-12-25 |
 | [sultanofficial717/pulsegrid-data-fabric-v2 #5](https://github.com/sultanofficial717/pulsegrid-data-fabric-v2/pull/5) | Add data quality report CLI with JSON output | Data engineering | Merged | 2026-12-25 |
@@ -68,9 +72,16 @@ As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
-| [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) | fix: preserve dataclass defaults and list projections | Developer tooling | Open | 2026-12-25 |
-| [odota/core #3028](https://github.com/odota/core/pull/3028) | Add historical filters to the public matches API | Other engineering | Open | 2026-12-25 |
-| [oakb1ack/caladan #315](https://github.com/oakb1ack/caladan/pull/315) | Resume benchmark comparisons from completed records | Scientific computing | Open | 2026-12-25 |
+| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Open | 2026-12-26 |
+| [odota/core #3028](https://github.com/odota/core/pull/3028) | Add historical filters to the public matches API | Other engineering | Open | 2026-12-26 |
+| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Open | 2026-12-26 |
+| [skyborn-org/skyborn-plot #63](https://github.com/skyborn-org/skyborn-plot/pull/63) | feat(axes): add split-scale vertical profile plotting | Other engineering | Open | 2026-12-26 |
+| [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
+| [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
+| [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Open | 2026-12-26 |
+| [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Open | 2026-12-26 |
+| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Open | 2026-12-26 |
+| [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) | fix(xlsx): bound ZIP decompression and disk loading | Other engineering | Open | 2026-12-26 |
 | [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) | Support explicit mappings for alternate CSV headers | Data analysis | Open | 2026-12-25 |
 | [MahadevMetre/kubesentry #6](https://github.com/MahadevMetre/kubesentry/pull/6) | Add read-only deployment availability diagnostics | Other engineering | Open | 2026-12-25 |
 | [iamdadzilla/courier #97](https://github.com/iamdadzilla/courier/pull/97) | Support labels on contact email creation and updates | Other engineering | Open | 2026-12-25 |
@@ -90,6 +101,7 @@ As of 2026-12-25, GitHub lists **28 merged public external PRs across 25 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [Tmwonder1/evalkit-dev #12](https://github.com/Tmwonder1/evalkit-dev/pull/12) | feat(diff): add optional statistical significance tests | Other engineering | Draft | 2026-12-25 |
 | [graphistry/pygraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) | fix(gfql): preserve RETURN columns when required MATCH is empty | Data engineering | Draft | 2026-12-24 |
 | [pytorch/pytorch #210349](https://github.com/pytorch/pytorch/pull/210349) | Fix FileStore Unicode paths on Windows | ML / statistics | Draft | 2026-12-21 |
 | [boto/boto3 #4893](https://github.com/boto/boto3/pull/4893) | Preserve pending DynamoDB batch writes on failure (#4891) | Other engineering | Draft | 2026-12-18 |
