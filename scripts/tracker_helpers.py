@@ -24,7 +24,8 @@ DOMAINS = {
     "wirecheck": "Developer tooling", "coverwhy": "Developer tooling",
     "avenis-linkcheck": "Developer tooling", "packready": "Developer tooling",
     "branchweft": "Developer tooling", "terminal-agent": "Developer tooling",
-    "creator-skills": "Developer tooling", "rebulk": "Developer tooling"
+    "creator-skills": "Developer tooling", "rebulk": "Developer tooling", "finflow": "Data engineering",
+    "futures-session-toolkit": "Data analysis"
 }
 URL = re.compile(r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)/pull/([0-9]+)")
 
@@ -90,7 +91,7 @@ def render_tracker(data):
         group = sorted(group, key=lambda p: (p.get("merged_at") or p.get("updated_at") or "",p["url"]), reverse=True)
         lines += [table_row(p,label) for p in group]
         entries += [(p,label) for p in group]
-    lines += ["", "[Selected case studies](CONTRIBUTIONS.md) · [Interactive dashboard source](docs/contributions.html) · [GitHub profile](README.md)", ""]
+    lines += ["", "[Selected case studies](CONTRIBUTIONS.md) · [GitHub profile](README.md)", ""]
     (ROOT/"OPEN_SOURCE_TRACKER.md").write_text("\n".join(lines),encoding="utf-8")
     render_dashboard(entries, months, (len(merged),repos,active,drafts,len(closed)), date)
 

@@ -21,7 +21,7 @@ I build research-driven software that connects machine learning, statistical eva
 As of 2026-12-26, GitHub lists **32 merged public external PRs across 29 upstream repositories**, **24 open non-draft PRs**, **4 drafts**, and **3 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
-**[Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution tracker](OPEN_SOURCE_TRACKER.md)**
+**[Projects & evidence](PROJECTS.md) · [Open-source case studies](CONTRIBUTIONS.md) · [Contribution tracker](OPEN_SOURCE_TRACKER.md) · [Monthly reports](MONTHLY_REPORTS.md) · [Research notes](research/README.md) · [Repository quality audit](QUALITY_AUDIT.md)**
 
 ## Featured projects
 
@@ -32,7 +32,7 @@ A research prototype investigating whether queueing models and machine learning 
 - Generated **97,238 synthetic observations** from **700 independent simulation runs** across 35 configurations.
 - Compared statistical baselines, XGBoost, random forest, and hybrid approaches with protected in-distribution and out-of-distribution evaluation.
 - On scoreable held-configuration synthetic test arrivals, XGBoost achieved **0.5605 min MAE** versus **1.0457 min** for the historical queue-state baseline on the 15-minute restricted waiting-time target.
-- Integrated uncertainty-aware inference with FastAPI, React, SQLite, and Docker. The project documents failed approaches, model limitations, and 373 backend tests passed in the local release candidate. The reviewed static portfolio has been published as v1.0.0.
+- Integrated uncertainty-aware inference with FastAPI, React, SQLite, and Docker. The project documents failed approaches, model limitations, and 373 backend tests passed in the local release candidate. The reviewed project showcase has been published as v1.0.0.
 
 **Research scope:** all predictive results are simulation-only; real-world predictive accuracy has not been demonstrated.
 
@@ -62,7 +62,19 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 [Source & product gallery](https://github.com/bhumika-231206/opensource-compass-v2) · [Hosted app](https://opensource-compass-v2.onrender.com/) · [Ranking design](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/discovery-api.md)
 
+## Research highlights
+
+![QueueLess synthetic evaluation comparison](docs/assets/research-mae.svg)
+
+[Full evaluation report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Dataset card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/DATASET_CARD.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [System and experiment diagrams](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE_DIAGRAMS.md)
+
 ## Open-source engineering
+
+![Open-source impact including resolved PR merge rate](docs/assets/impact.svg)
+
+![Merged contributions by technical domain](docs/assets/domains.svg)
+
+[Monthly merge history and technical timeline](MONTHLY_REPORTS.md) (automatically regenerated).
 
 I contribute fixes, regression tests, and analytical tooling to upstream projects.
 
@@ -96,6 +108,10 @@ I contribute fixes, regression tests, and analytical tooling to upstream project
 | Application development | FastAPI · React · TypeScript · PostgreSQL · SQLite · SQLAlchemy |
 | Engineering | Git · Docker · GitHub Actions · pytest · Ruff · Playwright · Postman |
 
+![Source-file breakdown in selected public application directories](docs/assets/technologies.svg)
+
+File counts are computed from selected public project source directories; they do not measure individual proficiency.
+
 ## GitHub activity
 
 [![Profile data refresh](https://github.com/bhumika-231206/bhumika-231206/actions/workflows/refresh-profile.yml/badge.svg)](https://github.com/bhumika-231206/bhumika-231206/actions/workflows/refresh-profile.yml)
@@ -113,6 +129,10 @@ These cards use GitHub contribution data and verified public pull requests. See 
 ## Project previews
 
 [Project evidence guide](PROJECTS.md) · [QueueLess social preview](docs/assets/queueless-preview.png) · [OpenSource Compass social preview](docs/assets/compass-preview.png) · [PhishGuard project preview](docs/assets/phishguard-preview.svg)
+
+## Coding & contribution achievements
+
+[GitHub achievements](https://github.com/bhumika-231206?tab=achievements) · [LeetCode profile and current statistics](https://leetcode.com/u/DebugDiva07/) · [CodeChef](https://www.codechef.com/users/gold_sheep_63)
 
 ## Experience & education
 

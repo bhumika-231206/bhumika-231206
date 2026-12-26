@@ -1,6 +1,7 @@
 """Refresh public contribution evidence; no dependencies beyond the standard library."""
 import argparse
 from tracker_helpers import render_tracker, validated
+from impact_helpers import refresh_technology, render_impact, render_research
 import datetime as dt
 import html
 import json
@@ -141,6 +142,8 @@ def render(data):
     body+=text(25,164,"Actual contribution calendar • "+data["as_of"],11)
     (OUT/"snake.svg").write_text(svg(800,181,body,"Animated snake traverses the contribution calendar"),encoding="utf-8")
     render_tracker(data)
+    render_impact(data)
+    render_research()
 
 
 if __name__ == "__main__":
@@ -149,6 +152,11 @@ if __name__ == "__main__":
     args=parser.parse_args()
     data=json.loads(DATA.read_text(encoding="utf-8")) if args.snapshot else refresh()
     validated(data)
+    if not args.snapshot:
+        try:
+            refresh_technology(api, data["pr_as_of"])
+        except (OSError, ValueError, KeyError) as exc:
+            print(f"Technology refresh unavailable; retaining dated snapshot ({type(exc).__name__})")
     render(data)
     if not args.snapshot:
         DATA.write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")

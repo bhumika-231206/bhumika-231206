@@ -23,11 +23,11 @@ As of 2026-12-26, GitHub lists **32 merged public external PRs across 29 upstrea
 | Domain | Merged PRs |
 | --- | ---: |
 | Developer tooling | 9 |
-| Other engineering | 9 |
+| Other engineering | 7 |
+| Data analysis | 4 |
 | AI evaluation | 3 |
-| Data analysis | 3 |
+| Data engineering | 3 |
 | ML / statistics | 3 |
-| Data engineering | 2 |
 | Scientific computing | 2 |
 | Experiment tooling | 1 |
 
@@ -35,9 +35,9 @@ As of 2026-12-26, GitHub lists **32 merged public external PRs across 29 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
-| [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) | perf(validation): vectorize financial amount, timing and inventory controls | Other engineering | Merged | 2026-12-26 |
+| [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) | perf(validation): vectorize financial amount, timing and inventory controls | Data engineering | Merged | 2026-12-26 |
 | [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) | fix: preserve dataclass defaults and list projections | Developer tooling | Merged | 2026-12-25 |
-| [mkspillai/futures-session-toolkit #4](https://github.com/mkspillai/futures-session-toolkit/pull/4) | Add read-only UTC bar interval diagnostics | Other engineering | Merged | 2026-12-25 |
+| [mkspillai/futures-session-toolkit #4](https://github.com/mkspillai/futures-session-toolkit/pull/4) | Add read-only UTC bar interval diagnostics | Data analysis | Merged | 2026-12-25 |
 | [oakb1ack/caladan #315](https://github.com/oakb1ack/caladan/pull/315) | Resume benchmark comparisons from completed records | Scientific computing | Merged | 2026-12-25 |
 | [aliomar139/dblp-explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) | Fix topic keyword matching at word starts | Data engineering | Merged | 2026-12-25 |
 | [PicadoLabs/terminal-agent #26](https://github.com/PicadoLabs/terminal-agent/pull/26) | fix(tests): configure asyncio fixture scope and Ruff | Developer tooling | Merged | 2026-12-25 |
@@ -114,4 +114,4 @@ As of 2026-12-26, GitHub lists **32 merged public external PRs across 29 upstrea
 | [strands-labs/strands-decider #118](https://github.com/strands-labs/strands-decider/pull/118) | perf: optimize confidence calculation for two-option questions | AI evaluation | Closed unmerged | 2026-11-24 |
 | [pytorch/tensordict #3519](https://github.com/pytorch/tensordict/pull/3519) | [Compile] Fix compiled updates from reordered lazy stacks | ML / statistics | Closed unmerged | 2026-11-06 |
 
-[Selected case studies](CONTRIBUTIONS.md) · [Interactive dashboard source](docs/contributions.html) · [GitHub profile](README.md)
+[Selected case studies](CONTRIBUTIONS.md) · [GitHub profile](README.md)

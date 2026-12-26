@@ -7,6 +7,8 @@ on:
     paths:
       - 'scripts/refresh_profile.py'
       - 'scripts/tracker_helpers.py'
+      - 'scripts/impact_helpers.py'
+      - 'tests/test_impact.py'
       - 'tests/test_profile_refresh.py'
       - 'scripts/dashboard_template.html'
       - '.github/workflows/refresh-profile.yml'
@@ -29,7 +31,7 @@ jobs:
         run: python3 -m unittest discover -s tests -v
       - name: Commit only changed generated evidence
         run: |
-          git add docs/assets/profile-data.json docs/assets/stats.svg docs/assets/streak.svg docs/assets/activity.svg docs/assets/snake.svg OPEN_SOURCE_TRACKER.md README.md docs/contributions.html
+          git add docs/assets/profile-data.json docs/assets/stats.svg docs/assets/streak.svg docs/assets/activity.svg docs/assets/snake.svg docs/assets/impact.svg docs/assets/domains.svg docs/assets/technologies.svg docs/assets/technology-data.json docs/assets/research-mae.svg MONTHLY_REPORTS.md OPEN_SOURCE_TRACKER.md README.md docs/contributions.html
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

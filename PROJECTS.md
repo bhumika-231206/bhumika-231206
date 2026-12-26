@@ -40,5 +40,5 @@ A recruiter-oriented index of public, reviewed project evidence. The source repo
 | Full-stack engineering | [OpenSource Compass architecture and ranking](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/discovery-api.md) |
 | Regression testing | [jev-resilience #43](https://github.com/Vicente-MD/jev-resilience/pull/43) — merged |
 
-[Curated contribution cases](CONTRIBUTIONS.md) · [Current automated tracker](OPEN_SOURCE_TRACKER.md) · [Portfolio source](docs/index.html)
+[Curated contribution cases](CONTRIBUTIONS.md) · [Current automated tracker](OPEN_SOURCE_TRACKER.md)
 
