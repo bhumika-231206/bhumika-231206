@@ -68,7 +68,9 @@ A local-first monitoring prototype separating feature and prediction drift, miss
 
 Across **50 controlled synthetic batch evaluations**, the nuisance shift was detected in 10/10 trials without performance alerts, and the label-generating concept shift caused performance alerts in 10/10 trials without distribution alerts. These are synthetic demonstrations, not production guarantees.
 
-[Source & setup](https://github.com/bhumika-231206/DriftGuard) · [Benchmark](https://github.com/bhumika-231206/DriftGuard/blob/main/examples/benchmark.json) · [Methodology](https://github.com/bhumika-231206/DriftGuard/blob/main/docs/METHODOLOGY.md)
+v0.2 extends this with eight controlled evaluations on two bundled real datasets (Wisconsin Diagnostic Breast Cancer and Digits), bootstrap confidence intervals, descriptive subgroup audits, shared-cohort model comparison, incident triage, a local FastAPI API, and non-root Docker deployment. **32 tests pass**, with reproducible benchmarks and browser/container checks in CI. The dataset perturbations are artificial, not production incidents.
+
+[Source & setup](https://github.com/bhumika-231206/DriftGuard) · [Benchmark](https://github.com/bhumika-231206/DriftGuard/blob/main/examples/benchmark.json) · [Methodology](https://github.com/bhumika-231206/DriftGuard/blob/main/docs/METHODOLOGY.md) · [Advanced evidence](https://github.com/bhumika-231206/DriftGuard/blob/main/examples/advanced/realdata.json) · [Advanced protocol](https://github.com/bhumika-231206/DriftGuard/blob/main/docs/ADVANCED.md)
 
 ## Research highlights
 
