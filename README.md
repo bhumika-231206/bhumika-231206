@@ -66,7 +66,7 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 ### [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab)
 
-Three reproducible ML evaluation studies with 30 measured trials: group leakage, probability calibration on optical digits, and distribution shift. The lab includes fixed seeds, split-integrity tests, raw evidence, numerical reproduction checks, and a weekly GitHub Actions workflow. These are controlled educational experiments, not published research.
+Eleven reproducible ML evaluation studies with 110 measured trials, covering leakage, probability calibration, drift, class imbalance, temporal forecasting, nested tuning, synthetic subgroup fairness, permutation importance, conformal uncertainty, CPU inference benchmarking, and feature selection. The lab includes fixed seeds, split-integrity tests, raw JSON/CSV evidence, numerical reproduction checks, and a weekly GitHub Actions workflow. These are controlled educational experiments, not published research.
 
 [Results](https://github.com/bhumika-231206/ml-research-lab/tree/main/results) · [Protocol](https://github.com/bhumika-231206/ml-research-lab/blob/main/docs/PROTOCOL.md)
 
