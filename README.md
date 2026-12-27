@@ -64,6 +64,13 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 ## Research highlights
 
+### [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab)
+
+Three reproducible ML evaluation studies with 30 measured trials: group leakage, probability calibration on optical digits, and distribution shift. The lab includes fixed seeds, split-integrity tests, raw evidence, numerical reproduction checks, and a weekly GitHub Actions workflow. These are controlled educational experiments, not published research.
+
+[Results](https://github.com/bhumika-231206/ml-research-lab/tree/main/results) · [Protocol](https://github.com/bhumika-231206/ml-research-lab/blob/main/docs/PROTOCOL.md)
+
+
 ![QueueLess synthetic evaluation comparison](docs/assets/research-mae.svg)
 
 [Full evaluation report](https://github.com/bhumika-231206/QueueLess/blob/main/docs/PHASE3D_REPORT.md) · [Dataset card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/DATASET_CARD.md) · [Model card](https://github.com/bhumika-231206/QueueLess/blob/main/docs/MODEL_CARD.md) · [System and experiment diagrams](https://github.com/bhumika-231206/QueueLess/blob/main/docs/ARCHITECTURE_DIAGRAMS.md)
