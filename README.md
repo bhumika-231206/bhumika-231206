@@ -66,7 +66,7 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 ### [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab)
 
-Eleven reproducible ML evaluation studies with 110 measured trials, covering leakage, probability calibration, drift, class imbalance, temporal forecasting, nested tuning, synthetic subgroup fairness, permutation importance, conformal uncertainty, CPU inference benchmarking, and feature selection. The lab includes fixed seeds, split-integrity tests, raw JSON/CSV evidence, numerical reproduction checks, and a weekly GitHub Actions workflow. These are controlled educational experiments, not published research.
+Eleven controlled ML evaluation studies and two real-data validation benchmarks (Wine and Iris), totaling 130 seeded trials. The lab includes leakage, calibration, drift, imbalance, forecasting, tuning, fairness, permutation importance, conformal uncertainty, CPU inference, and feature selection; a local SQLite experiment registry, offline research dashboard, raw JSON/CSV evidence, and weekly numerical reproduction checks. These are reproducible educational experiments, not published research.
 
 [Results](https://github.com/bhumika-231206/ml-research-lab/tree/main/results) · [Protocol](https://github.com/bhumika-231206/ml-research-lab/blob/main/docs/PROTOCOL.md)
 
