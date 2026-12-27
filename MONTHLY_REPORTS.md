@@ -1,15 +1,19 @@
 # Open-source activity reports
 
-Public external PR snapshot: **2026-12-26**. Dates are UTC.
+Public external PR snapshot: **2026-12-27**. Dates are UTC.
 
 Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2026-12 | 34 | 31 |
+| 2026-12 | 38 | 35 |
 
 ## 2026-12 — merged contributions
 
+- 2026-12-27 · [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) — Save and resume interrupted chaos, fidelity and FQE benchmark work · Other engineering
+- 2026-12-27 · [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) — Fix PyTorch checkpoint evaluation dimension arguments · Other engineering
+- 2026-12-27 · [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) — email: import mbox messages and threads · Other engineering
+- 2026-12-26 · [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) — Add offline rolling coverage monitoring example · ML / statistics
 - 2026-12-26 · [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) — Support explicit mappings for alternate CSV headers · Data analysis
 - 2026-12-26 · [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) — fix(xlsx): bound ZIP decompression and disk loading · Other engineering
 - 2026-12-26 · [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) — perf(validation): vectorize financial amount, timing and inventory controls · Data engineering

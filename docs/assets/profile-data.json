@@ -1,6 +1,22 @@
 {
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "closed": [
+    {
+      "created_at": "2026-12-27T07:43:48Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "[BugFix] Check mapped file identity before reusing a memmap path",
+      "updated_at": "2026-12-27T09:26:30Z",
+      "url": "https://github.com/pytorch/tensordict/pull/4263"
+    },
+    {
+      "created_at": "2026-12-26T07:58:01Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(axes): add split-scale vertical profile plotting",
+      "updated_at": "2026-12-27T01:53:36Z",
+      "url": "https://github.com/skyborn-org/skyborn-plot/pull/63"
+    },
     {
       "created_at": "2026-12-21T11:06:35Z",
       "draft": false,
@@ -27,13 +43,6 @@
     }
   ],
   "days": {
-    "2025-12-21": 0,
-    "2025-12-22": 0,
-    "2025-12-23": 0,
-    "2025-12-24": 0,
-    "2025-12-25": 0,
-    "2025-12-26": 0,
-    "2025-12-27": 0,
     "2025-12-28": 0,
     "2025-12-29": 0,
     "2025-12-30": 0,
@@ -397,9 +406,42 @@
     "2026-12-23": 2,
     "2026-12-24": 72,
     "2026-12-25": 36,
-    "2026-12-26": 30
+    "2026-12-26": 39,
+    "2026-12-27": 13
   },
   "merged": [
+    {
+      "created_at": "2026-12-25T17:10:38Z",
+      "draft": false,
+      "merged_at": "2026-12-27T07:08:32Z",
+      "title": "Save and resume interrupted chaos, fidelity and FQE benchmark work",
+      "updated_at": "2026-12-27T07:55:45Z",
+      "url": "https://github.com/CLICKPCLICK/modo-sim/pull/105"
+    },
+    {
+      "created_at": "2026-12-26T17:55:07Z",
+      "draft": false,
+      "merged_at": "2026-12-27T06:43:22Z",
+      "title": "Fix PyTorch checkpoint evaluation dimension arguments",
+      "updated_at": "2026-12-27T06:43:22Z",
+      "url": "https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12"
+    },
+    {
+      "created_at": "2026-12-26T06:43:34Z",
+      "draft": false,
+      "merged_at": "2026-12-27T04:25:21Z",
+      "title": "email: import mbox messages and threads",
+      "updated_at": "2026-12-27T04:25:22Z",
+      "url": "https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24"
+    },
+    {
+      "created_at": "2026-12-24T09:36:04Z",
+      "draft": false,
+      "merged_at": "2026-12-26T23:33:23Z",
+      "title": "Add offline rolling coverage monitoring example",
+      "updated_at": "2026-12-26T23:33:24Z",
+      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7"
+    },
     {
       "created_at": "2026-12-25T05:27:14Z",
       "draft": false,
@@ -675,20 +717,52 @@
   ],
   "open": [
     {
+      "created_at": "2026-12-27T10:38:00Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix duplicate checkpoint registrations in Ray Tune",
+      "updated_at": "2026-12-27T10:49:27Z",
+      "url": "https://github.com/ray-project/ray/pull/69443"
+    },
+    {
+      "created_at": "2026-12-27T08:44:09Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "Add opt-in stable user message timestamps to Studio",
+      "updated_at": "2026-12-27T08:44:09Z",
+      "url": "https://github.com/unslothai/unsloth/pull/27357"
+    },
+    {
+      "created_at": "2026-12-26T18:17:52Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix(eval): reject impossible policy selectors before a run",
+      "updated_at": "2026-12-27T05:56:26Z",
+      "url": "https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77"
+    },
+    {
+      "created_at": "2026-12-26T08:26:36Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix: remove bipartite label leakage and add frontier graph synthesis",
+      "updated_at": "2026-12-27T05:54:34Z",
+      "url": "https://github.com/cspgen/cspgen/pull/61"
+    },
+    {
       "created_at": "2026-12-24T14:56:33Z",
       "draft": false,
       "merged_at": null,
       "title": "feat: show sample ranges in benchmark summaries",
-      "updated_at": "2026-12-26T15:56:24Z",
+      "updated_at": "2026-12-27T05:53:04Z",
       "url": "https://github.com/rafael12g/noxforge/pull/6"
     },
     {
-      "created_at": "2026-12-25T17:10:38Z",
-      "draft": false,
+      "created_at": "2026-12-26T18:06:22Z",
+      "draft": true,
       "merged_at": null,
-      "title": "Save and resume interrupted chaos, fidelity and FQE benchmark work",
-      "updated_at": "2026-12-26T15:17:05Z",
-      "url": "https://github.com/CLICKPCLICK/modo-sim/pull/105"
+      "title": "Register AGO communication hook in Hugging Face Trainer",
+      "updated_at": "2026-12-26T18:06:22Z",
+      "url": "https://github.com/skelf-labs/obuka/pull/59"
     },
     {
       "created_at": "2026-12-26T06:31:01Z",
@@ -729,38 +803,6 @@
       "title": "Add historical filters to the public matches API",
       "updated_at": "2026-12-26T14:00:07Z",
       "url": "https://github.com/odota/core/pull/3028"
-    },
-    {
-      "created_at": "2026-12-24T09:36:04Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add offline rolling coverage monitoring example",
-      "updated_at": "2026-12-26T13:59:14Z",
-      "url": "https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7"
-    },
-    {
-      "created_at": "2026-12-26T06:43:34Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "email: import mbox messages and threads",
-      "updated_at": "2026-12-26T13:58:51Z",
-      "url": "https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24"
-    },
-    {
-      "created_at": "2026-12-26T08:26:36Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix: remove bipartite label leakage and add frontier graph synthesis",
-      "updated_at": "2026-12-26T08:28:00Z",
-      "url": "https://github.com/cspgen/cspgen/pull/61"
-    },
-    {
-      "created_at": "2026-12-26T07:58:01Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "feat(axes): add split-scale vertical profile plotting",
-      "updated_at": "2026-12-26T07:58:01Z",
-      "url": "https://github.com/skyborn-org/skyborn-plot/pull/63"
     },
     {
       "created_at": "2026-12-26T07:28:18Z",
@@ -883,6 +925,6 @@
       "url": "https://github.com/3b1b/manim/pull/2558"
     }
   ],
-  "pr_as_of": "2026-12-26",
-  "public_repos": 71
+  "pr_as_of": "2026-12-27",
+  "public_repos": 77
 }

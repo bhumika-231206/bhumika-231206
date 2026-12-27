@@ -1,33 +1,33 @@
 # Automated open-source tracker
 
-PR snapshot: **2026-12-26** (public external repositories only).
+PR snapshot: **2026-12-27** (public external repositories only).
 
-As of 2026-12-26, GitHub lists **34 merged public external PRs across 31 upstream repositories**, **22 open non-draft PRs**, **4 drafts**, and **3 closed without merge**.
+As of 2026-12-27, GitHub lists **38 merged public external PRs across 35 upstream repositories**, **20 open non-draft PRs**, **6 drafts**, and **5 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 34 |
+| 2026-12 | 38 |
 
 ## Latest merged contributions
 
+- [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) — Save and resume interrupted chaos, fidelity and FQE benchmark work (2026-12-27 UTC)
+- [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) — Fix PyTorch checkpoint evaluation dimension arguments (2026-12-27 UTC)
+- [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) — email: import mbox messages and threads (2026-12-27 UTC)
+- [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) — Add offline rolling coverage monitoring example (2026-12-26 UTC)
 - [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) — Support explicit mappings for alternate CSV headers (2026-12-26 UTC)
-- [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) — fix(xlsx): bound ZIP decompression and disk loading (2026-12-26 UTC)
-- [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) — perf(validation): vectorize financial amount, timing and inventory controls (2026-12-26 UTC)
-- [Toilal/rebulk #186](https://github.com/Toilal/rebulk/pull/186) — fix: preserve dataclass defaults and list projections (2026-12-25 UTC)
-- [mkspillai/futures-session-toolkit #4](https://github.com/mkspillai/futures-session-toolkit/pull/4) — Add read-only UTC bar interval diagnostics (2026-12-25 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
+| Other engineering | 11 |
 | Developer tooling | 9 |
-| Other engineering | 8 |
 | Data analysis | 5 |
+| ML / statistics | 4 |
 | AI evaluation | 3 |
 | Data engineering | 3 |
-| ML / statistics | 3 |
 | Scientific computing | 2 |
 | Experiment tooling | 1 |
 
@@ -35,6 +35,10 @@ As of 2026-12-26, GitHub lists **34 merged public external PRs across 31 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Merged | 2026-12-27 |
+| [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) | Fix PyTorch checkpoint evaluation dimension arguments | Other engineering | Merged | 2026-12-27 |
+| [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Merged | 2026-12-27 |
+| [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) | Add offline rolling coverage monitoring example | ML / statistics | Merged | 2026-12-26 |
 | [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) | Support explicit mappings for alternate CSV headers | Data analysis | Merged | 2026-12-26 |
 | [harsha6107/mcp-hitl-guard #99](https://github.com/harsha6107/mcp-hitl-guard/pull/99) | fix(xlsx): bound ZIP decompression and disk loading | Other engineering | Merged | 2026-12-26 |
 | [Helios337/FinFlow #21](https://github.com/Helios337/FinFlow/pull/21) | perf(validation): vectorize financial amount, timing and inventory controls | Data engineering | Merged | 2026-12-26 |
@@ -74,16 +78,14 @@ As of 2026-12-26, GitHub lists **34 merged public external PRs across 31 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
-| [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Open | 2026-12-26 |
-| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Open | 2026-12-26 |
+| [ray-project/ray #69443](https://github.com/ray-project/ray/pull/69443) | Fix duplicate checkpoint registrations in Ray Tune | Other engineering | Open | 2026-12-27 |
+| [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) | fix(eval): reject impossible policy selectors before a run | Other engineering | Open | 2026-12-27 |
+| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Open | 2026-12-27 |
+| [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Open | 2026-12-27 |
 | [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Open | 2026-12-26 |
 | [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | ML / statistics | Open | 2026-12-26 |
 | [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | ML / statistics | Open | 2026-12-26 |
 | [odota/core #3028](https://github.com/odota/core/pull/3028) | Add historical filters to the public matches API | Other engineering | Open | 2026-12-26 |
-| [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) | Add offline rolling coverage monitoring example | ML / statistics | Open | 2026-12-26 |
-| [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Open | 2026-12-26 |
-| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Open | 2026-12-26 |
-| [skyborn-org/skyborn-plot #63](https://github.com/skyborn-org/skyborn-plot/pull/63) | feat(axes): add split-scale vertical profile plotting | Other engineering | Open | 2026-12-26 |
 | [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
 | [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
 | [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Open | 2026-12-26 |
@@ -101,6 +103,8 @@ As of 2026-12-26, GitHub lists **34 merged public external PRs across 31 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [unslothai/unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) | Add opt-in stable user message timestamps to Studio | Other engineering | Draft | 2026-12-27 |
+| [skelf-labs/obuka #59](https://github.com/skelf-labs/obuka/pull/59) | Register AGO communication hook in Hugging Face Trainer | Other engineering | Draft | 2026-12-26 |
 | [graphistry/pygraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) | fix(gfql): preserve RETURN columns when required MATCH is empty | Data engineering | Draft | 2026-12-26 |
 | [Tmwonder1/evalkit-dev #12](https://github.com/Tmwonder1/evalkit-dev/pull/12) | feat(diff): add optional statistical significance tests | Other engineering | Draft | 2026-12-25 |
 | [pytorch/pytorch #210349](https://github.com/pytorch/pytorch/pull/210349) | Fix FileStore Unicode paths on Windows | ML / statistics | Draft | 2026-12-21 |
@@ -110,6 +114,8 @@ As of 2026-12-26, GitHub lists **34 merged public external PRs across 31 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [pytorch/tensordict #4263](https://github.com/pytorch/tensordict/pull/4263) | [BugFix] Check mapped file identity before reusing a memmap path | ML / statistics | Closed unmerged | 2026-12-27 |
+| [skyborn-org/skyborn-plot #63](https://github.com/skyborn-org/skyborn-plot/pull/63) | feat(axes): add split-scale vertical profile plotting | Other engineering | Closed unmerged | 2026-12-27 |
 | [turki013/seniords #12](https://github.com/turki013/seniords/pull/12) | fix: handle undefined WAPE and infinite bootstrap inputs | ML / statistics | Closed unmerged | 2026-12-21 |
 | [strands-labs/strands-decider #118](https://github.com/strands-labs/strands-decider/pull/118) | perf: optimize confidence calculation for two-option questions | AI evaluation | Closed unmerged | 2026-11-24 |
 | [pytorch/tensordict #3519](https://github.com/pytorch/tensordict/pull/3519) | [Compile] Fix compiled updates from reordered lazy stacks | ML / statistics | Closed unmerged | 2026-11-06 |
