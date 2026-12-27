@@ -62,6 +62,14 @@ A full-stack product that helps developers discover GitHub issues, understand ex
 
 [Source & product gallery](https://github.com/bhumika-231206/opensource-compass-v2) · [Hosted app](https://opensource-compass-v2.onrender.com/) · [Ranking design](https://github.com/bhumika-231206/opensource-compass-v2/blob/main/docs/discovery-api.md)
 
+### [DriftGuard](https://github.com/bhumika-231206/DriftGuard) — ML model monitoring & incident diagnostics
+
+A local-first monitoring prototype separating feature and prediction drift, missing telemetry, and delayed-label model performance. Uses KS tests with Benjamini–Hochberg correction, PSI, coverage-aware binary classification metrics, SQLite evidence history, and an offline interactive dashboard.
+
+Across **50 controlled synthetic batch evaluations**, the nuisance shift was detected in 10/10 trials without performance alerts, and the label-generating concept shift caused performance alerts in 10/10 trials without distribution alerts. These are synthetic demonstrations, not production guarantees.
+
+[Source & setup](https://github.com/bhumika-231206/DriftGuard) · [Benchmark](https://github.com/bhumika-231206/DriftGuard/blob/main/examples/benchmark.json) · [Methodology](https://github.com/bhumika-231206/DriftGuard/blob/main/docs/METHODOLOGY.md)
+
 ## Research highlights
 
 ### [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab)
