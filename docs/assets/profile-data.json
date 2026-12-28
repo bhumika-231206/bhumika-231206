@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "closed": [
     {
       "created_at": "2026-12-27T07:43:48Z",
@@ -404,12 +404,45 @@
     "2026-12-21": 11,
     "2026-12-22": 8,
     "2026-12-23": 2,
-    "2026-12-24": 72,
+    "2026-12-24": 73,
     "2026-12-25": 36,
-    "2026-12-26": 39,
-    "2026-12-27": 13
+    "2026-12-26": 40,
+    "2026-12-27": 38,
+    "2026-12-28": 3
   },
   "merged": [
+    {
+      "created_at": "2026-12-24T14:56:33Z",
+      "draft": false,
+      "merged_at": "2026-12-28T08:09:48Z",
+      "title": "feat: show sample ranges in benchmark summaries",
+      "updated_at": "2026-12-28T08:10:04Z",
+      "url": "https://github.com/rafael12g/noxforge/pull/6"
+    },
+    {
+      "created_at": "2026-12-26T18:17:52Z",
+      "draft": false,
+      "merged_at": "2026-12-27T23:37:00Z",
+      "title": "fix(eval): reject impossible policy selectors before a run",
+      "updated_at": "2026-12-27T23:37:00Z",
+      "url": "https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77"
+    },
+    {
+      "created_at": "2026-12-24T20:36:26Z",
+      "draft": false,
+      "merged_at": "2026-12-27T22:14:21Z",
+      "title": "Add exact exploration propensities and off-policy evaluation",
+      "updated_at": "2026-12-27T22:14:21Z",
+      "url": "https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13"
+    },
+    {
+      "created_at": "2026-12-26T08:26:36Z",
+      "draft": false,
+      "merged_at": "2026-12-27T14:44:15Z",
+      "title": "fix: remove bipartite label leakage and add frontier graph synthesis",
+      "updated_at": "2026-12-27T14:44:16Z",
+      "url": "https://github.com/cspgen/cspgen/pull/61"
+    },
     {
       "created_at": "2026-12-25T17:10:38Z",
       "draft": false,
@@ -717,11 +750,67 @@
   ],
   "open": [
     {
+      "created_at": "2026-12-28T11:29:01Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix IVF additive FastScan norm-scale training with nprobe > 1",
+      "updated_at": "2026-12-28T11:35:10Z",
+      "url": "https://github.com/facebookresearch/faiss/pull/6194"
+    },
+    {
+      "created_at": "2026-12-24T19:17:38Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix(gfql): preserve RETURN columns when required MATCH is empty",
+      "updated_at": "2026-12-28T10:39:52Z",
+      "url": "https://github.com/graphistry/pygraphistry/pull/2980"
+    },
+    {
+      "created_at": "2026-12-27T16:24:31Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "[#24742][fix] Validate MiniMax-M3 VL multimodal token indices",
+      "updated_at": "2026-12-27T23:22:52Z",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/pull/24744"
+    },
+    {
+      "created_at": "2026-12-27T18:05:08Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Restore MessagePack round-trips for non-string map keys",
+      "updated_at": "2026-12-27T18:05:08Z",
+      "url": "https://github.com/explosion/srsly/pull/137"
+    },
+    {
+      "created_at": "2026-12-27T17:30:13Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "[Fix] [NVIDIA] attention: Reject unsupported Triton DCP speculative verification",
+      "updated_at": "2026-12-27T17:44:35Z",
+      "url": "https://github.com/sgl-project/sglang/pull/62223"
+    },
+    {
+      "created_at": "2026-12-27T16:47:21Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "Fix selected-axis Resize in the transpose optimizer",
+      "updated_at": "2026-12-27T16:53:25Z",
+      "url": "https://github.com/microsoft/onnxruntime/pull/35008"
+    },
+    {
+      "created_at": "2026-12-27T13:52:29Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "[FIX][Relax][Torch] Cast slice_scatter source to destination dtype",
+      "updated_at": "2026-12-27T13:52:29Z",
+      "url": "https://github.com/apache/tvm/pull/21352"
+    },
+    {
       "created_at": "2026-12-27T10:38:00Z",
       "draft": false,
       "merged_at": null,
       "title": "Fix duplicate checkpoint registrations in Ray Tune",
-      "updated_at": "2026-12-27T10:49:27Z",
+      "updated_at": "2026-12-27T13:01:05Z",
       "url": "https://github.com/ray-project/ray/pull/69443"
     },
     {
@@ -731,30 +820,6 @@
       "title": "Add opt-in stable user message timestamps to Studio",
       "updated_at": "2026-12-27T08:44:09Z",
       "url": "https://github.com/unslothai/unsloth/pull/27357"
-    },
-    {
-      "created_at": "2026-12-26T18:17:52Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix(eval): reject impossible policy selectors before a run",
-      "updated_at": "2026-12-27T05:56:26Z",
-      "url": "https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77"
-    },
-    {
-      "created_at": "2026-12-26T08:26:36Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix: remove bipartite label leakage and add frontier graph synthesis",
-      "updated_at": "2026-12-27T05:54:34Z",
-      "url": "https://github.com/cspgen/cspgen/pull/61"
-    },
-    {
-      "created_at": "2026-12-24T14:56:33Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "feat: show sample ranges in benchmark summaries",
-      "updated_at": "2026-12-27T05:53:04Z",
-      "url": "https://github.com/rafael12g/noxforge/pull/6"
     },
     {
       "created_at": "2026-12-26T18:06:22Z",
@@ -773,28 +838,12 @@
       "url": "https://github.com/seira-14/unslop/pull/12"
     },
     {
-      "created_at": "2026-12-24T19:17:38Z",
-      "draft": true,
-      "merged_at": null,
-      "title": "fix(gfql): preserve RETURN columns when required MATCH is empty",
-      "updated_at": "2026-12-26T14:41:40Z",
-      "url": "https://github.com/graphistry/pygraphistry/pull/2980"
-    },
-    {
       "created_at": "2026-11-02T20:02:48Z",
       "draft": false,
       "merged_at": null,
       "title": "fix: Fixed incorrect split sizes for float proportions",
       "updated_at": "2026-12-26T14:41:01Z",
       "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019"
-    },
-    {
-      "created_at": "2026-12-24T20:36:26Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add exact exploration propensities and off-policy evaluation",
-      "updated_at": "2026-12-26T14:40:19Z",
-      "url": "https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13"
     },
     {
       "created_at": "2026-12-25T16:36:00Z",
@@ -925,6 +974,6 @@
       "url": "https://github.com/3b1b/manim/pull/2558"
     }
   ],
-  "pr_as_of": "2026-12-27",
-  "public_repos": 77
+  "pr_as_of": "2026-12-28",
+  "public_repos": 85
 }

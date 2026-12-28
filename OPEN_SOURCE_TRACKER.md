@@ -1,40 +1,44 @@
 # Automated open-source tracker
 
-PR snapshot: **2026-12-27** (public external repositories only).
+PR snapshot: **2026-12-28** (public external repositories only).
 
-As of 2026-12-27, GitHub lists **38 merged public external PRs across 35 upstream repositories**, **20 open non-draft PRs**, **6 drafts**, and **5 closed without merge**.
+As of 2026-12-28, GitHub lists **42 merged public external PRs across 39 upstream repositories**, **20 open non-draft PRs**, **8 drafts**, and **5 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 38 |
+| 2026-12 | 42 |
 
 ## Latest merged contributions
 
+- [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries (2026-12-28 UTC)
+- [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run (2026-12-27 UTC)
+- [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) — Add exact exploration propensities and off-policy evaluation (2026-12-27 UTC)
+- [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) — fix: remove bipartite label leakage and add frontier graph synthesis (2026-12-27 UTC)
 - [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) — Save and resume interrupted chaos, fidelity and FQE benchmark work (2026-12-27 UTC)
-- [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) — Fix PyTorch checkpoint evaluation dimension arguments (2026-12-27 UTC)
-- [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) — email: import mbox messages and threads (2026-12-27 UTC)
-- [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) — Add offline rolling coverage monitoring example (2026-12-26 UTC)
-- [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) — Support explicit mappings for alternate CSV headers (2026-12-26 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 11 |
+| Other engineering | 13 |
 | Developer tooling | 9 |
 | Data analysis | 5 |
-| ML / statistics | 4 |
+| ML / statistics | 5 |
 | AI evaluation | 3 |
 | Data engineering | 3 |
+| Experiment tooling | 2 |
 | Scientific computing | 2 |
-| Experiment tooling | 1 |
 
 ## Merged
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Merged | 2026-12-28 |
+| [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) | fix(eval): reject impossible policy selectors before a run | Other engineering | Merged | 2026-12-27 |
+| [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | ML / statistics | Merged | 2026-12-27 |
+| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Merged | 2026-12-27 |
 | [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Merged | 2026-12-27 |
 | [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) | Fix PyTorch checkpoint evaluation dimension arguments | Other engineering | Merged | 2026-12-27 |
 | [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Merged | 2026-12-27 |
@@ -78,13 +82,13 @@ As of 2026-12-27, GitHub lists **38 merged public external PRs across 35 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [facebookresearch/faiss #6194](https://github.com/facebookresearch/faiss/pull/6194) | Fix IVF additive FastScan norm-scale training with nprobe &gt; 1 | Other engineering | Open | 2026-12-28 |
+| [graphistry/pygraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) | fix(gfql): preserve RETURN columns when required MATCH is empty | Data engineering | Open | 2026-12-28 |
+| [explosion/srsly #137](https://github.com/explosion/srsly/pull/137) | Restore MessagePack round-trips for non-string map keys | Other engineering | Open | 2026-12-27 |
+| [sgl-project/sglang #62223](https://github.com/sgl-project/sglang/pull/62223) | [Fix] [NVIDIA] attention: Reject unsupported Triton DCP speculative verification | Other engineering | Open | 2026-12-27 |
 | [ray-project/ray #69443](https://github.com/ray-project/ray/pull/69443) | Fix duplicate checkpoint registrations in Ray Tune | Other engineering | Open | 2026-12-27 |
-| [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) | fix(eval): reject impossible policy selectors before a run | Other engineering | Open | 2026-12-27 |
-| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Open | 2026-12-27 |
-| [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Open | 2026-12-27 |
 | [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Open | 2026-12-26 |
 | [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | ML / statistics | Open | 2026-12-26 |
-| [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | ML / statistics | Open | 2026-12-26 |
 | [odota/core #3028](https://github.com/odota/core/pull/3028) | Add historical filters to the public matches API | Other engineering | Open | 2026-12-26 |
 | [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
 | [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
@@ -103,9 +107,11 @@ As of 2026-12-27, GitHub lists **38 merged public external PRs across 35 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [NVIDIA/TensorRT-LLM #24744](https://github.com/NVIDIA/TensorRT-LLM/pull/24744) | [#24742][fix] Validate MiniMax-M3 VL multimodal token indices | Other engineering | Draft | 2026-12-27 |
+| [microsoft/onnxruntime #35008](https://github.com/microsoft/onnxruntime/pull/35008) | Fix selected-axis Resize in the transpose optimizer | Other engineering | Draft | 2026-12-27 |
+| [apache/tvm #21352](https://github.com/apache/tvm/pull/21352) | [FIX][Relax][Torch] Cast slice_scatter source to destination dtype | Other engineering | Draft | 2026-12-27 |
 | [unslothai/unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) | Add opt-in stable user message timestamps to Studio | Other engineering | Draft | 2026-12-27 |
 | [skelf-labs/obuka #59](https://github.com/skelf-labs/obuka/pull/59) | Register AGO communication hook in Hugging Face Trainer | Other engineering | Draft | 2026-12-26 |
-| [graphistry/pygraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) | fix(gfql): preserve RETURN columns when required MATCH is empty | Data engineering | Draft | 2026-12-26 |
 | [Tmwonder1/evalkit-dev #12](https://github.com/Tmwonder1/evalkit-dev/pull/12) | feat(diff): add optional statistical significance tests | Other engineering | Draft | 2026-12-25 |
 | [pytorch/pytorch #210349](https://github.com/pytorch/pytorch/pull/210349) | Fix FileStore Unicode paths on Windows | ML / statistics | Draft | 2026-12-21 |
 | [boto/boto3 #4893](https://github.com/boto/boto3/pull/4893) | Preserve pending DynamoDB batch writes on failure (#4891) | Other engineering | Draft | 2026-12-18 |

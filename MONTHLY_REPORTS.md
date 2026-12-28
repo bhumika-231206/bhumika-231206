@@ -1,15 +1,19 @@
 # Open-source activity reports
 
-Public external PR snapshot: **2026-12-27**. Dates are UTC.
+Public external PR snapshot: **2026-12-28**. Dates are UTC.
 
 Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2026-12 | 38 | 35 |
+| 2026-12 | 42 | 39 |
 
 ## 2026-12 — merged contributions
 
+- 2026-12-28 · [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries · Experiment tooling
+- 2026-12-27 · [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run · Other engineering
+- 2026-12-27 · [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) — Add exact exploration propensities and off-policy evaluation · ML / statistics
+- 2026-12-27 · [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) — fix: remove bipartite label leakage and add frontier graph synthesis · Other engineering
 - 2026-12-27 · [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) — Save and resume interrupted chaos, fidelity and FQE benchmark work · Other engineering
 - 2026-12-27 · [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) — Fix PyTorch checkpoint evaluation dimension arguments · Other engineering
 - 2026-12-27 · [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) — email: import mbox messages and threads · Other engineering
