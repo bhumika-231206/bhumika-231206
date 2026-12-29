@@ -1,6 +1,14 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "closed": [
+    {
+      "created_at": "2026-12-28T19:30:38Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "[BugFix] Prevent persistent tensor data loss from empty mutation key parts",
+      "updated_at": "2026-12-28T23:11:08Z",
+      "url": "https://github.com/pytorch/tensordict/pull/4299"
+    },
     {
       "created_at": "2026-12-27T07:43:48Z",
       "draft": true,
@@ -408,9 +416,18 @@
     "2026-12-25": 36,
     "2026-12-26": 40,
     "2026-12-27": 38,
-    "2026-12-28": 3
+    "2026-12-28": 14,
+    "2026-12-29": 18
   },
   "merged": [
+    {
+      "created_at": "2026-12-28T16:30:09Z",
+      "draft": false,
+      "merged_at": "2026-12-29T03:00:48Z",
+      "title": "fix(ml): validate ESN CUSUM thresholds at construction",
+      "updated_at": "2026-12-29T03:10:34Z",
+      "url": "https://github.com/Under-Research-Labs/SNAGLINE/pull/1311"
+    },
     {
       "created_at": "2026-12-24T14:56:33Z",
       "draft": false,
@@ -750,20 +767,132 @@
   ],
   "open": [
     {
-      "created_at": "2026-12-28T11:29:01Z",
+      "created_at": "2026-12-27T08:44:09Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "Add opt-in stable user message timestamps to Studio",
+      "updated_at": "2026-12-29T11:36:55Z",
+      "url": "https://github.com/unslothai/unsloth/pull/27357"
+    },
+    {
+      "created_at": "2026-12-29T11:33:50Z",
       "draft": false,
       "merged_at": null,
-      "title": "Fix IVF additive FastScan norm-scale training with nprobe > 1",
-      "updated_at": "2026-12-28T11:35:10Z",
-      "url": "https://github.com/facebookresearch/faiss/pull/6194"
+      "title": "[multimodal] Fix ensemble scoring for probability and label metrics",
+      "updated_at": "2026-12-29T11:33:50Z",
+      "url": "https://github.com/autogluon/autogluon/pull/6173"
+    },
+    {
+      "created_at": "2026-12-29T10:19:05Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix Jensen-Shannon distance for disjoint percentile ranges",
+      "updated_at": "2026-12-29T10:19:11Z",
+      "url": "https://github.com/facebookresearch/Kats/pull/361"
+    },
+    {
+      "created_at": "2026-12-29T06:01:19Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix AutoML.predict for token classification",
+      "updated_at": "2026-12-29T10:11:51Z",
+      "url": "https://github.com/microsoft/FLAML/pull/1781"
+    },
+    {
+      "created_at": "2026-12-29T09:31:56Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix association-rule confidence for integer column labels with missing values",
+      "updated_at": "2026-12-29T10:04:36Z",
+      "url": "https://github.com/rasbt/mlxtend/pull/1374"
+    },
+    {
+      "created_at": "2026-12-29T08:28:08Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Reduce peak memory during CPU ALS factor initialization",
+      "updated_at": "2026-12-29T08:28:08Z",
+      "url": "https://github.com/benfred/implicit/pull/773"
+    },
+    {
+      "created_at": "2026-12-29T07:35:51Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Correct documented shapes of three bundled datasets",
+      "updated_at": "2026-12-29T07:35:51Z",
+      "url": "https://github.com/CamDavidsonPilon/lifelines/pull/1778"
+    },
+    {
+      "created_at": "2026-12-25T16:36:00Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Add historical filters to the public matches API",
+      "updated_at": "2026-12-29T06:54:42Z",
+      "url": "https://github.com/odota/core/pull/3028"
+    },
+    {
+      "created_at": "2026-12-29T06:34:53Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "[PyTorch] Bound the unfused attention causal-mask cache",
+      "updated_at": "2026-12-29T06:36:36Z",
+      "url": "https://github.com/NVIDIA/TransformerEngine/pull/4205"
+    },
+    {
+      "created_at": "2026-12-29T05:34:00Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Validate MiniMax H3 keyframe spatial grids before packing",
+      "updated_at": "2026-12-29T05:57:33Z",
+      "url": "https://github.com/Comfy-Org/ComfyUI/pull/18728"
+    },
+    {
+      "created_at": "2026-12-28T18:37:41Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "fix(server): resolve declared LoRA aliases before dispatch",
+      "updated_at": "2026-12-28T19:13:28Z",
+      "url": "https://github.com/superlinked/sie/pull/1519"
     },
     {
       "created_at": "2026-12-24T19:17:38Z",
       "draft": false,
       "merged_at": null,
       "title": "fix(gfql): preserve RETURN columns when required MATCH is empty",
-      "updated_at": "2026-12-28T10:39:52Z",
+      "updated_at": "2026-12-28T18:17:24Z",
       "url": "https://github.com/graphistry/pygraphistry/pull/2980"
+    },
+    {
+      "created_at": "2026-12-28T16:59:39Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "feat(providers): add local Ollama embeddings",
+      "updated_at": "2026-12-28T17:52:27Z",
+      "url": "https://github.com/OpenAgentHQ/openagent-eval/pull/603"
+    },
+    {
+      "created_at": "2026-12-28T11:29:01Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix IVF additive FastScan norm-scale training with nprobe > 1",
+      "updated_at": "2026-12-28T17:32:08Z",
+      "url": "https://github.com/facebookresearch/faiss/pull/6194"
+    },
+    {
+      "created_at": "2026-12-28T14:16:32Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix Smiles2Vec classification prediction and loss output routing",
+      "updated_at": "2026-12-28T14:16:32Z",
+      "url": "https://github.com/deepchem/deepchem/pull/5392"
+    },
+    {
+      "created_at": "2026-12-28T13:38:35Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix coordinate mask for newly detected keypoints",
+      "updated_at": "2026-12-28T13:38:35Z",
+      "url": "https://github.com/tryolabs/norfair/pull/341"
     },
     {
       "created_at": "2026-12-27T16:24:31Z",
@@ -814,14 +943,6 @@
       "url": "https://github.com/ray-project/ray/pull/69443"
     },
     {
-      "created_at": "2026-12-27T08:44:09Z",
-      "draft": true,
-      "merged_at": null,
-      "title": "Add opt-in stable user message timestamps to Studio",
-      "updated_at": "2026-12-27T08:44:09Z",
-      "url": "https://github.com/unslothai/unsloth/pull/27357"
-    },
-    {
       "created_at": "2026-12-26T18:06:22Z",
       "draft": true,
       "merged_at": null,
@@ -844,14 +965,6 @@
       "title": "fix: Fixed incorrect split sizes for float proportions",
       "updated_at": "2026-12-26T14:41:01Z",
       "url": "https://github.com/scikit-learn-contrib/MAPIE/pull/1019"
-    },
-    {
-      "created_at": "2026-12-25T16:36:00Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Add historical filters to the public matches API",
-      "updated_at": "2026-12-26T14:00:07Z",
-      "url": "https://github.com/odota/core/pull/3028"
     },
     {
       "created_at": "2026-12-26T07:28:18Z",
@@ -974,6 +1087,6 @@
       "url": "https://github.com/3b1b/manim/pull/2558"
     }
   ],
-  "pr_as_of": "2026-12-28",
-  "public_repos": 85
+  "pr_as_of": "2026-12-29",
+  "public_repos": 99
 }

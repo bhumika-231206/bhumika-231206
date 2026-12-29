@@ -53,7 +53,7 @@ The lab includes **11 controlled studies and two real-data benchmarks** across 1
 I contribute bug fixes, regression tests and analysis tools. My merged work includes checking for overlap between training and test data, measuring forecast accuracy and comparing urban heat data across cities.
 
 <!-- PR-SUMMARY:START -->
-As of 2026-12-28, GitHub lists **42 merged public external PRs across 39 upstream repositories**, **20 open non-draft PRs**, **8 drafts**, and **5 closed without merge**.
+As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstream repositories**, **29 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
 [Contribution case studies](CONTRIBUTIONS.md) · [PR tracker](OPEN_SOURCE_TRACKER.md) · [Monthly reports](MONTHLY_REPORTS.md)

@@ -1,15 +1,16 @@
 # Open-source activity reports
 
-Public external PR snapshot: **2026-12-28**. Dates are UTC.
+Public external PR snapshot: **2026-12-29**. Dates are UTC.
 
 Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2026-12 | 42 | 39 |
+| 2026-12 | 43 | 40 |
 
 ## 2026-12 — merged contributions
 
+- 2026-12-29 · [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction · Other engineering
 - 2026-12-28 · [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries · Experiment tooling
 - 2026-12-27 · [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run · Other engineering
 - 2026-12-27 · [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) — Add exact exploration propensities and off-policy evaluation · ML / statistics
