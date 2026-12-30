@@ -8,6 +8,20 @@ I'm a second-year **Computer Science and Engineering** student at **IIIT Vadodar
 - 🌱 **Currently learning** how to measure uncertainty in predictions, spot data leakage and evaluate models on unfamiliar data.
 - 🧩 **Outside ML**, I enjoy solving algorithm problems, debugging unfamiliar code and writing tests that catch recurring bugs.
 
+## 🌍 Featured open-source merges
+
+| Merged pull request | My contribution |
+| --- | --- |
+| [**Microsoft FLAML #1781**](https://github.com/microsoft/FLAML/pull/1781) | Fixed `AutoML.predict` so token classification returns one list of labels per input, even when sequences have different lengths. |
+| [**Ads Ranking Pipeline #13**](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Logged the exact probability of showing each ad in each slot and added off-policy evaluation with IPS, SNIPS and doubly robust estimators. |
+| [**CSPGen #61**](https://github.com/cspgen/cspgen/pull/61) | Removed clues to graph partitions from vertex IDs and ordering. Added a generator for harder bipartite vertex-cover problems. |
+
+<!-- PR-SUMMARY:START -->
+As of 2026-12-30, GitHub lists **45 merged public external PRs across 42 upstream repositories**, **28 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
+<!-- PR-SUMMARY:END -->
+
+[Contribution case studies](CONTRIBUTIONS.md) · [PR tracker](OPEN_SOURCE_TRACKER.md) · [Monthly reports](MONTHLY_REPORTS.md)
+
 ## 🚀 Featured projects
 
 ### [QueueLess](https://github.com/bhumika-231206/QueueLess) · Predicting wait times
@@ -47,16 +61,6 @@ In [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab), I explo
 The lab includes **11 controlled studies and two real-data benchmarks** across 130 repeatable trials. I share the experiment setup, raw results and a dashboard so others can reproduce the comparisons.
 
 [Browse experiments](https://github.com/bhumika-231206/ml-research-lab/tree/main/results) · [Research notes](research/README.md) · [Project gallery](PROJECTS.md)
-
-## 🌍 Open-source contributions
-
-I contribute bug fixes, regression tests and analysis tools. My merged work includes checking for overlap between training and test data, measuring forecast accuracy and comparing urban heat data across cities.
-
-<!-- PR-SUMMARY:START -->
-As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstream repositories**, **29 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
-<!-- PR-SUMMARY:END -->
-
-[Contribution case studies](CONTRIBUTIONS.md) · [PR tracker](OPEN_SOURCE_TRACKER.md) · [Monthly reports](MONTHLY_REPORTS.md)
 
 ## 🛠️ Technical skills
 
