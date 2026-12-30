@@ -17,7 +17,7 @@ I'm a second-year **Computer Science and Engineering** student at **IIIT Vadodar
 | [**CSPGen #61**](https://github.com/cspgen/cspgen/pull/61) | Removed clues to graph partitions from vertex IDs and ordering. Added a generator for harder bipartite vertex-cover problems. |
 
 <!-- PR-SUMMARY:START -->
-As of 2026-12-30, GitHub lists **45 merged public external PRs across 42 upstream repositories**, **28 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
+As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstream repositories**, **28 open non-draft PRs**, **10 drafts**, and **6 closed without merge**.
 <!-- PR-SUMMARY:END -->
 
 [Contribution case studies](CONTRIBUTIONS.md) · [PR tracker](OPEN_SOURCE_TRACKER.md) · [Monthly reports](MONTHLY_REPORTS.md)

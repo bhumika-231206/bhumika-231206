@@ -6,10 +6,11 @@ Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2026-12 | 45 | 42 |
+| 2026-12 | 46 | 43 |
 
 ## 2026-12 — merged contributions
 
+- 2026-12-30 · [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch · Other engineering
 - 2026-12-30 · [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check · Other engineering
 - 2026-12-29 · [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification · ML / statistics
 - 2026-12-29 · [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction · Other engineering

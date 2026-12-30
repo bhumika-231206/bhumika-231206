@@ -2,27 +2,27 @@
 
 PR snapshot: **2026-12-30** (public external repositories only).
 
-As of 2026-12-30, GitHub lists **45 merged public external PRs across 42 upstream repositories**, **28 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
+As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstream repositories**, **28 open non-draft PRs**, **10 drafts**, and **6 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 45 |
+| 2026-12 | 46 |
 
 ## Latest merged contributions
 
+- [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch (2026-12-30 UTC)
 - [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check (2026-12-30 UTC)
 - [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification (2026-12-29 UTC)
 - [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction (2026-12-29 UTC)
 - [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries (2026-12-28 UTC)
-- [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run (2026-12-27 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 14 |
+| Other engineering | 15 |
 | Developer tooling | 9 |
 | ML / statistics | 6 |
 | Data analysis | 5 |
@@ -36,6 +36,7 @@ As of 2026-12-30, GitHub lists **45 merged public external PRs across 42 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Merged | 2026-12-30 |
 | [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Merged | 2026-12-30 |
 | [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) | Fix AutoML.predict for token classification | ML / statistics | Merged | 2026-12-29 |
 | [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) | fix(ml): validate ESN CUSUM thresholds at construction | Other engineering | Merged | 2026-12-29 |
@@ -120,7 +121,6 @@ As of 2026-12-30, GitHub lists **45 merged public external PRs across 42 upstrea
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
 | [OpenAgentHQ/openagent-eval #603](https://github.com/OpenAgentHQ/openagent-eval/pull/603) | feat(providers): add local Ollama embeddings | Other engineering | Draft | 2026-12-30 |
-| [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Draft | 2026-12-29 |
 | [unslothai/unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) | Add opt-in stable user message timestamps to Studio | Other engineering | Draft | 2026-12-29 |
 | [NVIDIA/TransformerEngine #4205](https://github.com/NVIDIA/TransformerEngine/pull/4205) | [PyTorch] Bound the unfused attention causal-mask cache | Other engineering | Draft | 2026-12-29 |
 | [NVIDIA/TensorRT-LLM #24744](https://github.com/NVIDIA/TensorRT-LLM/pull/24744) | [#24742][fix] Validate MiniMax-M3 VL multimodal token indices | Other engineering | Draft | 2026-12-27 |
