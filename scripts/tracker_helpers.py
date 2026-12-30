@@ -7,6 +7,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 # Editorial taxonomy by upstream project; unclassified projects are not inferred.
 DOMAINS = {
+    "flaml": "ML / statistics", "cspgen": "Graph algorithms",
     "macro-brief-agent": "ML / statistics", "ml-failure-lab": "ML / statistics",
     "overfit-audit": "ML / statistics", "delivery-time-quantiles": "ML / statistics",
     "mapie": "ML / statistics", "pytorch": "ML / statistics", "datasets": "Data engineering",
