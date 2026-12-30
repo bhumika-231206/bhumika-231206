@@ -1,10 +1,24 @@
 # Open-source contributions
 
-A curated record of my changes to external projects, with direct upstream pull request links. The selected case studies include public PR evidence verified on 25 December 2026. Statuses may change; each upstream PR is the source of truth.
+A selection of my work in external projects. I verified the three featured merges on December 30, 2026. The linked pull requests include the patches, tests and review discussions.
 
 [Current automated public PR tracker](OPEN_SOURCE_TRACKER.md) · [Filterable dashboard source](docs/contributions.html) · This curated case-study record preserves earlier evidence independently of the daily tracker.
 
-## Selected ML and data science case studies
+## Featured merges
+
+### [Microsoft FLAML #1781](https://github.com/microsoft/FLAML/pull/1781)
+
+Fixed `AutoML.predict` so token classification returns one list of labels per input, even when sequences have different lengths. Added six regression tests, including two that train and run a tiny BERT model locally. All six failed before the fix and passed afterward.
+
+### [Ads Ranking Pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13)
+
+Logged the exact probability of showing each ad in each slot and added off-policy evaluation with IPS, SNIPS and doubly robust estimators. Added ten tests and compared estimators across eight simulated runs. The benchmark exposed a low effective sample size for IPS.
+
+### [CSPGen #61](https://github.com/cspgen/cspgen/pull/61)
+
+Removed clues to graph partitions from vertex IDs and ordering. Added a generator for harder bipartite vertex-cover problems. All 31 new regression cases passed, covering label permutations, graph constraints and solution certificates.
+
+## More ML and data science case studies
 
 | Verified merged PR | Problem and implemented change | Verification reported in PR |
 | --- | --- | --- |
@@ -16,9 +30,8 @@ A curated record of my changes to external projects, with direct upstream pull r
 | [LibreEvolve #842](https://github.com/LibreEvolve/libreevolve/pull/842) | Added a graceful graph-labeling benchmark with integer-only verification, constructive seed and a separately callable held-out evaluator. The holdout is not hidden from the repository. | 377 focused tests including 14 new tests; package build and public-case wheel verification. |
 | [DBLP Explorer #7](https://github.com/aliomar139/dblp-explorer/pull/7) | Replaced unrestricted keyword substring matching with Unicode-aware word-start matching, preserving legitimate hyphenated or suffixed terms. | 80 backend tests; 9,474-record sample build. Full-database performance not measured. |
 
-### Current work in review — not merged at verification
+### Earlier work in review on December 25, 2026
 
-- [Ads Ranking Pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13): off-policy evaluation with exact propensity logging, IPS/SNIPS/doubly robust estimates and explicit effective sample size. Eight-seed synthetic benchmark; low ESS and no weighted-model AUC improvement were reported. Full upstream CI remains unverified.
 - [Delivery Time Quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7): chronological conformal coverage monitoring, windowed Wilson intervals and insufficient-data labeling. 49 local tests reported.
 - [PyGraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) (draft): preserved ordered RETURN column schema for empty MATCH results, with pandas and Polars regression coverage.
 
