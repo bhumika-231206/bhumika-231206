@@ -1,22 +1,22 @@
 # Automated open-source tracker
 
-PR snapshot: **2026-12-29** (public external repositories only).
+PR snapshot: **2026-12-30** (public external repositories only).
 
-As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstream repositories**, **29 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
+As of 2026-12-30, GitHub lists **45 merged public external PRs across 42 upstream repositories**, **28 open non-draft PRs**, **11 drafts**, and **6 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 43 |
+| 2026-12 | 45 |
 
 ## Latest merged contributions
 
+- [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check (2026-12-30 UTC)
+- [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification (2026-12-29 UTC)
 - [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction (2026-12-29 UTC)
 - [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries (2026-12-28 UTC)
 - [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run (2026-12-27 UTC)
-- [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) — Add exact exploration propensities and off-policy evaluation (2026-12-27 UTC)
-- [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) — fix: remove bipartite label leakage and add frontier graph synthesis (2026-12-27 UTC)
 
 ## Technical domains (editorial classification)
 
@@ -24,22 +24,25 @@ As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstrea
 | --- | ---: |
 | Other engineering | 14 |
 | Developer tooling | 9 |
+| ML / statistics | 6 |
 | Data analysis | 5 |
-| ML / statistics | 5 |
 | AI evaluation | 3 |
 | Data engineering | 3 |
 | Experiment tooling | 2 |
 | Scientific computing | 2 |
+| Graph algorithms | 1 |
 
 ## Merged
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Merged | 2026-12-30 |
+| [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) | Fix AutoML.predict for token classification | ML / statistics | Merged | 2026-12-29 |
 | [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) | fix(ml): validate ESN CUSUM thresholds at construction | Other engineering | Merged | 2026-12-29 |
 | [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Merged | 2026-12-28 |
 | [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) | fix(eval): reject impossible policy selectors before a run | Other engineering | Merged | 2026-12-27 |
 | [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | ML / statistics | Merged | 2026-12-27 |
-| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Other engineering | Merged | 2026-12-27 |
+| [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Graph algorithms | Merged | 2026-12-27 |
 | [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Merged | 2026-12-27 |
 | [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) | Fix PyTorch checkpoint evaluation dimension arguments | Other engineering | Merged | 2026-12-27 |
 | [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Merged | 2026-12-27 |
@@ -84,8 +87,9 @@ As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstrea
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
 | [autogluon/autogluon #6173](https://github.com/autogluon/autogluon/pull/6173) | [multimodal] Fix ensemble scoring for probability and label metrics | Other engineering | Open | 2026-12-29 |
+| [sgl-project/sglang #62223](https://github.com/sgl-project/sglang/pull/62223) | [Fix] [NVIDIA] attention: Reject unsupported Triton DCP speculative verification | Other engineering | Open | 2026-12-29 |
+| [dask/dask-ml #1039](https://github.com/dask/dask-ml/pull/1039) | Validate MinMaxScaler input dimensionality before reduction | Other engineering | Open | 2026-12-29 |
 | [facebookresearch/Kats #361](https://github.com/facebookresearch/Kats/pull/361) | Fix Jensen-Shannon distance for disjoint percentile ranges | Other engineering | Open | 2026-12-29 |
-| [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) | Fix AutoML.predict for token classification | Other engineering | Open | 2026-12-29 |
 | [rasbt/mlxtend #1374](https://github.com/rasbt/mlxtend/pull/1374) | Fix association-rule confidence for integer column labels with missing values | Other engineering | Open | 2026-12-29 |
 | [benfred/implicit #773](https://github.com/benfred/implicit/pull/773) | Reduce peak memory during CPU ALS factor initialization | Other engineering | Open | 2026-12-29 |
 | [CamDavidsonPilon/lifelines #1778](https://github.com/CamDavidsonPilon/lifelines/pull/1778) | Correct documented shapes of three bundled datasets | Other engineering | Open | 2026-12-29 |
@@ -96,9 +100,7 @@ As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstrea
 | [deepchem/deepchem #5392](https://github.com/deepchem/deepchem/pull/5392) | Fix Smiles2Vec classification prediction and loss output routing | Other engineering | Open | 2026-12-28 |
 | [tryolabs/norfair #341](https://github.com/tryolabs/norfair/pull/341) | Fix coordinate mask for newly detected keypoints | Other engineering | Open | 2026-12-28 |
 | [explosion/srsly #137](https://github.com/explosion/srsly/pull/137) | Restore MessagePack round-trips for non-string map keys | Other engineering | Open | 2026-12-27 |
-| [sgl-project/sglang #62223](https://github.com/sgl-project/sglang/pull/62223) | [Fix] [NVIDIA] attention: Reject unsupported Triton DCP speculative verification | Other engineering | Open | 2026-12-27 |
 | [ray-project/ray #69443](https://github.com/ray-project/ray/pull/69443) | Fix duplicate checkpoint registrations in Ray Tune | Other engineering | Open | 2026-12-27 |
-| [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Open | 2026-12-26 |
 | [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | ML / statistics | Open | 2026-12-26 |
 | [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
 | [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
@@ -117,10 +119,10 @@ As of 2026-12-29, GitHub lists **43 merged public external PRs across 40 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [OpenAgentHQ/openagent-eval #603](https://github.com/OpenAgentHQ/openagent-eval/pull/603) | feat(providers): add local Ollama embeddings | Other engineering | Draft | 2026-12-30 |
+| [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Draft | 2026-12-29 |
 | [unslothai/unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) | Add opt-in stable user message timestamps to Studio | Other engineering | Draft | 2026-12-29 |
 | [NVIDIA/TransformerEngine #4205](https://github.com/NVIDIA/TransformerEngine/pull/4205) | [PyTorch] Bound the unfused attention causal-mask cache | Other engineering | Draft | 2026-12-29 |
-| [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Draft | 2026-12-28 |
-| [OpenAgentHQ/openagent-eval #603](https://github.com/OpenAgentHQ/openagent-eval/pull/603) | feat(providers): add local Ollama embeddings | Other engineering | Draft | 2026-12-28 |
 | [NVIDIA/TensorRT-LLM #24744](https://github.com/NVIDIA/TensorRT-LLM/pull/24744) | [#24742][fix] Validate MiniMax-M3 VL multimodal token indices | Other engineering | Draft | 2026-12-27 |
 | [microsoft/onnxruntime #35008](https://github.com/microsoft/onnxruntime/pull/35008) | Fix selected-axis Resize in the transpose optimizer | Other engineering | Draft | 2026-12-27 |
 | [apache/tvm #21352](https://github.com/apache/tvm/pull/21352) | [FIX][Relax][Torch] Cast slice_scatter source to destination dtype | Other engineering | Draft | 2026-12-27 |
