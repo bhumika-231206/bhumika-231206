@@ -4,6 +4,8 @@
 
 I'm a second-year **Computer Science and Engineering** student at **IIIT Vadodara – International Campus Diu**. I build Python applications and study how well machine learning models work when the data changes.
 
+**Portfolio** · [bhumika-231206.github.io](https://bhumika-231206.github.io/)
+
 - 💼 **Analyst Intern at Advantrix Consulting LLP** — I work on procurement analytics and automation for TaskWalk.
 - 🌱 **Currently learning** how to measure uncertainty in predictions, spot data leakage and evaluate models on unfamiliar data.
 - 🧩 **Outside ML**, I enjoy solving algorithm problems, debugging unfamiliar code and writing tests that catch recurring bugs.
