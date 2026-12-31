@@ -1,28 +1,28 @@
 # Automated open-source tracker
 
-PR snapshot: **2026-12-30** (public external repositories only).
+PR snapshot: **2026-12-31** (public external repositories only).
 
-As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstream repositories**, **28 open non-draft PRs**, **10 drafts**, and **6 closed without merge**.
+As of 2026-12-31, GitHub lists **48 merged public external PRs across 45 upstream repositories**, **38 open non-draft PRs**, **9 drafts**, and **6 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 46 |
+| 2026-12 | 48 |
 
 ## Latest merged contributions
 
+- [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) — fix: reuse compiled fori_collect loop body (2026-12-30 UTC)
+- [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) — Skip invalid silhouette samples in K-means preview (2026-12-30 UTC)
 - [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch (2026-12-30 UTC)
 - [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check (2026-12-30 UTC)
 - [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification (2026-12-29 UTC)
-- [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction (2026-12-29 UTC)
-- [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries (2026-12-28 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 15 |
+| Other engineering | 17 |
 | Developer tooling | 9 |
 | ML / statistics | 6 |
 | Data analysis | 5 |
@@ -36,6 +36,8 @@ As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) | fix: reuse compiled fori_collect loop body | Other engineering | Merged | 2026-12-30 |
+| [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) | Skip invalid silhouette samples in K-means preview | Other engineering | Merged | 2026-12-30 |
 | [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Merged | 2026-12-30 |
 | [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Merged | 2026-12-30 |
 | [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) | Fix AutoML.predict for token classification | ML / statistics | Merged | 2026-12-29 |
@@ -87,22 +89,32 @@ As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [havakv/pycox #198](https://github.com/havakv/pycox/pull/198) | Fix Kaplan–Meier start_duration handling | Other engineering | Open | 2026-12-31 |
+| [scikit-learn-contrib/metric-learn #373](https://github.com/scikit-learn-contrib/metric-learn/pull/373) | FIX Restore stratified cross-validation for pair metric learners | Other engineering | Open | 2026-12-31 |
+| [serge-sans-paille/pythran #2504](https://github.com/serge-sans-paille/pythran/pull/2504) | Preserve indexed-view semantics when reassigning contiguous slices | Other engineering | Open | 2026-12-31 |
+| [microsoft/onnxruntime #35175](https://github.com/microsoft/onnxruntime/pull/35175) | Fix transformer benchmark latency variance units | Other engineering | Open | 2026-12-31 |
+| [m-bain/whisperX #1566](https://github.com/m-bain/whisperX/pull/1566) | Improve missing FFmpeg error and installation guidance | Other engineering | Open | 2026-12-31 |
+| [pyg-team/pytorch_geometric #11022](https://github.com/pyg-team/pytorch_geometric/pull/11022) | Fix GraphGym auto-resume from Lightning checkpoints | Other engineering | Open | 2026-12-31 |
+| [tryolabs/norfair #343](https://github.com/tryolabs/norfair/pull/343) | Fix detection ages and history when merging re-identified tracks | Other engineering | Open | 2026-12-31 |
+| [OpenAgentHQ/openagent-eval #603](https://github.com/OpenAgentHQ/openagent-eval/pull/603) | feat(providers): add local Ollama embeddings | Other engineering | Open | 2026-12-31 |
+| [rasbt/mlxtend #1374](https://github.com/rasbt/mlxtend/pull/1374) | Fix association-rule confidence for integer column labels with missing values | Other engineering | Open | 2026-12-30 |
+| [Tmwonder1/evalkit-dev #14](https://github.com/Tmwonder1/evalkit-dev/pull/14) | Add cursor pagination to the runs and results endpoints | Other engineering | Open | 2026-12-30 |
+| [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | ML / statistics | Open | 2026-12-30 |
+| [graphistry/pygraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) | fix(gfql): preserve RETURN columns when required MATCH is empty | Data engineering | Open | 2026-12-30 |
+| [explosion/srsly #137](https://github.com/explosion/srsly/pull/137) | Restore MessagePack round-trips for non-string map keys | Other engineering | Open | 2026-12-30 |
+| [jejjohnson/rbig #174](https://github.com/jejjohnson/rbig/pull/174) | fix: align empirical marginal ranks and inverse quantiles | Other engineering | Open | 2026-12-30 |
 | [autogluon/autogluon #6173](https://github.com/autogluon/autogluon/pull/6173) | [multimodal] Fix ensemble scoring for probability and label metrics | Other engineering | Open | 2026-12-29 |
 | [sgl-project/sglang #62223](https://github.com/sgl-project/sglang/pull/62223) | [Fix] [NVIDIA] attention: Reject unsupported Triton DCP speculative verification | Other engineering | Open | 2026-12-29 |
 | [dask/dask-ml #1039](https://github.com/dask/dask-ml/pull/1039) | Validate MinMaxScaler input dimensionality before reduction | Other engineering | Open | 2026-12-29 |
 | [facebookresearch/Kats #361](https://github.com/facebookresearch/Kats/pull/361) | Fix Jensen-Shannon distance for disjoint percentile ranges | Other engineering | Open | 2026-12-29 |
-| [rasbt/mlxtend #1374](https://github.com/rasbt/mlxtend/pull/1374) | Fix association-rule confidence for integer column labels with missing values | Other engineering | Open | 2026-12-29 |
 | [benfred/implicit #773](https://github.com/benfred/implicit/pull/773) | Reduce peak memory during CPU ALS factor initialization | Other engineering | Open | 2026-12-29 |
 | [CamDavidsonPilon/lifelines #1778](https://github.com/CamDavidsonPilon/lifelines/pull/1778) | Correct documented shapes of three bundled datasets | Other engineering | Open | 2026-12-29 |
 | [odota/core #3028](https://github.com/odota/core/pull/3028) | Add historical filters to the public matches API | Other engineering | Open | 2026-12-29 |
 | [Comfy-Org/ComfyUI #18728](https://github.com/Comfy-Org/ComfyUI/pull/18728) | Validate MiniMax H3 keyframe spatial grids before packing | Other engineering | Open | 2026-12-29 |
-| [graphistry/pygraphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) | fix(gfql): preserve RETURN columns when required MATCH is empty | Data engineering | Open | 2026-12-28 |
 | [facebookresearch/faiss #6194](https://github.com/facebookresearch/faiss/pull/6194) | Fix IVF additive FastScan norm-scale training with nprobe &gt; 1 | Other engineering | Open | 2026-12-28 |
 | [deepchem/deepchem #5392](https://github.com/deepchem/deepchem/pull/5392) | Fix Smiles2Vec classification prediction and loss output routing | Other engineering | Open | 2026-12-28 |
 | [tryolabs/norfair #341](https://github.com/tryolabs/norfair/pull/341) | Fix coordinate mask for newly detected keypoints | Other engineering | Open | 2026-12-28 |
-| [explosion/srsly #137](https://github.com/explosion/srsly/pull/137) | Restore MessagePack round-trips for non-string map keys | Other engineering | Open | 2026-12-27 |
 | [ray-project/ray #69443](https://github.com/ray-project/ray/pull/69443) | Fix duplicate checkpoint registrations in Ray Tune | Other engineering | Open | 2026-12-27 |
-| [scikit-learn-contrib/MAPIE #1019](https://github.com/scikit-learn-contrib/MAPIE/pull/1019) | fix: Fixed incorrect split sizes for float proportions | ML / statistics | Open | 2026-12-26 |
 | [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
 | [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
 | [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Open | 2026-12-26 |
@@ -120,14 +132,13 @@ As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
-| [OpenAgentHQ/openagent-eval #603](https://github.com/OpenAgentHQ/openagent-eval/pull/603) | feat(providers): add local Ollama embeddings | Other engineering | Draft | 2026-12-30 |
+| [Tmwonder1/evalkit-dev #12](https://github.com/Tmwonder1/evalkit-dev/pull/12) | feat(diff): add optional statistical significance tests | Other engineering | Draft | 2026-12-30 |
 | [unslothai/unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) | Add opt-in stable user message timestamps to Studio | Other engineering | Draft | 2026-12-29 |
 | [NVIDIA/TransformerEngine #4205](https://github.com/NVIDIA/TransformerEngine/pull/4205) | [PyTorch] Bound the unfused attention causal-mask cache | Other engineering | Draft | 2026-12-29 |
 | [NVIDIA/TensorRT-LLM #24744](https://github.com/NVIDIA/TensorRT-LLM/pull/24744) | [#24742][fix] Validate MiniMax-M3 VL multimodal token indices | Other engineering | Draft | 2026-12-27 |
 | [microsoft/onnxruntime #35008](https://github.com/microsoft/onnxruntime/pull/35008) | Fix selected-axis Resize in the transpose optimizer | Other engineering | Draft | 2026-12-27 |
 | [apache/tvm #21352](https://github.com/apache/tvm/pull/21352) | [FIX][Relax][Torch] Cast slice_scatter source to destination dtype | Other engineering | Draft | 2026-12-27 |
 | [skelf-labs/obuka #59](https://github.com/skelf-labs/obuka/pull/59) | Register AGO communication hook in Hugging Face Trainer | Other engineering | Draft | 2026-12-26 |
-| [Tmwonder1/evalkit-dev #12](https://github.com/Tmwonder1/evalkit-dev/pull/12) | feat(diff): add optional statistical significance tests | Other engineering | Draft | 2026-12-25 |
 | [pytorch/pytorch #210349](https://github.com/pytorch/pytorch/pull/210349) | Fix FileStore Unicode paths on Windows | ML / statistics | Draft | 2026-12-21 |
 | [boto/boto3 #4893](https://github.com/boto/boto3/pull/4893) | Preserve pending DynamoDB batch writes on failure (#4891) | Other engineering | Draft | 2026-12-18 |
 
@@ -139,7 +150,7 @@ As of 2026-12-30, GitHub lists **46 merged public external PRs across 43 upstrea
 | [pytorch/tensordict #4263](https://github.com/pytorch/tensordict/pull/4263) | [BugFix] Check mapped file identity before reusing a memmap path | ML / statistics | Closed unmerged | 2026-12-27 |
 | [skyborn-org/skyborn-plot #63](https://github.com/skyborn-org/skyborn-plot/pull/63) | feat(axes): add split-scale vertical profile plotting | Other engineering | Closed unmerged | 2026-12-27 |
 | [turki013/seniords #12](https://github.com/turki013/seniords/pull/12) | fix: handle undefined WAPE and infinite bootstrap inputs | ML / statistics | Closed unmerged | 2026-12-21 |
-| [strands-labs/strands-decider #118](https://github.com/strands-labs/strands-decider/pull/118) | perf: optimize confidence calculation for two-option questions | AI evaluation | Closed unmerged | 2026-11-24 |
+| [strands-agents/strands-decider #118](https://github.com/strands-agents/strands-decider/pull/118) | perf: optimize confidence calculation for two-option questions | AI evaluation | Closed unmerged | 2026-11-24 |
 | [pytorch/tensordict #3519](https://github.com/pytorch/tensordict/pull/3519) | [Compile] Fix compiled updates from reordered lazy stacks | ML / statistics | Closed unmerged | 2026-11-06 |
 
 [Selected case studies](CONTRIBUTIONS.md) · [GitHub profile](README.md)

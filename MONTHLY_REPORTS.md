@@ -1,15 +1,17 @@
 # Open-source activity reports
 
-Public external PR snapshot: **2026-12-30**. Dates are UTC.
+Public external PR snapshot: **2026-12-31**. Dates are UTC.
 
 Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2026-12 | 46 | 43 |
+| 2026-12 | 48 | 45 |
 
 ## 2026-12 — merged contributions
 
+- 2026-12-30 · [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) — fix: reuse compiled fori_collect loop body · Other engineering
+- 2026-12-30 · [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) — Skip invalid silhouette samples in K-means preview · Other engineering
 - 2026-12-30 · [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch · Other engineering
 - 2026-12-30 · [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check · Other engineering
 - 2026-12-29 · [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification · ML / statistics

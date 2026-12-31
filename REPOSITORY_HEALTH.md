@@ -1,6 +1,6 @@
 # Public repository health
 
-Workflow snapshot: **2026-12-30**. Latest main-branch runs, not a security or quality guarantee.
+Workflow snapshot: **2026-12-31**. Latest main-branch runs, not a security or quality guarantee.
 
 | Public project | CI / coverage | CodeQL | Documentation |
 | --- | --- | --- | --- |
