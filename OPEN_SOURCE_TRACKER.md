@@ -1,28 +1,29 @@
 # Automated open-source tracker
 
-PR snapshot: **2026-12-31** (public external repositories only).
+PR snapshot: **2027-01-01** (public external repositories only).
 
-As of 2026-12-31, GitHub lists **48 merged public external PRs across 45 upstream repositories**, **38 open non-draft PRs**, **9 drafts**, and **6 closed without merge**.
+As of 2027-01-01, GitHub lists **50 merged public external PRs across 47 upstream repositories**, **42 open non-draft PRs**, **10 drafts**, and **6 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
+| 2027-01 | 2 |
 | 2026-12 | 48 |
 
 ## Latest merged contributions
 
+- [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) — Make PCA feature-map colors reproducible across RNG seeds (2027-01-01 UTC)
+- [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) — fix(python): align transformed feature columns with fitted order (2027-01-01 UTC)
 - [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) — fix: reuse compiled fori_collect loop body (2026-12-30 UTC)
 - [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) — Skip invalid silhouette samples in K-means preview (2026-12-30 UTC)
 - [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch (2026-12-30 UTC)
-- [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check (2026-12-30 UTC)
-- [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification (2026-12-29 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 17 |
+| Other engineering | 19 |
 | Developer tooling | 9 |
 | ML / statistics | 6 |
 | Data analysis | 5 |
@@ -36,6 +37,8 @@ As of 2026-12-31, GitHub lists **48 merged public external PRs across 45 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) | Make PCA feature-map colors reproducible across RNG seeds | Other engineering | Merged | 2027-01-01 |
+| [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) | fix(python): align transformed feature columns with fitted order | Other engineering | Merged | 2027-01-01 |
 | [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) | fix: reuse compiled fori_collect loop body | Other engineering | Merged | 2026-12-30 |
 | [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) | Skip invalid silhouette samples in K-means preview | Other engineering | Merged | 2026-12-30 |
 | [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Merged | 2026-12-30 |
@@ -89,6 +92,11 @@ As of 2026-12-31, GitHub lists **48 merged public external PRs across 45 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [sima-neat/qat #47](https://github.com/sima-neat/qat/pull/47) | fix: preserve frozen BatchNorm when restoring QAT checkpoints | Other engineering | Open | 2027-01-01 |
+| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Open | 2027-01-01 |
+| [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) | fix(eval): aggregate LR window scores in float64 | Other engineering | Open | 2027-01-01 |
+| [automl/ConfigSpace #455](https://github.com/automl/ConfigSpace/pull/455) | ci: migrate GitHub Actions to Node 24 | Other engineering | Open | 2026-12-31 |
+| [Krushil-Dhankecha/mlclean #68](https://github.com/Krushil-Dhankecha/mlclean/pull/68) | Fix high-missing column handling in balanced cleaning | Other engineering | Open | 2026-12-31 |
 | [havakv/pycox #198](https://github.com/havakv/pycox/pull/198) | Fix Kaplan–Meier start_duration handling | Other engineering | Open | 2026-12-31 |
 | [scikit-learn-contrib/metric-learn #373](https://github.com/scikit-learn-contrib/metric-learn/pull/373) | FIX Restore stratified cross-validation for pair metric learners | Other engineering | Open | 2026-12-31 |
 | [serge-sans-paille/pythran #2504](https://github.com/serge-sans-paille/pythran/pull/2504) | Preserve indexed-view semantics when reassigning contiguous slices | Other engineering | Open | 2026-12-31 |
@@ -117,7 +125,6 @@ As of 2026-12-31, GitHub lists **48 merged public external PRs across 45 upstrea
 | [ray-project/ray #69443](https://github.com/ray-project/ray/pull/69443) | Fix duplicate checkpoint registrations in Ray Tune | Other engineering | Open | 2026-12-27 |
 | [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
 | [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
-| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Open | 2026-12-26 |
 | [MahadevMetre/kubesentry #6](https://github.com/MahadevMetre/kubesentry/pull/6) | Add read-only deployment availability diagnostics | Other engineering | Open | 2026-12-25 |
 | [iamdadzilla/courier #97](https://github.com/iamdadzilla/courier/pull/97) | Support labels on contact email creation and updates | Other engineering | Open | 2026-12-25 |
 | [OMPATHAKOP/creator-skills #16](https://github.com/OMPATHAKOP/creator-skills/pull/16) | Add SRT and WebVTT caption converter skill | Developer tooling | Open | 2026-12-24 |
@@ -132,6 +139,7 @@ As of 2026-12-31, GitHub lists **48 merged public external PRs across 45 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [lenskit/lkpy #1309](https://github.com/lenskit/lkpy/pull/1309) | Rename task power measurements to energy | Other engineering | Draft | 2026-12-31 |
 | [Tmwonder1/evalkit-dev #12](https://github.com/Tmwonder1/evalkit-dev/pull/12) | feat(diff): add optional statistical significance tests | Other engineering | Draft | 2026-12-30 |
 | [unslothai/unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) | Add opt-in stable user message timestamps to Studio | Other engineering | Draft | 2026-12-29 |
 | [NVIDIA/TransformerEngine #4205](https://github.com/NVIDIA/TransformerEngine/pull/4205) | [PyTorch] Bound the unfused attention causal-mask cache | Other engineering | Draft | 2026-12-29 |

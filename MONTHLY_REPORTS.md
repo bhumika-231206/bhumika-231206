@@ -1,12 +1,18 @@
 # Open-source activity reports
 
-Public external PR snapshot: **2026-12-31**. Dates are UTC.
+Public external PR snapshot: **2027-01-01**. Dates are UTC.
 
 Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
+| 2027-01 | 2 | 2 |
 | 2026-12 | 48 | 45 |
+
+## 2027-01 — merged contributions
+
+- 2027-01-01 · [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) — Make PCA feature-map colors reproducible across RNG seeds · Other engineering
+- 2027-01-01 · [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) — fix(python): align transformed feature columns with fitted order · Other engineering
 
 ## 2026-12 — merged contributions
 

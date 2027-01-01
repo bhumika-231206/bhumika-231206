@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "closed": [
     {
       "created_at": "2026-12-28T19:30:38Z",
@@ -406,8 +406,8 @@
     "2026-12-15": 7,
     "2026-12-16": 0,
     "2026-12-17": 1,
-    "2026-12-18": 6,
-    "2026-12-19": 16,
+    "2026-12-18": 4,
+    "2026-12-19": 11,
     "2026-12-20": 11,
     "2026-12-21": 11,
     "2026-12-22": 8,
@@ -419,9 +419,26 @@
     "2026-12-28": 14,
     "2026-12-29": 21,
     "2026-12-30": 26,
-    "2026-12-31": 10
+    "2026-12-31": 21,
+    "2027-01-01": 5
   },
   "merged": [
+    {
+      "created_at": "2026-12-31T20:21:28Z",
+      "draft": false,
+      "merged_at": "2027-01-01T11:37:05Z",
+      "title": "Make PCA feature-map colors reproducible across RNG seeds",
+      "updated_at": "2027-01-01T11:37:06Z",
+      "url": "https://github.com/turhancan97/FeatLens/pull/66"
+    },
+    {
+      "created_at": "2026-12-31T17:46:45Z",
+      "draft": false,
+      "merged_at": "2027-01-01T04:29:55Z",
+      "title": "fix(python): align transformed feature columns with fitted order",
+      "updated_at": "2027-01-01T04:29:55Z",
+      "url": "https://github.com/featrs/featrs/pull/855"
+    },
     {
       "created_at": "2026-12-30T15:53:53Z",
       "draft": false,
@@ -809,6 +826,54 @@
   ],
   "open": [
     {
+      "created_at": "2027-01-01T07:23:19Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix: preserve frozen BatchNorm when restoring QAT checkpoints",
+      "updated_at": "2027-01-01T07:46:02Z",
+      "url": "https://github.com/sima-neat/qat/pull/47"
+    },
+    {
+      "created_at": "2026-12-26T06:23:44Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "feat(sources): normalize CMS Open Payments CSV streams",
+      "updated_at": "2027-01-01T04:45:56Z",
+      "url": "https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27"
+    },
+    {
+      "created_at": "2027-01-01T04:33:37Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "fix(eval): aggregate LR window scores in float64",
+      "updated_at": "2027-01-01T04:33:37Z",
+      "url": "https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207"
+    },
+    {
+      "created_at": "2026-12-31T19:39:07Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "ci: migrate GitHub Actions to Node 24",
+      "updated_at": "2026-12-31T19:39:07Z",
+      "url": "https://github.com/automl/ConfigSpace/pull/455"
+    },
+    {
+      "created_at": "2026-12-31T18:08:54Z",
+      "draft": true,
+      "merged_at": null,
+      "title": "Rename task power measurements to energy",
+      "updated_at": "2026-12-31T18:08:54Z",
+      "url": "https://github.com/lenskit/lkpy/pull/1309"
+    },
+    {
+      "created_at": "2026-12-31T14:14:06Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix high-missing column handling in balanced cleaning",
+      "updated_at": "2026-12-31T14:14:06Z",
+      "url": "https://github.com/Krushil-Dhankecha/mlclean/pull/68"
+    },
+    {
       "created_at": "2026-12-30T12:59:50Z",
       "draft": false,
       "merged_at": null,
@@ -1089,14 +1154,6 @@
       "url": "https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22"
     },
     {
-      "created_at": "2026-12-26T06:23:44Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "feat(sources): normalize CMS Open Payments CSV streams",
-      "updated_at": "2026-12-26T06:23:44Z",
-      "url": "https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27"
-    },
-    {
       "created_at": "2026-12-25T16:20:38Z",
       "draft": false,
       "merged_at": null,
@@ -1185,6 +1242,6 @@
       "url": "https://github.com/3b1b/manim/pull/2558"
     }
   ],
-  "pr_as_of": "2026-12-31",
-  "public_repos": 111
+  "pr_as_of": "2027-01-01",
+  "public_repos": 118
 }
