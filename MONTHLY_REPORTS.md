@@ -11,25 +11,25 @@ Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 ## 2027-01 — merged contributions
 
-- 2027-01-02 · [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) — fix(eval): aggregate LR window scores in float64 · Other engineering
-- 2027-01-01 · [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) — feat(sources): normalize CMS Open Payments CSV streams · Other engineering
-- 2027-01-01 · [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) — Make PCA feature-map colors reproducible across RNG seeds · Other engineering
-- 2027-01-01 · [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) — fix(python): align transformed feature columns with fitted order · Other engineering
+- 2027-01-02 · [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) — fix(eval): aggregate LR window scores in float64 · AI evaluation
+- 2027-01-01 · [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) — feat(sources): normalize CMS Open Payments CSV streams · Data engineering
+- 2027-01-01 · [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) — Make PCA feature-map colors reproducible across RNG seeds · ML / statistics
+- 2027-01-01 · [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) — fix(python): align transformed feature columns with fitted order · ML / statistics
 
 ## 2026-12 — merged contributions
 
-- 2026-12-30 · [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) — fix: reuse compiled fori_collect loop body · Other engineering
-- 2026-12-30 · [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) — Skip invalid silhouette samples in K-means preview · Other engineering
-- 2026-12-30 · [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch · Other engineering
-- 2026-12-30 · [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check · Other engineering
+- 2026-12-30 · [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) — fix: reuse compiled fori_collect loop body · ML / statistics
+- 2026-12-30 · [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) — Skip invalid silhouette samples in K-means preview · Data analysis
+- 2026-12-30 · [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch · ML / statistics
+- 2026-12-30 · [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) — feat(audit): add revision fact-preservation check · AI evaluation
 - 2026-12-29 · [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) — Fix AutoML.predict for token classification · ML / statistics
-- 2026-12-29 · [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction · Other engineering
+- 2026-12-29 · [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) — fix(ml): validate ESN CUSUM thresholds at construction · ML / statistics
 - 2026-12-28 · [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) — feat: show sample ranges in benchmark summaries · Experiment tooling
-- 2026-12-27 · [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run · Other engineering
+- 2026-12-27 · [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) — fix(eval): reject impossible policy selectors before a run · AI evaluation
 - 2026-12-27 · [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) — Add exact exploration propensities and off-policy evaluation · ML / statistics
 - 2026-12-27 · [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) — fix: remove bipartite label leakage and add frontier graph synthesis · Graph algorithms
-- 2026-12-27 · [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) — Save and resume interrupted chaos, fidelity and FQE benchmark work · Other engineering
-- 2026-12-27 · [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) — Fix PyTorch checkpoint evaluation dimension arguments · Other engineering
+- 2026-12-27 · [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) — Save and resume interrupted chaos, fidelity and FQE benchmark work · Experiment tooling
+- 2026-12-27 · [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) — Fix PyTorch checkpoint evaluation dimension arguments · ML / statistics
 - 2026-12-27 · [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) — email: import mbox messages and threads · Other engineering
 - 2026-12-26 · [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) — Add offline rolling coverage monitoring example · ML / statistics
 - 2026-12-26 · [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) — Support explicit mappings for alternate CSV headers · Data analysis

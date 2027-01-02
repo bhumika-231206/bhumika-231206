@@ -23,13 +23,13 @@ As of 2027-01-02, GitHub lists **52 merged public external PRs across 49 upstrea
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 21 |
+| ML / statistics | 12 |
 | Developer tooling | 9 |
-| ML / statistics | 6 |
-| Data analysis | 5 |
-| AI evaluation | 3 |
-| Data engineering | 3 |
-| Experiment tooling | 2 |
+| Other engineering | 9 |
+| AI evaluation | 6 |
+| Data analysis | 6 |
+| Data engineering | 4 |
+| Experiment tooling | 3 |
 | Scientific computing | 2 |
 | Graph algorithms | 1 |
 
@@ -37,22 +37,22 @@ As of 2027-01-02, GitHub lists **52 merged public external PRs across 49 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
-| [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) | fix(eval): aggregate LR window scores in float64 | Other engineering | Merged | 2027-01-02 |
-| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Merged | 2027-01-01 |
-| [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) | Make PCA feature-map colors reproducible across RNG seeds | Other engineering | Merged | 2027-01-01 |
-| [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) | fix(python): align transformed feature columns with fitted order | Other engineering | Merged | 2027-01-01 |
-| [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) | fix: reuse compiled fori_collect loop body | Other engineering | Merged | 2026-12-30 |
-| [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) | Skip invalid silhouette samples in K-means preview | Other engineering | Merged | 2026-12-30 |
-| [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | Other engineering | Merged | 2026-12-30 |
-| [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | Other engineering | Merged | 2026-12-30 |
+| [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) | fix(eval): aggregate LR window scores in float64 | AI evaluation | Merged | 2027-01-02 |
+| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Data engineering | Merged | 2027-01-01 |
+| [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) | Make PCA feature-map colors reproducible across RNG seeds | ML / statistics | Merged | 2027-01-01 |
+| [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) | fix(python): align transformed feature columns with fitted order | ML / statistics | Merged | 2027-01-01 |
+| [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) | fix: reuse compiled fori_collect loop body | ML / statistics | Merged | 2026-12-30 |
+| [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) | Skip invalid silhouette samples in K-means preview | Data analysis | Merged | 2026-12-30 |
+| [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) | fix(server): resolve declared LoRA aliases before dispatch | ML / statistics | Merged | 2026-12-30 |
+| [seira-14/unslop #12](https://github.com/seira-14/unslop/pull/12) | feat(audit): add revision fact-preservation check | AI evaluation | Merged | 2026-12-30 |
 | [microsoft/FLAML #1781](https://github.com/microsoft/FLAML/pull/1781) | Fix AutoML.predict for token classification | ML / statistics | Merged | 2026-12-29 |
-| [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) | fix(ml): validate ESN CUSUM thresholds at construction | Other engineering | Merged | 2026-12-29 |
+| [Under-Research-Labs/SNAGLINE #1311](https://github.com/Under-Research-Labs/SNAGLINE/pull/1311) | fix(ml): validate ESN CUSUM thresholds at construction | ML / statistics | Merged | 2026-12-29 |
 | [rafael12g/noxforge #6](https://github.com/rafael12g/noxforge/pull/6) | feat: show sample ranges in benchmark summaries | Experiment tooling | Merged | 2026-12-28 |
-| [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) | fix(eval): reject impossible policy selectors before a run | Other engineering | Merged | 2026-12-27 |
+| [bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG #77](https://github.com/bobhaotian/RAG-Crucible---Security-Reliability-Evaluation-Platform-for-RAG/pull/77) | fix(eval): reject impossible policy selectors before a run | AI evaluation | Merged | 2026-12-27 |
 | [HridaySainathuni/ads-ranking-pipeline #13](https://github.com/HridaySainathuni/ads-ranking-pipeline/pull/13) | Add exact exploration propensities and off-policy evaluation | ML / statistics | Merged | 2026-12-27 |
 | [cspgen/cspgen #61](https://github.com/cspgen/cspgen/pull/61) | fix: remove bipartite label leakage and add frontier graph synthesis | Graph algorithms | Merged | 2026-12-27 |
-| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Other engineering | Merged | 2026-12-27 |
-| [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) | Fix PyTorch checkpoint evaluation dimension arguments | Other engineering | Merged | 2026-12-27 |
+| [CLICKPCLICK/modo-sim #105](https://github.com/CLICKPCLICK/modo-sim/pull/105) | Save and resume interrupted chaos, fidelity and FQE benchmark work | Experiment tooling | Merged | 2026-12-27 |
+| [EurekaLabHQ/Eureka_TrainKit #12](https://github.com/EurekaLabHQ/Eureka_TrainKit/pull/12) | Fix PyTorch checkpoint evaluation dimension arguments | ML / statistics | Merged | 2026-12-27 |
 | [The-Pulse-Engine/Tin-Trunk #24](https://github.com/The-Pulse-Engine/Tin-Trunk/pull/24) | email: import mbox messages and threads | Other engineering | Merged | 2026-12-27 |
 | [prateekkumbar4546/delivery-time-quantiles #7](https://github.com/prateekkumbar4546/delivery-time-quantiles/pull/7) | Add offline rolling coverage monitoring example | ML / statistics | Merged | 2026-12-26 |
 | [faresnov/shopfloor-insights #5](https://github.com/faresnov/shopfloor-insights/pull/5) | Support explicit mappings for alternate CSV headers | Data analysis | Merged | 2026-12-26 |
@@ -95,13 +95,13 @@ As of 2027-01-02, GitHub lists **52 merged public external PRs across 49 upstrea
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
 | [google-deepmind/rlax #211](https://github.com/google-deepmind/rlax/pull/211) | Reject higher-rank masks in lhs_broadcast | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #325](https://github.com/NowDataLab/NowEDA/pull/325) | Honor row limits in chunked JSON Lines reads | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #326](https://github.com/NowDataLab/NowEDA/pull/326) | Compare duplicate rows using positional column labels | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #323](https://github.com/NowDataLab/NowEDA/pull/323) | Reject complex prediction targets before ML inference and plotting | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #324](https://github.com/NowDataLab/NowEDA/pull/324) | Preserve mixed column labels in the clustering preview | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #321](https://github.com/NowDataLab/NowEDA/pull/321) | Report a clear input error for ZIP files without a workbook | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #322](https://github.com/NowDataLab/NowEDA/pull/322) | Handle Arrow decimals in visualization scales and histograms | Other engineering | Open | 2027-01-02 |
-| [NowDataLab/NowEDA #319](https://github.com/NowDataLab/NowEDA/pull/319) | Skip missing durations when calculating variance inflation factors | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #325](https://github.com/NowDataLab/NowEDA/pull/325) | Honor row limits in chunked JSON Lines reads | Data analysis | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #326](https://github.com/NowDataLab/NowEDA/pull/326) | Compare duplicate rows using positional column labels | Data analysis | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #323](https://github.com/NowDataLab/NowEDA/pull/323) | Reject complex prediction targets before ML inference and plotting | Data analysis | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #324](https://github.com/NowDataLab/NowEDA/pull/324) | Preserve mixed column labels in the clustering preview | Data analysis | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #321](https://github.com/NowDataLab/NowEDA/pull/321) | Report a clear input error for ZIP files without a workbook | Data analysis | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #322](https://github.com/NowDataLab/NowEDA/pull/322) | Handle Arrow decimals in visualization scales and histograms | Data analysis | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #319](https://github.com/NowDataLab/NowEDA/pull/319) | Skip missing durations when calculating variance inflation factors | Data analysis | Open | 2027-01-02 |
 | [iamdadzilla/courier #97](https://github.com/iamdadzilla/courier/pull/97) | Support labels on contact email creation and updates | Other engineering | Open | 2027-01-02 |
 | [sktime/skpro #1565](https://github.com/sktime/skpro/pull/1565) | [BUG] Guard NGBoost estimators against unsupported Python and dependency versions | Other engineering | Open | 2027-01-02 |
 | [weaviate/weaviate-python-client #2372](https://github.com/weaviate/weaviate-python-client/pull/2372) | Fix REST serialization of named NumPy multi-vectors | Other engineering | Open | 2027-01-02 |
