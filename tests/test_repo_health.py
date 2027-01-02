@@ -22,6 +22,26 @@ class HealthTests(unittest.TestCase):
         rows=health.collect(lambda _: {"workflow_runs":[{"id":12,"status":"bad|value","conclusion":None}]})
         self.assertIsNone(rows["QueueLess"][0])
 
+    def test_project_specific_workflows(self):
+        calls = []
+        def api(path):
+            calls.append(path)
+            return {"workflow_runs":[{"id":12,"status":"completed","conclusion":"success"}]}
+        rows = health.collect(api)
+        self.assertEqual(set(rows), {"QueueLess", "opensource-compass-v2", "DriftGuard", "ml-research-lab"})
+        self.assertEqual(len(calls), 8)
+        self.assertIn("/repos/bhumika-231206/DriftGuard/actions/workflows/ci.yml/runs?branch=main&per_page=1", calls)
+        self.assertIn("/repos/bhumika-231206/ml-research-lab/actions/workflows/research.yml/runs?branch=main&per_page=1", calls)
+        self.assertEqual(rows["DriftGuard"][1:], [None, None])
+        self.assertEqual(rows["ml-research-lab"][1:], [None, None])
+        with tempfile.TemporaryDirectory() as d:
+            with patch.object(health, "ROOT", Path(d)):
+                health.render_health(rows, "2027-01-02")
+            report = (Path(d)/"REPOSITORY_HEALTH.md").read_text()
+            self.assertIn("DriftGuard/actions/runs/12", report)
+            self.assertIn("ml-research-lab/actions/runs/12", report)
+            self.assertEqual(report.count("| Not tracked | Not tracked |"), 2)
+
     def test_milestones_svg(self):
         data=json.loads((ROOT/"docs/assets/profile-data.json").read_text())
         with tempfile.TemporaryDirectory() as d:

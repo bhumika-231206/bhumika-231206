@@ -5,8 +5,12 @@ from collections import Counter
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "bhumika-231206"
-PROJECTS = ("QueueLess", "opensource-compass-v2")
-WORKFLOWS = ("ci.yml", "codeql.yml", "docs-check.yml")
+PROJECTS = {
+    "QueueLess": ("ci.yml", "codeql.yml", "docs-check.yml"),
+    "opensource-compass-v2": ("ci.yml", "codeql.yml", "docs-check.yml"),
+    "DriftGuard": ("ci.yml", None, None),
+    "ml-research-lab": ("research.yml", None, None),
+}
 LABELS = ("CI / coverage", "CodeQL", "Documentation")
 STATES = {"queued", "in_progress", "completed", "waiting", "requested", "pending"}
 CONCLUSIONS = {"success", "failure", "cancelled", "skipped", "timed_out", "action_required", "neutral", "stale", "startup_failure"}
@@ -16,7 +20,10 @@ def collect(api):
     result = {}
     for repo in PROJECTS:
         rows = []
-        for workflow in WORKFLOWS:
+        for workflow in PROJECTS[repo]:
+            if workflow is None:
+                rows.append(None)
+                continue
             try:
                 response = api(f"/repos/{OWNER}/{repo}/actions/workflows/{workflow}/runs?branch=main&per_page=1")
                 run = response["workflow_runs"][0]
@@ -34,18 +41,20 @@ def collect(api):
 
 def render_health(runs, date):
     lines = ["# Public repository health", "", f"Workflow snapshot: **{date}**. Latest main-branch runs, not a security or quality guarantee.", "",
-             "| Public project | CI / coverage | CodeQL | Documentation |", "| --- | --- | --- | --- |"]
+             "| Public project | CI / reproducibility | CodeQL | Documentation |", "| --- | --- | --- | --- |"]
     for repo in PROJECTS:
         cells = []
-        for run in runs[repo]:
-            if run is None:
+        for workflow, run in zip(PROJECTS[repo], runs[repo], strict=True):
+            if workflow is None:
+                cells.append("Not tracked")
+            elif run is None:
                 cells.append("Unavailable")
             else:
                 status = run.get("conclusion") or run["status"]
                 url = f"https://github.com/{OWNER}/{repo}/actions/runs/{run['id']}"
                 cells.append(f"[{status}]({url})")
         lines.append(f"| [{repo}](https://github.com/{OWNER}/{repo}) | {' | '.join(cells)} |")
-    lines += ["", "Coverage reports are in successful backend job summaries. CodeQL conclusions describe execution, not an absence of vulnerabilities. No private repositories or paid services are queried.", ""]
+    lines += ["", "QueueLess and Compass backend job summaries report coverage. DriftGuard and ML Research Lab CI reproduce their documented experiments. Not tracked means this report does not query a separate workflow for that column; Unavailable means a configured workflow could not be read. CodeQL conclusions describe execution, not an absence of vulnerabilities. No private repositories or paid services are queried.", ""]
     (ROOT/"REPOSITORY_HEALTH.md").write_text("\n".join(lines), encoding="utf-8")
 
 

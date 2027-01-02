@@ -55,6 +55,20 @@ class ProfileTests(unittest.TestCase):
         with patch.object(refresh_profile, "api", return_value={"incomplete_results": False, "total_count": 2, "items": items}):
             self.assertEqual([p["title"] for p in refresh_profile.prs("open")], ["external"])
 
+    def test_recent_ml_domain_classification(self):
+        pairs = [
+            ("pyro-ppl/numpyro", "ML / statistics"),
+            ("turhancan97/FeatLens", "ML / statistics"),
+            ("featrs/featrs", "ML / statistics"),
+            ("NowDataLab/NowEDA", "Data analysis"),
+            ("mohamadar77/ai-voice-deepfake-detector", "AI evaluation"),
+            ("ChatWith-Technologies/ChatWith-Government", "Data engineering"),
+            ("example/unknown", "Other engineering"),
+        ]
+        for repo, expected in pairs:
+            with self.subTest(repo=repo):
+                self.assertEqual(tracker_helpers.domain({"url": f"https://github.com/{repo}/pull/1"}), expected)
+
     def test_dashboard_statuses_match_data(self):
         parser = DashboardParser()
         parser.feed((ROOT / "docs/contributions.html").read_text())

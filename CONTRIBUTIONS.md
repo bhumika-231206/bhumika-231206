@@ -1,6 +1,6 @@
 # Open-source contributions
 
-A selection of my work in external projects. I verified the three featured merges on December 30, 2026. The linked pull requests include the patches, tests and review discussions.
+A selection of my work in external projects. The featured merges were verified on December 30, 2026 and January 2, 2027. The linked pull requests include the patches, tests and review discussions.
 
 [Current automated public PR tracker](OPEN_SOURCE_TRACKER.md) · [Filterable dashboard source](docs/contributions.html) · This curated case-study record preserves earlier evidence independently of the daily tracker.
 
@@ -17,6 +17,18 @@ Logged the exact probability of showing each ad in each slot and added off-polic
 ### [CSPGen #61](https://github.com/cspgen/cspgen/pull/61)
 
 Removed clues to graph partitions from vertex IDs and ordering. Added a generator for harder bipartite vertex-cover problems. All 31 new regression cases passed, covering label permutations, graph constraints and solution certificates.
+
+### [NumPyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557)
+
+Cached a stable JIT loop-body callable in `fori_collect` to reuse compilation across repeated sequential and vectorized MCMC runs; separated eager and compiled modes in the cache. In the reported CPU reproduction, backend compilations across five blocks fell from 7 to 2, with matching printed sample sums. Focused tests included 137 passes, 6 skips and 2 non-strict XPASS results; 139 passes with the prerequisite #2559 applied first. Parallel multi-device recompilation was outside scope; no GPU/TPU or full-suite claim.
+
+### [FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66)
+
+Made PCA feature-map colors reproducible across caller RNG seeds with a private CPU generator, centered subspace iteration and canonical component signs. Six new tests and the 84-test offline CPU suite passed as reported in the PR. Reproducibility is backend-specific; GPU/MPS and pretrained gallery models were not exercised locally.
+
+### [AI Voice Deepfake Detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207)
+
+Aligned logistic-regression clip aggregation with the float64 scoring contract. The synthetic regression reproduced float32 intermediate rounding and passed after the cast; 156 targeted tests passed. Existing frozen scores and thresholds were untouched; full-suite and real-audio validation were not performed.
 
 ## More ML and data science case studies
 

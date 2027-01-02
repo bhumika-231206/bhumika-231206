@@ -26,7 +26,13 @@ DOMAINS = {
     "avenis-linkcheck": "Developer tooling", "packready": "Developer tooling",
     "branchweft": "Developer tooling", "terminal-agent": "Developer tooling",
     "creator-skills": "Developer tooling", "rebulk": "Developer tooling", "finflow": "Data engineering",
-    "futures-session-toolkit": "Data analysis"
+    "futures-session-toolkit": "Data analysis",
+    "numpyro": "ML / statistics", "featlens": "ML / statistics",
+    "featrs": "ML / statistics", "noweda": "Data analysis",
+    "ai-voice-deepfake-detector": "AI evaluation", "sie": "ML / statistics",
+    "chatwith-government": "Data engineering", "unslop": "AI evaluation",
+    "snagline": "ML / statistics", "rag-crucible---security-reliability-evaluation-platform-for-rag": "AI evaluation",
+    "eureka_trainkit": "ML / statistics", "modo-sim": "Experiment tooling"
 }
 URL = re.compile(r"https://github\.com/([A-Za-z0-9_.-]+)/([A-Za-z0-9_.-]+)/pull/([0-9]+)")
 
