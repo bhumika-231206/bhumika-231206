@@ -1,29 +1,29 @@
 # Automated open-source tracker
 
-PR snapshot: **2027-01-01** (public external repositories only).
+PR snapshot: **2027-01-02** (public external repositories only).
 
-As of 2027-01-01, GitHub lists **50 merged public external PRs across 47 upstream repositories**, **42 open non-draft PRs**, **10 drafts**, and **6 closed without merge**.
+As of 2027-01-02, GitHub lists **52 merged public external PRs across 49 upstream repositories**, **53 open non-draft PRs**, **10 drafts**, and **6 closed without merge**.
 
 ## Monthly merged pull requests
 
 | Month (UTC) | Merged PRs |
 | --- | ---: |
-| 2027-01 | 2 |
+| 2027-01 | 4 |
 | 2026-12 | 48 |
 
 ## Latest merged contributions
 
+- [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) — fix(eval): aggregate LR window scores in float64 (2027-01-02 UTC)
+- [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) — feat(sources): normalize CMS Open Payments CSV streams (2027-01-01 UTC)
 - [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) — Make PCA feature-map colors reproducible across RNG seeds (2027-01-01 UTC)
 - [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) — fix(python): align transformed feature columns with fitted order (2027-01-01 UTC)
 - [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) — fix: reuse compiled fori_collect loop body (2026-12-30 UTC)
-- [NowDataLab/NowEDA #189](https://github.com/NowDataLab/NowEDA/pull/189) — Skip invalid silhouette samples in K-means preview (2026-12-30 UTC)
-- [superlinked/sie #1519](https://github.com/superlinked/sie/pull/1519) — fix(server): resolve declared LoRA aliases before dispatch (2026-12-30 UTC)
 
 ## Technical domains (editorial classification)
 
 | Domain | Merged PRs |
 | --- | ---: |
-| Other engineering | 19 |
+| Other engineering | 21 |
 | Developer tooling | 9 |
 | ML / statistics | 6 |
 | Data analysis | 5 |
@@ -37,6 +37,8 @@ As of 2027-01-01, GitHub lists **50 merged public external PRs across 47 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) | fix(eval): aggregate LR window scores in float64 | Other engineering | Merged | 2027-01-02 |
+| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Merged | 2027-01-01 |
 | [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) | Make PCA feature-map colors reproducible across RNG seeds | Other engineering | Merged | 2027-01-01 |
 | [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) | fix(python): align transformed feature columns with fitted order | Other engineering | Merged | 2027-01-01 |
 | [pyro-ppl/numpyro #2557](https://github.com/pyro-ppl/numpyro/pull/2557) | fix: reuse compiled fori_collect loop body | Other engineering | Merged | 2026-12-30 |
@@ -92,9 +94,21 @@ As of 2027-01-01, GitHub lists **50 merged public external PRs across 47 upstrea
 
 | Pull request | Change | Domain | Status | Merge / last update (UTC) |
 | --- | --- | --- | --- | --- |
+| [google-deepmind/rlax #211](https://github.com/google-deepmind/rlax/pull/211) | Reject higher-rank masks in lhs_broadcast | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #325](https://github.com/NowDataLab/NowEDA/pull/325) | Honor row limits in chunked JSON Lines reads | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #326](https://github.com/NowDataLab/NowEDA/pull/326) | Compare duplicate rows using positional column labels | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #323](https://github.com/NowDataLab/NowEDA/pull/323) | Reject complex prediction targets before ML inference and plotting | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #324](https://github.com/NowDataLab/NowEDA/pull/324) | Preserve mixed column labels in the clustering preview | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #321](https://github.com/NowDataLab/NowEDA/pull/321) | Report a clear input error for ZIP files without a workbook | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #322](https://github.com/NowDataLab/NowEDA/pull/322) | Handle Arrow decimals in visualization scales and histograms | Other engineering | Open | 2027-01-02 |
+| [NowDataLab/NowEDA #319](https://github.com/NowDataLab/NowEDA/pull/319) | Skip missing durations when calculating variance inflation factors | Other engineering | Open | 2027-01-02 |
+| [iamdadzilla/courier #97](https://github.com/iamdadzilla/courier/pull/97) | Support labels on contact email creation and updates | Other engineering | Open | 2027-01-02 |
+| [sktime/skpro #1565](https://github.com/sktime/skpro/pull/1565) | [BUG] Guard NGBoost estimators against unsupported Python and dependency versions | Other engineering | Open | 2027-01-02 |
+| [weaviate/weaviate-python-client #2372](https://github.com/weaviate/weaviate-python-client/pull/2372) | Fix REST serialization of named NumPy multi-vectors | Other engineering | Open | 2027-01-02 |
+| [InternLM/lmdeploy #5594](https://github.com/InternLM/lmdeploy/pull/5594) | [Fix] Respect container memory limits when sizing the Ray object store | Other engineering | Open | 2027-01-02 |
+| [pytorch/audio #4257](https://github.com/pytorch/audio/pull/4257) | Explain missing CUDA runtime when loading TorchAudio extensions | Other engineering | Open | 2027-01-01 |
+| [apple/coremltools #2988](https://github.com/apple/coremltools/pull/2988) | Fix StandardScaler conversion when with_mean=False | Other engineering | Open | 2027-01-01 |
 | [sima-neat/qat #47](https://github.com/sima-neat/qat/pull/47) | fix: preserve frozen BatchNorm when restoring QAT checkpoints | Other engineering | Open | 2027-01-01 |
-| [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) | feat(sources): normalize CMS Open Payments CSV streams | Other engineering | Open | 2027-01-01 |
-| [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) | fix(eval): aggregate LR window scores in float64 | Other engineering | Open | 2027-01-01 |
 | [automl/ConfigSpace #455](https://github.com/automl/ConfigSpace/pull/455) | ci: migrate GitHub Actions to Node 24 | Other engineering | Open | 2026-12-31 |
 | [Krushil-Dhankecha/mlclean #68](https://github.com/Krushil-Dhankecha/mlclean/pull/68) | Fix high-missing column handling in balanced cleaning | Other engineering | Open | 2026-12-31 |
 | [havakv/pycox #198](https://github.com/havakv/pycox/pull/198) | Fix Kaplan–Meier start_duration handling | Other engineering | Open | 2026-12-31 |
@@ -126,7 +140,6 @@ As of 2027-01-01, GitHub lists **50 merged public external PRs across 47 upstrea
 | [mazino2d/caketool #87](https://github.com/mazino2d/caketool/pull/87) | feat(data): add drift-aware schemas and standalone check command | Other engineering | Open | 2026-12-26 |
 | [0xjacobzhao-byte/pantheon-research-lab #22](https://github.com/0xjacobzhao-byte/pantheon-research-lab/pull/22) | Read explicitly dated monetary figures from Markdown source tables | Other engineering | Open | 2026-12-26 |
 | [MahadevMetre/kubesentry #6](https://github.com/MahadevMetre/kubesentry/pull/6) | Add read-only deployment availability diagnostics | Other engineering | Open | 2026-12-25 |
-| [iamdadzilla/courier #97](https://github.com/iamdadzilla/courier/pull/97) | Support labels on contact email creation and updates | Other engineering | Open | 2026-12-25 |
 | [OMPATHAKOP/creator-skills #16](https://github.com/OMPATHAKOP/creator-skills/pull/16) | Add SRT and WebVTT caption converter skill | Developer tooling | Open | 2026-12-24 |
 | [teamavenisdigital-bot/avenis-linkcheck #3](https://github.com/teamavenisdigital-bot/avenis-linkcheck/pull/3) | Add opt-in same-origin checks for static exports | Developer tooling | Open | 2026-12-24 |
 | [shoubhitroy-create/coverwhy #18](https://github.com/shoubhitroy-create/coverwhy/pull/18) | feat: include unchanged coverage rows on request | Developer tooling | Open | 2026-12-24 |

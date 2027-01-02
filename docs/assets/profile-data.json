@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "closed": [
     {
       "created_at": "2026-12-28T19:30:38Z",
@@ -407,8 +407,8 @@
     "2026-12-16": 0,
     "2026-12-17": 1,
     "2026-12-18": 4,
-    "2026-12-19": 11,
-    "2026-12-20": 11,
+    "2026-12-19": 10,
+    "2026-12-20": 6,
     "2026-12-21": 11,
     "2026-12-22": 8,
     "2026-12-23": 2,
@@ -420,9 +420,26 @@
     "2026-12-29": 21,
     "2026-12-30": 26,
     "2026-12-31": 21,
-    "2027-01-01": 5
+    "2027-01-01": 14,
+    "2027-01-02": 13
   },
   "merged": [
+    {
+      "created_at": "2027-01-01T04:33:37Z",
+      "draft": false,
+      "merged_at": "2027-01-02T08:56:00Z",
+      "title": "fix(eval): aggregate LR window scores in float64",
+      "updated_at": "2027-01-02T08:56:00Z",
+      "url": "https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207"
+    },
+    {
+      "created_at": "2026-12-26T06:23:44Z",
+      "draft": false,
+      "merged_at": "2027-01-01T16:07:03Z",
+      "title": "feat(sources): normalize CMS Open Payments CSV streams",
+      "updated_at": "2027-01-01T16:07:04Z",
+      "url": "https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27"
+    },
     {
       "created_at": "2026-12-31T20:21:28Z",
       "draft": false,
@@ -826,28 +843,124 @@
   ],
   "open": [
     {
+      "created_at": "2027-01-02T11:28:35Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Reject higher-rank masks in lhs_broadcast",
+      "updated_at": "2027-01-02T11:28:40Z",
+      "url": "https://github.com/google-deepmind/rlax/pull/211"
+    },
+    {
+      "created_at": "2027-01-02T10:31:57Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Honor row limits in chunked JSON Lines reads",
+      "updated_at": "2027-01-02T10:32:18Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/325"
+    },
+    {
+      "created_at": "2027-01-02T10:32:02Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Compare duplicate rows using positional column labels",
+      "updated_at": "2027-01-02T10:32:15Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/326"
+    },
+    {
+      "created_at": "2027-01-02T09:29:09Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Reject complex prediction targets before ML inference and plotting",
+      "updated_at": "2027-01-02T09:29:32Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/323"
+    },
+    {
+      "created_at": "2027-01-02T09:29:15Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Preserve mixed column labels in the clustering preview",
+      "updated_at": "2027-01-02T09:29:30Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/324"
+    },
+    {
+      "created_at": "2027-01-02T09:04:38Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Report a clear input error for ZIP files without a workbook",
+      "updated_at": "2027-01-02T09:09:06Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/321"
+    },
+    {
+      "created_at": "2027-01-02T09:04:42Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Handle Arrow decimals in visualization scales and histograms",
+      "updated_at": "2027-01-02T09:04:57Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/322"
+    },
+    {
+      "created_at": "2027-01-02T08:12:30Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Skip missing durations when calculating variance inflation factors",
+      "updated_at": "2027-01-02T08:13:12Z",
+      "url": "https://github.com/NowDataLab/NowEDA/pull/319"
+    },
+    {
+      "created_at": "2026-12-25T15:43:30Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Support labels on contact email creation and updates",
+      "updated_at": "2027-01-02T07:05:26Z",
+      "url": "https://github.com/iamdadzilla/courier/pull/97"
+    },
+    {
+      "created_at": "2027-01-01T13:54:47Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "[BUG] Guard NGBoost estimators against unsupported Python and dependency versions",
+      "updated_at": "2027-01-02T07:02:07Z",
+      "url": "https://github.com/sktime/skpro/pull/1565"
+    },
+    {
+      "created_at": "2027-01-01T15:30:40Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix REST serialization of named NumPy multi-vectors",
+      "updated_at": "2027-01-02T07:01:50Z",
+      "url": "https://github.com/weaviate/weaviate-python-client/pull/2372"
+    },
+    {
+      "created_at": "2027-01-02T04:41:16Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "[Fix] Respect container memory limits when sizing the Ray object store",
+      "updated_at": "2027-01-02T04:41:16Z",
+      "url": "https://github.com/InternLM/lmdeploy/pull/5594"
+    },
+    {
+      "created_at": "2027-01-01T16:42:20Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Explain missing CUDA runtime when loading TorchAudio extensions",
+      "updated_at": "2027-01-01T16:42:25Z",
+      "url": "https://github.com/pytorch/audio/pull/4257"
+    },
+    {
+      "created_at": "2027-01-01T13:11:58Z",
+      "draft": false,
+      "merged_at": null,
+      "title": "Fix StandardScaler conversion when with_mean=False",
+      "updated_at": "2027-01-01T13:11:58Z",
+      "url": "https://github.com/apple/coremltools/pull/2988"
+    },
+    {
       "created_at": "2027-01-01T07:23:19Z",
       "draft": false,
       "merged_at": null,
       "title": "fix: preserve frozen BatchNorm when restoring QAT checkpoints",
       "updated_at": "2027-01-01T07:46:02Z",
       "url": "https://github.com/sima-neat/qat/pull/47"
-    },
-    {
-      "created_at": "2026-12-26T06:23:44Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "feat(sources): normalize CMS Open Payments CSV streams",
-      "updated_at": "2027-01-01T04:45:56Z",
-      "url": "https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27"
-    },
-    {
-      "created_at": "2027-01-01T04:33:37Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "fix(eval): aggregate LR window scores in float64",
-      "updated_at": "2027-01-01T04:33:37Z",
-      "url": "https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207"
     },
     {
       "created_at": "2026-12-31T19:39:07Z",
@@ -1162,14 +1275,6 @@
       "url": "https://github.com/MahadevMetre/kubesentry/pull/6"
     },
     {
-      "created_at": "2026-12-25T15:43:30Z",
-      "draft": false,
-      "merged_at": null,
-      "title": "Support labels on contact email creation and updates",
-      "updated_at": "2026-12-25T15:43:30Z",
-      "url": "https://github.com/iamdadzilla/courier/pull/97"
-    },
-    {
       "created_at": "2026-12-24T20:23:09Z",
       "draft": false,
       "merged_at": null,
@@ -1242,6 +1347,6 @@
       "url": "https://github.com/3b1b/manim/pull/2558"
     }
   ],
-  "pr_as_of": "2027-01-01",
-  "public_repos": 118
+  "pr_as_of": "2027-01-02",
+  "public_repos": 124
 }

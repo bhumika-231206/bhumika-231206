@@ -1,16 +1,18 @@
 # Open-source activity reports
 
-Public external PR snapshot: **2027-01-01**. Dates are UTC.
+Public external PR snapshot: **2027-01-02**. Dates are UTC.
 
 Counts use recorded merge dates; past open/draft status is not reconstructed.
 
 | Month | Merged PRs | Repositories with a merge |
 | --- | ---: | ---: |
-| 2027-01 | 2 | 2 |
+| 2027-01 | 4 | 4 |
 | 2026-12 | 48 | 45 |
 
 ## 2027-01 — merged contributions
 
+- 2027-01-02 · [mohamadar77/ai-voice-deepfake-detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207) — fix(eval): aggregate LR window scores in float64 · Other engineering
+- 2027-01-01 · [ChatWith-Technologies/ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27) — feat(sources): normalize CMS Open Payments CSV streams · Other engineering
 - 2027-01-01 · [turhancan97/FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66) — Make PCA feature-map colors reproducible across RNG seeds · Other engineering
 - 2027-01-01 · [featrs/featrs #855](https://github.com/featrs/featrs/pull/855) — fix(python): align transformed feature columns with fitted order · Other engineering
 
