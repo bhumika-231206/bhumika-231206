@@ -86,3 +86,26 @@ This is a dated snapshot of public GitHub metadata, not a real-time mergeability
 | [3b1b/manim#2558](https://github.com/3b1b/manim/pull/2558) | Non-draft | Yes | No observed runs |
 
 See also [maintenance runbook](MAINTENANCE_RUNBOOK.md).
+
+## Follow-up verification — 2027-01-02
+
+This section supersedes only the affected rows above; the inventory remains the original dated snapshot.
+
+- [Graphistry #2980](https://github.com/graphistry/pygraphistry/pull/2980) and [CoverWhy #18](https://github.com/shoubhitroy-create/coverwhy/pull/18) were updated on their existing fork branches and now report mergeable. Graphistry's Polars lane passed 908 and 223 tests in two phases, lint and type checks passed; the broader GFQL attempt did not complete. CoverWhy's focused regression suite passed 103 tests; full-suite results are not claimed.
+- SymPy #31863, ONNX Runtime #35175 and #35008, FAISS #6194, OpenDota #3028, PyTorch #210349, Boto3 #4893 reported mergeable on recheck without needing commits. Mergeability is distinct from approvals and CI.
+- [Unsloth #27357](https://github.com/unslothai/unsloth/pull/27357) remains a non-mergeable draft. The latest upstream Studio tree has changed 28 of the 33 contribution paths with known prior/current blobs. Reconcile against current main, verify TypeScript and tests before modifying the PR, and keep the existing head preserved.
+- [RLax #211](https://github.com/google-deepmind/rlax/pull/211) is awaiting Google CLA completion; the contributor must complete the applicable agreement. Do not bypass this check.
+- Courier #97, skpro #1565, Weaviate #2372 and QAT #47 already have subsequent revisions addressing their observed review feedback. Hugging Face Datasets #8962 has expired approval-dependent CI runs and an existing maintainer rerun request. Do not duplicate requests or assume code failure from a run that did not start.
+
+### Verified merged contributions
+
+- [AI Voice Deepfake Detector #207](https://github.com/mohamadar77/ai-voice-deepfake-detector/pull/207)
+- [ChatWith-Government #27](https://github.com/ChatWith-Technologies/ChatWith-Government/pull/27)
+- [FeatLens #66](https://github.com/turhancan97/FeatLens/pull/66)
+- [FeatRS #855](https://github.com/featrs/featrs/pull/855)
+
+### Flagship project verification
+
+- DriftGuard: 32 local unit tests, exact synthetic benchmark reproduction, advanced evidence tolerance verified; [updated CI succeeded](https://github.com/bhumika-231206/DriftGuard/actions/runs/53304772378). Public-only workflow guards, concurrency and [maintenance documentation](https://github.com/bhumika-231206/DriftGuard/blob/main/docs/MAINTENANCE.md) added.
+- ML Research Lab: 31 local tests, 130 trials across 13 studies, 186 metric comparisons verified. The [updated workflow](https://github.com/bhumika-231206/ml-research-lab/actions/runs/53304895594) adds syntax checks for both dashboards and requires a functioning browser for the interactive smoke test; consult the run for its outcome. The local browser executable was unavailable, so no local interactive pass is claimed. See [maintenance documentation](https://github.com/bhumika-231206/ml-research-lab/blob/main/docs/MAINTENANCE.md).
+- QueueLess: [clean checkout CI](https://github.com/bhumika-231206/QueueLess/actions/runs/51982043943), [documentation](https://github.com/bhumika-231206/QueueLess/actions/runs/51982043971), and [CodeQL](https://github.com/bhumika-231206/QueueLess/actions/runs/52319058791) succeeded at main commit `3b3e7e02`. Existing Windows workflow and locked research artifacts preserved; no fresh local test execution claimed.

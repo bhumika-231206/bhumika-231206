@@ -15,8 +15,8 @@ Reviewed 2027-01-02. This guide is independent of any AI assistant subscription.
 | Project | Evidence | Maintenance |
 | --- | --- | --- |
 | [QueueLess](https://github.com/bhumika-231206/QueueLess) | Simulation research, model card, clean-checkout CI | Follow the [README](https://github.com/bhumika-231206/QueueLess#readme); preserve frozen research splits and distinguish cap-15 synthetic predictions from observed real-world waits. |
-| [DriftGuard](https://github.com/bhumika-231206/DriftGuard) | Controlled synthetic and real-dataset perturbation studies | Run `python -m unittest discover -s tests -v` and regenerate examples per README; never publish private monitoring inputs. |
-| [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab) | 11 controlled studies, two real-data benchmarks | Run `python -m unittest discover -s tests -v` and `python -m research_lab.pipeline`; use held-out evidence and preserve caveats. |
+| [DriftGuard](https://github.com/bhumika-231206/DriftGuard) | Controlled synthetic and real-dataset perturbation studies | Follow the [independent maintenance guide](https://github.com/bhumika-231206/DriftGuard/blob/main/docs/MAINTENANCE.md); never publish private monitoring inputs. |
+| [ML Research Lab](https://github.com/bhumika-231206/ml-research-lab) | 11 controlled studies, two real-data benchmarks | Follow the [independent maintenance guide](https://github.com/bhumika-231206/ml-research-lab/blob/main/docs/MAINTENANCE.md); use held-out evidence and preserve caveats. |
 
 ## Profile automation
 
